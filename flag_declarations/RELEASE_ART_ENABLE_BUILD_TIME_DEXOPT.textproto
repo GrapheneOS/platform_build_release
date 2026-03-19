@@ -1,0 +1,7 @@
+name: "RELEASE_ART_ENABLE_BUILD_TIME_DEXOPT"
+namespace: "treble"
+description: "b/493459319 Enables centralized build-time dexopt as a post-processing step on partition images, replacing the legacy per-module dexpreopt implementation"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
