@@ -1,0 +1,8 @@
+name: "RELEASE_MEDIA3_MIGRATION_FOR_MEDIAPROVIDER"
+namespace: "media_solutions"
+description: "Controls the migration of MediaProvider from Exoplayer v2 to Media3 Prebuilt."
+value: {
+    bool_value: false
+}
+workflow: LAUNCH
+containers: "com.android.mediaprovider"
