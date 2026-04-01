@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.flags"
+  name: "value_classes"
+  state: ENABLED
+  permission: READ_ONLY
+}
