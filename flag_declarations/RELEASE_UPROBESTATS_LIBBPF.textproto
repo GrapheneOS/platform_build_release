@@ -1,0 +1,11 @@
+name: "RELEASE_UPROBESTATS_LIBBPF"
+namespace: "responsible_apis"
+description: "If true, the UprobeStats apex uses the modernized libbpf-rs loader and .bpf programs."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "com.android.uprobestats"
