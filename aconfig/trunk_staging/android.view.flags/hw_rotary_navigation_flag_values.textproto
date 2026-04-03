@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "hw_rotary_navigation"
+  state: ENABLED
+  permission: READ_WRITE
+}
