@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "camera_compat_single_front_camera_treatment"
+  state: ENABLED
+  permission: READ_WRITE
+}
