@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "mirror_with_crop"
+  state: ENABLED
+  permission: READ_WRITE
+}
