@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "disconnect_voip_on_hold_fail"
+  state: ENABLED
+  permission: READ_WRITE
+}
