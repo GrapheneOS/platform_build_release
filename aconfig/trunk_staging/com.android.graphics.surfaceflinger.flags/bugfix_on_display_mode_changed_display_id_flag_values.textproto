@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "bugfix_on_display_mode_changed_display_id"
+  state: ENABLED
+  permission: READ_WRITE
+}
