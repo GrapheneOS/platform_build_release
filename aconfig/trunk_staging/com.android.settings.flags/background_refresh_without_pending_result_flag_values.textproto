@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "background_refresh_without_pending_result"
+  state: ENABLED
+  permission: READ_WRITE
+}
