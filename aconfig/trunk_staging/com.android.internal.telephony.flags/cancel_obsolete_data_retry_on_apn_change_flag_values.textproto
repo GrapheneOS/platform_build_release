@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "cancel_obsolete_data_retry_on_apn_change"
+  state: ENABLED
+  permission: READ_WRITE
+}
