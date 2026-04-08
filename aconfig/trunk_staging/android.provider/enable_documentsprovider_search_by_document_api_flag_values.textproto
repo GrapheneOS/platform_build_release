@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.provider"
+  name: "enable_documentsprovider_search_by_document_api"
+  state: ENABLED
+  permission: READ_WRITE
+}
