@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.text.flags"
+  name: "use_region_for_font_fallback"
+  state: ENABLED
+  permission: READ_WRITE
+}
