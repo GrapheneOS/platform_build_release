@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "track_ad_type_flag_change"
+  state: ENABLED
+  permission: READ_WRITE
+}
