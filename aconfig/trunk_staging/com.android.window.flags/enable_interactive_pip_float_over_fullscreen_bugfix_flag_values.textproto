@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_interactive_pip_float_over_fullscreen_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}
