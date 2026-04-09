@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "ignore_user_context_changes_for_specific_transitions"
+  state: ENABLED
+  permission: READ_WRITE
+}
