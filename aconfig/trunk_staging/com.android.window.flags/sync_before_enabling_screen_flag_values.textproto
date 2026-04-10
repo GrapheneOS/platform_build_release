@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.window.flags"
-  name: "sync_before_enabling_screen"
-  state: ENABLED
-  permission: READ_WRITE
-}
