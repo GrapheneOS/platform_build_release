@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "enable_supervision_role_consent_in_user_setup"
+  state: ENABLED
+  permission: READ_WRITE
+}
