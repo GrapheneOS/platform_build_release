@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "scan_result_without_scan_response"
+  state: ENABLED
+  permission: READ_WRITE
+}
