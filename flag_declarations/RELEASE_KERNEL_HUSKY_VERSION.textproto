@@ -1,5 +1,5 @@
 name: "RELEASE_KERNEL_HUSKY_VERSION"
-namespace: "android_UNKNOWN"
+namespace: "pixel_kernel"
 description: ""
 value: {
   string_value: ""
