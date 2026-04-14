@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_attach_drag_indicator_to_desk"
+  state: ENABLED
+  permission: READ_WRITE
+}
