@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.os.statsd.flags"
+  name: "dump_atoms_loss_stats_fix"
+  state: ENABLED
+  permission: READ_WRITE
+}
