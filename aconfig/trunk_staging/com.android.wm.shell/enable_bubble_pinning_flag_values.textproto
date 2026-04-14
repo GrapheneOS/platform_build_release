@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.wm.shell"
-  name: "enable_bubble_pinning"
-  state: ENABLED
-  permission: READ_WRITE
-}
