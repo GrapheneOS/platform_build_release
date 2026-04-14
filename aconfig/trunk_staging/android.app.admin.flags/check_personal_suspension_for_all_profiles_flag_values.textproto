@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "check_personal_suspension_for_all_profiles"
+  state: ENABLED
+  permission: READ_WRITE
+}
