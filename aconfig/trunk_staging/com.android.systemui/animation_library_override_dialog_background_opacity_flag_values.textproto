@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "animation_library_override_dialog_background_opacity"
+  state: ENABLED
+  permission: READ_WRITE
+}
