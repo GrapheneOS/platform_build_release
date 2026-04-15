@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "skip_drawing_cache_for_layers"
+  state: ENABLED
+  permission: READ_WRITE
+}
