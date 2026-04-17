@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "enable_capability_controller_computation"
+  state: ENABLED
+  permission: READ_WRITE
+}
