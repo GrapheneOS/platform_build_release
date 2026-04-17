@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.beta.flags"
+  name: "lifecycle_prevent_processing_policy_before_ready"
+  state: ENABLED
+  permission: READ_WRITE
+}
