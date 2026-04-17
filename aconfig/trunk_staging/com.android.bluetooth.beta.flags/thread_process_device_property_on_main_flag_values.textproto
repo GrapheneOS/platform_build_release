@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.beta.flags"
+  name: "thread_process_device_property_on_main"
+  state: ENABLED
+  permission: READ_WRITE
+}
