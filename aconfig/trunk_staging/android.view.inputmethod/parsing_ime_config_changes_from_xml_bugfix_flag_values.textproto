@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "parsing_ime_config_changes_from_xml_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}
