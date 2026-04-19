@@ -1,4 +1,4 @@
 name: "RELEASE_KERNEL_CAIMAN_DIR"
 value: {
-  string_value: "device/google/caimito-kernels/6.12/trunk-15160797"
+  string_value: "device/google/caimito-kernels/6.12/trunk-15222394"
 }
