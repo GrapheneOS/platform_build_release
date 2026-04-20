@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "fix_notes_bubble_new_task"
+  state: ENABLED
+  permission: READ_WRITE
+}
