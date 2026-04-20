@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "animation_library_shared_container"
+  state: ENABLED
+  permission: READ_WRITE
+}
