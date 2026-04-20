@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "map_handle_parent_folders"
+  state: ENABLED
+  permission: READ_WRITE
+}
