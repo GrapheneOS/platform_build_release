@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "fix_touch_explorer_state_lockup_on_cancel"
+  state: ENABLED
+  permission: READ_WRITE
+}
