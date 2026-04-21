@@ -1,4 +1,4 @@
 name: "RELEASE_KERNEL_BLAZER_DIR"
 value: {
-  string_value: "device/google/laguna-kernels/6.6/trunk-15147266/muzel"
+  string_value: "device/google/laguna-kernels/6.6/trunk-15189302/muzel"
 }
