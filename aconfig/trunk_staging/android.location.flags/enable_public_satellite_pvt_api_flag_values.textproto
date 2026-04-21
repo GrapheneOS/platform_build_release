@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.location.flags"
+  name: "enable_public_satellite_pvt_api"
+  state: ENABLED
+  permission: READ_WRITE
+}
