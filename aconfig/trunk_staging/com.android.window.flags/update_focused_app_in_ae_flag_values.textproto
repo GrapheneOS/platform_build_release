@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "update_focused_app_in_ae"
+  state: ENABLED
+  permission: READ_WRITE
+}
