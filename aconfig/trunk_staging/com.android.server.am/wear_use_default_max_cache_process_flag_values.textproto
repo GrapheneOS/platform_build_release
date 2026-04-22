@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "wear_use_default_max_cache_process"
+  state: ENABLED
+  permission: READ_WRITE
+}
