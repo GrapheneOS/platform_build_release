@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.graphics.pdf.flags"
+  name: "enable_form_widget_name"
+  state: ENABLED
+  permission: READ_WRITE
+}
