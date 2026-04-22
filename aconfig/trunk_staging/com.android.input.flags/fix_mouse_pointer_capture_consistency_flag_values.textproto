@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "fix_mouse_pointer_capture_consistency"
+  state: ENABLED
+  permission: READ_WRITE
+}
