@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.egl.flags"
+  name: "egl_clean_up_angle_name_space"
+  state: ENABLED
+  permission: READ_ONLY
+}
