@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "encapsulate_cur_oom_adj"
+  state: ENABLED
+  permission: READ_WRITE
+}
