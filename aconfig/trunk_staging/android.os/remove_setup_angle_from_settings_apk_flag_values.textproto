@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "remove_setup_angle_from_settings_apk"
+  state: ENABLED
+  permission: READ_WRITE
+}
