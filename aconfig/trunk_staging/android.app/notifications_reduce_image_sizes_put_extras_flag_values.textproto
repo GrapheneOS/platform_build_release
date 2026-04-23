@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "notifications_reduce_image_sizes_put_extras"
+  state: ENABLED
+  permission: READ_WRITE
+}
