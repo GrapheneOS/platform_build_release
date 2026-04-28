@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.documentsui.flags"
+  name: "stop_copy_on_exception"
+  state: ENABLED
+  permission: READ_ONLY
+}
