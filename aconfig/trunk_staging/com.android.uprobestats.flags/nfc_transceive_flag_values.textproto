@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.uprobestats.flags"
+  name: "nfc_transceive"
+  state: ENABLED
+  permission: READ_WRITE
+}
