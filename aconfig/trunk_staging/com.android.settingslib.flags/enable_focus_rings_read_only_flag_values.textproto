@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "enable_focus_rings_read_only"
+  state: ENABLED
+  permission: READ_ONLY
+}
