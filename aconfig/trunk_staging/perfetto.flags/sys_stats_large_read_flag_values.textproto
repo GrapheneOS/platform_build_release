@@ -1,0 +1,6 @@
+flag_value {
+  package: "perfetto.flags"
+  name: "sys_stats_large_read"
+  state: ENABLED
+  permission: READ_ONLY
+}
