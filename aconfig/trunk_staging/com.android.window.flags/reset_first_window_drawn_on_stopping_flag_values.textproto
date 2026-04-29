@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "reset_first_window_drawn_on_stopping"
+  state: ENABLED
+  permission: READ_WRITE
+}
