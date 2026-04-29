@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "enforce_correct_package_in_scan_binder"
+  state: ENABLED
+  permission: READ_WRITE
+}
