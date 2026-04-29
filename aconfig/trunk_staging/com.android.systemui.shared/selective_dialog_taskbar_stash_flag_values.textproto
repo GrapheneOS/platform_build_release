@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.shared"
+  name: "selective_dialog_taskbar_stash"
+  state: ENABLED
+  permission: READ_WRITE
+}
