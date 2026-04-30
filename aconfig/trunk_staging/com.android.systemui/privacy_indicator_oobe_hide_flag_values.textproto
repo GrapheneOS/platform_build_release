@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "privacy_indicator_oobe_hide"
+  state: ENABLED
+  permission: READ_WRITE
+}
