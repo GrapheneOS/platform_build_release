@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "renderengine_track_vulkan_gpu_memory"
+  state: ENABLED
+  permission: READ_WRITE
+}
