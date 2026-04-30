@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "new_app_window_animations_full_opacity"
+  state: ENABLED
+  permission: READ_WRITE
+}
