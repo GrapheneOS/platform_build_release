@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "cleanup_inactive_broadcast_loopers"
+  state: ENABLED
+  permission: READ_WRITE
+}
