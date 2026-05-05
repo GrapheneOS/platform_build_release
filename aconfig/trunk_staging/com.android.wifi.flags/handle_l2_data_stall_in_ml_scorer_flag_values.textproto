@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "handle_l2_data_stall_in_ml_scorer"
+  state: ENABLED
+  permission: READ_WRITE
+}
