@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "bold_text_retained_from_suw_after_restore"
+  state: ENABLED
+  permission: READ_WRITE
+}
