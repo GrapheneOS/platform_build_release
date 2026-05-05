@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "logical_display_event_controller_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
