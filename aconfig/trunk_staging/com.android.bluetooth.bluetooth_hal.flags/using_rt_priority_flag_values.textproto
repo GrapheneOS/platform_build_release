@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.bluetooth_hal.flags"
+  name: "using_rt_priority"
+  state: ENABLED
+  permission: READ_WRITE
+}
