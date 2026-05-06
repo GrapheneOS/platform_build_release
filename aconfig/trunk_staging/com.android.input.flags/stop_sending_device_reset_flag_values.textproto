@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "stop_sending_device_reset"
+  state: ENABLED
+  permission: READ_WRITE
+}
