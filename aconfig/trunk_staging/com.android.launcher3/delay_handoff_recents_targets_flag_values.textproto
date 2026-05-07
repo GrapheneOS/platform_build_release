@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "delay_handoff_recents_targets"
+  state: ENABLED
+  permission: READ_WRITE
+}
