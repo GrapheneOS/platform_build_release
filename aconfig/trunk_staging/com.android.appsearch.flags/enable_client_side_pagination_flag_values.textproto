@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.appsearch.flags"
+  name: "enable_client_side_pagination"
+  state: ENABLED
+  permission: READ_WRITE
+}
