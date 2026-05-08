@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.usb.flags"
+  name: "enable_usbauth_async_io"
+  state: ENABLED
+  permission: READ_WRITE
+}
