@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "desktop_scrim_pass_pending_task_bounds_on_desk_activation"
+  state: ENABLED
+  permission: READ_WRITE
+}
