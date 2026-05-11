@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.hardware.input"
+  name: "enable_keyboard_a11y_confirmation_dialogs"
+  state: ENABLED
+  permission: READ_WRITE
+}
