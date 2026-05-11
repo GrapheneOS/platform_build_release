@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "do_not_set_native_driver_option_for_default_angle_query_result"
+  state: ENABLED
+  permission: READ_WRITE
+}
