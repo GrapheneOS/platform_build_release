@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_hide_minimize_button_in_fullscreen"
+  state: ENABLED
+  permission: READ_WRITE
+}
