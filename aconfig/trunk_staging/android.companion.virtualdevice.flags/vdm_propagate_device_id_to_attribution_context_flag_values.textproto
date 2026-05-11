@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.companion.virtualdevice.flags"
+  name: "vdm_propagate_device_id_to_attribution_context"
+  state: ENABLED
+  permission: READ_WRITE
+}
