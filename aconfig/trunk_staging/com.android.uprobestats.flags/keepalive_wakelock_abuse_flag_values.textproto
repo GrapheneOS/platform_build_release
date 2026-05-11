@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.uprobestats.flags"
+  name: "keepalive_wakelock_abuse"
+  state: ENABLED
+  permission: READ_WRITE
+}
