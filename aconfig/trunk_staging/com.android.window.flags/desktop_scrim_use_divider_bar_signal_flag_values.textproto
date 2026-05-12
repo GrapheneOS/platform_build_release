@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "desktop_scrim_use_divider_bar_signal"
+  state: ENABLED
+  permission: READ_WRITE
+}
