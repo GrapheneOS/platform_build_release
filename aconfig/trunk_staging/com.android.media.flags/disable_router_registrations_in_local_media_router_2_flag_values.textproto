@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.media.flags"
-  name: "disable_router_registrations_in_local_media_router_2"
-  state: ENABLED
-  permission: READ_WRITE
-}
