@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_add_discovering_pkg"
+  state: ENABLED
+  permission: READ_WRITE
+}
