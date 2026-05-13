@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "user_lockscreen_knowledge_factor_changed_broadcast"
+  state: ENABLED
+  permission: READ_WRITE
+}
