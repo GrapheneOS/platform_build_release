@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_merge_optional_codecs_enable_disable_api"
+  state: ENABLED
+  permission: READ_WRITE
+}
