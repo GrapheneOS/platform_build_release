@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "improve_advertise_data_parser_api"
+  state: ENABLED
+  permission: READ_WRITE
+}
