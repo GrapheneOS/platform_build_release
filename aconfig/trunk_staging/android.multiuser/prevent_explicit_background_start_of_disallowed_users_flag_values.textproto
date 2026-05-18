@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "prevent_explicit_background_start_of_disallowed_users"
+  state: ENABLED
+  permission: READ_WRITE
+}
