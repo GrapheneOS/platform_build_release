@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.intentresolver"
-  name: "shareousel_selection_shrink"
-  state: ENABLED
-  permission: READ_WRITE
-}
