@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.egl.flags"
+  name: "egl_loader_cache_loaded_driver_suffix"
+  state: ENABLED
+  permission: READ_WRITE
+}
