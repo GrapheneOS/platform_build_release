@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "refactor_uicc_profile_to_use_correct_card_state"
+  state: ENABLED
+  permission: READ_WRITE
+}
