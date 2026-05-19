@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_task_visibility_during_veiled_resize"
+  state: ENABLED
+  permission: READ_WRITE
+}
