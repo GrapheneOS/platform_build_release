@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.hardware.input"
+  name: "enable_notes_role_bookmarks_kb_shortcut"
+  state: ENABLED
+  permission: READ_WRITE
+}
