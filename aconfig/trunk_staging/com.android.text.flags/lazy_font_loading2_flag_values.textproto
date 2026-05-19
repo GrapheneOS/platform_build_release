@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.text.flags"
+  name: "lazy_font_loading2"
+  state: ENABLED
+  permission: READ_WRITE
+}
