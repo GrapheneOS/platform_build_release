@@ -1,0 +1,8 @@
+name: "RELEASE_AVF_ENABLE_WAYLAND_BRIDGE"
+namespace: "virtualization"
+description: "Enables Wayland bridge packaging in Terminal App."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
