@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "private_gatt_peer_address"
+  state: ENABLED
+  permission: READ_WRITE
+}
