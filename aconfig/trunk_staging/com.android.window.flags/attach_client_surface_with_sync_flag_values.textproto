@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "attach_client_surface_with_sync"
+  state: ENABLED
+  permission: READ_WRITE
+}
