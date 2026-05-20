@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "ignore_vis_when_desk_activation_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}
