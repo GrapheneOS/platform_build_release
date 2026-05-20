@@ -1,4 +1,0 @@
-name: "RELEASE_ACONFIG_FINALIZE_INTERNAL_MODE"
-value {
-  bool_value: true
-}
