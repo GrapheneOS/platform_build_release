@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.widget.flags"
+  name: "explore_by_touch_stop_overwriting_client_parent"
+  state: ENABLED
+  permission: READ_WRITE
+}
