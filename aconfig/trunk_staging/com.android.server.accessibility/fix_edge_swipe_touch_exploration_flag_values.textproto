@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "fix_edge_swipe_touch_exploration"
+  state: ENABLED
+  permission: READ_WRITE
+}
