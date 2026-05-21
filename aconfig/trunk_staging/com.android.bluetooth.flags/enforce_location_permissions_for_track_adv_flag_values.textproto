@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.bluetooth.flags"
-  name: "enforce_location_permissions_for_track_adv"
-  state: ENABLED
-  permission: READ_WRITE
-}
