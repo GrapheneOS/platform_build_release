@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.appfunctions.flags"
+  name: "close_observer_session_in_router"
+  state: ENABLED
+  permission: READ_WRITE
+}
