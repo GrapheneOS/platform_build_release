@@ -1,0 +1,8 @@
+name:  "RELEASE_D8_RELEASE_MODE_BY_DEFAULT"
+namespace:  "system_performance"
+description:  "Enables D8 release mode by default for all D8 usage"
+workflow:  LAUNCH
+containers:  "product"
+containers:  "system"
+containers:  "system_ext"
+containers:  "vendor"
