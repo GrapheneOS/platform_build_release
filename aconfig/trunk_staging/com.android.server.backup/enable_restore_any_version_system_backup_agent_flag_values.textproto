@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.backup"
+  name: "enable_restore_any_version_system_backup_agent"
+  state: ENABLED
+  permission: READ_ONLY
+}
