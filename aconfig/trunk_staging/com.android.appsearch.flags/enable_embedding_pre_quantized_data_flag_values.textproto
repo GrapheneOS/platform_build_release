@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.appsearch.flags"
+  name: "enable_embedding_pre_quantized_data"
+  state: ENABLED
+  permission: READ_WRITE
+}
