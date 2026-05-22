@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "set_source_invisible_on_multi_window_mode"
+  state: ENABLED
+  permission: READ_WRITE
+}
