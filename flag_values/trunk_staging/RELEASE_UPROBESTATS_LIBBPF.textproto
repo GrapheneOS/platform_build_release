@@ -1,0 +1,4 @@
+name: "RELEASE_UPROBESTATS_LIBBPF"
+value {
+  bool_value: true
+}
