@@ -1,0 +1,8 @@
+name: "RELEASE_AUDIO_RTS_ENABLED"
+namespace: "acmrq"
+description: "b/502421558 Enables the Audio Reliability Test Suite within CTS Verifier."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
