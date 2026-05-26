@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "desktop_scrim_always_use_altered_task_bounds_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}
