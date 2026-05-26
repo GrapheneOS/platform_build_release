@@ -1,0 +1,8 @@
+name: "RELEASE_KERNEL_AKITA_USE_SOONG_CIPD"
+namespace: "pixel_kernel"
+description: "Controls whether to use CIPD for prebuilt kernel ingestion"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "vendor"
