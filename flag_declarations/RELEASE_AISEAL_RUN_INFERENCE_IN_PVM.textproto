@@ -1,0 +1,8 @@
+name: "RELEASE_AISEAL_RUN_INFERENCE_IN_PVM"
+namespace: "virtualization"
+description: "Enables running inference on NPU inside the AiSeal pVM"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
