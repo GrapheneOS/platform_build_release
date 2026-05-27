@@ -1,0 +1,11 @@
+name: "RELEASE_SISO_RACING"
+namespace: "build"
+description: "Enables Siso's `racing` mode."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
