@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.net.wifi.flags"
+  name: "wifi_scan_result_interceptor"
+  state: ENABLED
+  permission: READ_WRITE
+}
