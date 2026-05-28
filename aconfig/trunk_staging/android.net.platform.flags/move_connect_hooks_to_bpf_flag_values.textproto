@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.net.platform.flags"
+  name: "move_connect_hooks_to_bpf"
+  state: ENABLED
+  permission: READ_WRITE
+}
