@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "disable_home_animation_when_sliding_to_desk"
+  state: ENABLED
+  permission: READ_WRITE
+}
