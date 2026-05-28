@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.feature.flags"
+  name: "face_down_detector_wakelock_optimization"
+  state: ENABLED
+  permission: READ_WRITE
+}
