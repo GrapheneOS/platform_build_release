@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_shell_slide_in_for_running_task_from_taskbar"
+  state: ENABLED
+  permission: READ_WRITE
+}
