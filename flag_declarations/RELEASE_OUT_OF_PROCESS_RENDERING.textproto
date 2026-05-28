@@ -1,0 +1,8 @@
+name: "RELEASE_OUT_OF_PROCESS_RENDERING"
+namespace: "window_surfaces"
+description: "b/448153717: Enable out of process rendering"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "external"
