@@ -1,8 +1,0 @@
-name: "RELEASE_FINGERPRINT_ACONFIG_PACKAGES"
-namespace: "core_experiments_team_internal"
-description: "Control using fingerprints to guard cross-package reads."
-workflow: LAUNCH
-containers: "product"
-containers: "system"
-containers: "system_ext"
-containers: "vendor"
