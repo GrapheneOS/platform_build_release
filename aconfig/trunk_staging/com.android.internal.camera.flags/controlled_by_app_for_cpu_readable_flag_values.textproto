@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.internal.camera.flags"
-  name: "controlled_by_app_for_cpu_readable"
-  state: ENABLED
-  permission: READ_WRITE
-}
