@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "navbar_recents_handle_fade"
+  state: ENABLED
+  permission: READ_WRITE
+}
