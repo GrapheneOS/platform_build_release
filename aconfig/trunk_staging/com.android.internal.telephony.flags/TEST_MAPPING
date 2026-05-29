@@ -1,0 +1,12 @@
+{
+  "sysui-unit-test": [
+    {
+      "name": "SystemUITests_presubmit",
+      "options": [
+        {
+          "include-filter": "com.android.systemui.statusbar.pipeline.*"
+        }
+      ]
+    }
+  ]
+}
