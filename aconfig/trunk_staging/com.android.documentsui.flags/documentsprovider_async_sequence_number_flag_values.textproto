@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.documentsui.flags"
-  name: "documentsprovider_async_sequence_number"
-  state: ENABLED
-  permission: READ_ONLY
-}
