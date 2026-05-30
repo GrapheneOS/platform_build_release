@@ -1,0 +1,8 @@
+name: "RELEASE_PROTOLOG_OPTIMIZE_INPUTS"
+namespace: "backstage_power"
+description: "Gates ProtoLog input optimizations. True: pruned WM list, no AM. False: wildcard WM, wildcard AM (legacy)."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
