@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "atomic_mode_set_downgrade_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
