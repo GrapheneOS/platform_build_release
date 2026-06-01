@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "singleton_process_permission_feature"
+  state: ENABLED
+  permission: READ_WRITE
+}
