@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "default_focus_dialog_fingerprint_enroll"
+  state: ENABLED
+  permission: READ_WRITE
+}
