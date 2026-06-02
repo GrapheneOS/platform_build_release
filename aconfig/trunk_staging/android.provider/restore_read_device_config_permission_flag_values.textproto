@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.provider"
+  name: "restore_read_device_config_permission"
+  state: ENABLED
+  permission: READ_WRITE
+}
