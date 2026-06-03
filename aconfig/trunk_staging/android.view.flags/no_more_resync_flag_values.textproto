@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "no_more_resync"
+  state: ENABLED
+  permission: READ_WRITE
+}
