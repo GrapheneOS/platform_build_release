@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.aiseal"
+  name: "aiseal_enable_ramdump"
+  state: ENABLED
+  permission: READ_WRITE
+}
