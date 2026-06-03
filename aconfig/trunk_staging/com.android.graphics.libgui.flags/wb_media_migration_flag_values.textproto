@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.libgui.flags"
+  name: "wb_media_migration"
+  state: ENABLED
+  permission: READ_ONLY
+}
