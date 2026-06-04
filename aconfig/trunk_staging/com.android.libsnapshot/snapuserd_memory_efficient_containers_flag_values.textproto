@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.libsnapshot"
+  name: "snapuserd_memory_efficient_containers"
+  state: ENABLED
+  permission: READ_ONLY
+}
