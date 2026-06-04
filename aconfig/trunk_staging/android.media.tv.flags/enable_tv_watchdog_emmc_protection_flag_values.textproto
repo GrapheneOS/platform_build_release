@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.tv.flags"
+  name: "enable_tv_watchdog_emmc_protection"
+  state: ENABLED
+  permission: READ_WRITE
+}
