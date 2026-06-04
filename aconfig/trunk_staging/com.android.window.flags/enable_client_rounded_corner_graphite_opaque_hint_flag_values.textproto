@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_client_rounded_corner_graphite_opaque_hint"
+  state: ENABLED
+  permission: READ_WRITE
+}
