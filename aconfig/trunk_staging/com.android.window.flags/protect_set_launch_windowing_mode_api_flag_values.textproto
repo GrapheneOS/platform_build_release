@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.window.flags"
-  name: "protect_set_launch_windowing_mode_api"
-  state: ENABLED
-  permission: READ_WRITE
-}
