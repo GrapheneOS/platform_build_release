@@ -1,0 +1,9 @@
+# Flag to toggle between TrichromeChrome and Standalone Chrome.
+# When true, the build will use the "Chrome.apk" binaries.
+# When false (default), it will use "TrichromeChrome.apk".
+name: "RELEASE_USE_STANDALONE_CHROME"
+namespace: "webview"
+description: "Controls whether to use standalone Chrome instead of TrichromeChrome."
+workflow: LAUNCH
+containers: "product"
+containers: "system"

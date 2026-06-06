@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "batch_scan_uses_on_alarm_listener"
+  state: ENABLED
+  permission: READ_WRITE
+}

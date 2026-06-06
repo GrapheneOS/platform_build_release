@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.deviceidle"
+  name: "support_allow_while_idle_quota_zero"
+  state: ENABLED
+  permission: READ_WRITE
+}

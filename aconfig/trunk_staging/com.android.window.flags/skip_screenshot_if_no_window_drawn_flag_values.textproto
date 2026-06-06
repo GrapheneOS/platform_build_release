@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "skip_screenshot_if_no_window_drawn"
+  state: ENABLED
+  permission: READ_WRITE
+}

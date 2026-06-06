@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "only_reconfigure_merged_devices_once"
+  state: ENABLED
+  permission: READ_WRITE
+}

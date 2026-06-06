@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_adjust_restored_bounds_in_fallback_display"
+  state: ENABLED
+  permission: READ_WRITE
+}

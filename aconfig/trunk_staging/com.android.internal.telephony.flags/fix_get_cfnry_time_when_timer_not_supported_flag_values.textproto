@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "fix_get_cfnry_time_when_timer_not_supported"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.stats_hal"
+  name: "vendor_pulled_atoms_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}

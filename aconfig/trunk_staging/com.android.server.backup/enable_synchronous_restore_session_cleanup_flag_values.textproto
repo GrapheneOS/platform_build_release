@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.backup"
+  name: "enable_synchronous_restore_session_cleanup"
+  state: ENABLED
+  permission: READ_WRITE
+}

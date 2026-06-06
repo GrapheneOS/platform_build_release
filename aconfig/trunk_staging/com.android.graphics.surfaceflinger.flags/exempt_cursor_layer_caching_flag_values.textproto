@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "exempt_cursor_layer_caching"
+  state: ENABLED
+  permission: READ_WRITE
+}

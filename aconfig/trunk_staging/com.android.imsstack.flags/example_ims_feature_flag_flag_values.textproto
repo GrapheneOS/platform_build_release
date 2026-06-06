@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.imsstack.flags"
+  name: "example_ims_feature_flag"
+  state: ENABLED
+  permission: READ_WRITE
+}

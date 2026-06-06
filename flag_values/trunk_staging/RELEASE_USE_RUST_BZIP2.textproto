@@ -1,0 +1,4 @@
+name: "RELEASE_USE_RUST_BZIP2"
+value {
+  bool_value: true
+}

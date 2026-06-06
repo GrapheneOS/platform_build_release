@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.playback.flags"
+  name: "add_uid_to_media_metrics_playback"
+  state: ENABLED
+  permission: READ_WRITE
+}

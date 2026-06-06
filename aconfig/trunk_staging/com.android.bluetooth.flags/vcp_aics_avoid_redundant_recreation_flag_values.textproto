@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "vcp_aics_avoid_redundant_recreation"
+  state: ENABLED
+  permission: READ_WRITE
+}

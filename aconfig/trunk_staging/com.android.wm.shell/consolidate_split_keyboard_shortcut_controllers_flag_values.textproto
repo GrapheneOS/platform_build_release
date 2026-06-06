@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "consolidate_split_keyboard_shortcut_controllers"
+  state: ENABLED
+  permission: READ_WRITE
+}

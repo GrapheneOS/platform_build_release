@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.documentsui.flags"
+  name: "use_documentsprovider_search_by_document_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

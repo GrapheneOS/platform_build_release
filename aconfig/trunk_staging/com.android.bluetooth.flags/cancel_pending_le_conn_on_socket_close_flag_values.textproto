@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "cancel_pending_le_conn_on_socket_close"
+  state: ENABLED
+  permission: READ_WRITE
+}

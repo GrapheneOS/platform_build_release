@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_get_supported_pcm_sample_rates"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_task_in_another_desk_relaunch_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,5 +1,5 @@
 name: "RELEASE_KERNEL_AKITA_VERSION"
-namespace: "android_UNKNOWN"
+namespace: "pixel_kernel"
 description: ""
 value: {
   string_value: ""

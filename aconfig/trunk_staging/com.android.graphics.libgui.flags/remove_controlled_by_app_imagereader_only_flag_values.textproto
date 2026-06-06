@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.libgui.flags"
+  name: "remove_controlled_by_app_imagereader_only"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "ignore_incall_mmi_for_emergency"
+  state: ENABLED
+  permission: READ_WRITE
+}

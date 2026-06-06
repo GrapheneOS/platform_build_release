@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "oem_call_screening_hook"
+  state: ENABLED
+  permission: READ_WRITE
+}

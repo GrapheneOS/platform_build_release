@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.vibrator"
+  name: "audio_coupled_haptics_ducking"
+  state: ENABLED
+  permission: READ_WRITE
+}

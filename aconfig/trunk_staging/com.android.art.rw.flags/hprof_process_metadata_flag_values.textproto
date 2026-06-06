@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "hprof_process_metadata"
+  state: ENABLED
+  permission: READ_WRITE
+}

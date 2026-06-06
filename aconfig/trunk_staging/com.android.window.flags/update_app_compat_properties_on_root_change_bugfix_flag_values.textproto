@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "update_app_compat_properties_on_root_change_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}

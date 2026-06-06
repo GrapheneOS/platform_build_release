@@ -1,0 +1,11 @@
+name: "RELEASE_AVF_VM_PROFILES"
+namespace: "virtualization"
+description: "Adds support for VM profiles"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"

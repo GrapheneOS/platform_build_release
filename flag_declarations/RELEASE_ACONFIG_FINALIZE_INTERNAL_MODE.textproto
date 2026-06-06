@@ -1,0 +1,8 @@
+name: "RELEASE_ACONFIG_FINALIZE_INTERNAL_MODE"
+namespace: "core_experiments_team_internal"
+description: "When true, exported flags will be finalized (RO-true) in default codegen."
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"

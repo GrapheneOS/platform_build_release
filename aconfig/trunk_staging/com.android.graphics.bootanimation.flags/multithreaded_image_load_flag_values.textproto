@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.bootanimation.flags"
+  name: "multithreaded_image_load"
+  state: ENABLED
+  permission: READ_WRITE
+}

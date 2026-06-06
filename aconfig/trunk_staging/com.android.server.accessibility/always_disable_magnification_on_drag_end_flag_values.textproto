@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "always_disable_magnification_on_drag_end"
+  state: ENABLED
+  permission: READ_WRITE
+}

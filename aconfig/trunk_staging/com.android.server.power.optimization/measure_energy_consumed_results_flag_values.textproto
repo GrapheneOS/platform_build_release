@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.optimization"
+  name: "measure_energy_consumed_results"
+  state: ENABLED
+  permission: READ_WRITE
+}

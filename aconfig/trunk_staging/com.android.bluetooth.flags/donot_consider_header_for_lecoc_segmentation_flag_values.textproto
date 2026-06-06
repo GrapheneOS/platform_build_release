@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "donot_consider_header_for_lecoc_segmentation"
+  state: ENABLED
+  permission: READ_WRITE
+}

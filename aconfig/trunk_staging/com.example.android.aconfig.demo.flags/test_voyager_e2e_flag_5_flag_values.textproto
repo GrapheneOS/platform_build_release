@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.example.android.aconfig.demo.flags"
+  name: "test_voyager_e2e_flag_5"
+  state: ENABLED
+  permission: READ_WRITE
+}

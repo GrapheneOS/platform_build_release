@@ -1,0 +1,8 @@
+name:  "RELEASE_ZYGOTE_AWARE_PAGE_TABLE_SHARING"
+namespace:  "kernel_memory_management"
+description:  "Enables Zygote-Aware Page Table Sharing (ZAPTS) to reduce memory by sharing page tables for consolidated system libraries (libsystem.so) across Zygote-forked processes. See go/zapts-1pager."
+value: {
+  bool_value: false
+}
+workflow:  LAUNCH
+containers:  "system"

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.companion.virtualdevice.flags"
+  name: "fix_computer_control_start_activity_identity"
+  state: ENABLED
+  permission: READ_WRITE
+}

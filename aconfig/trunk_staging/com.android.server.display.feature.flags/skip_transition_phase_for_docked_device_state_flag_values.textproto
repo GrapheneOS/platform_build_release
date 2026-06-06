@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "skip_transition_phase_for_docked_device_state"
+  state: ENABLED
+  permission: READ_WRITE
+}

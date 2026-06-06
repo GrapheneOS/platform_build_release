@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.audioserver"
+  name: "capture_offloaded_audio"
+  state: ENABLED
+  permission: READ_WRITE
+}

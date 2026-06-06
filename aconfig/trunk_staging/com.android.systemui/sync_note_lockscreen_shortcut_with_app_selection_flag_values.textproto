@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "sync_note_lockscreen_shortcut_with_app_selection"
+  state: ENABLED
+  permission: READ_WRITE
+}

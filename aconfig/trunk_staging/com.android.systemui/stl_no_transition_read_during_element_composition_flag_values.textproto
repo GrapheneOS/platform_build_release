@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "stl_no_transition_read_during_element_composition"
+  state: ENABLED
+  permission: READ_WRITE
+}

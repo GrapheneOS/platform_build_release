@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.appfunctions.flags"
+  name: "enable_deadlock_fix_in_set_enabled_api"
+  state: ENABLED
+  permission: READ_WRITE
+}

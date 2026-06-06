@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "use_base_intent_label_for_app_header_title"
+  state: ENABLED
+  permission: READ_WRITE
+}

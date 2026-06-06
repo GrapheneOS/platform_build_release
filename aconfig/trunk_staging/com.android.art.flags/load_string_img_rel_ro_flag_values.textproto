@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.flags"
+  name: "load_string_img_rel_ro"
+  state: ENABLED
+  permission: READ_ONLY
+}

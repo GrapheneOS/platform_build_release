@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "wipe_device_when_user_cannot_be_removed"
+  state: ENABLED
+  permission: READ_WRITE
+}

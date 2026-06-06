@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "stl_fling_delegate_use_target_content"
+  state: ENABLED
+  permission: READ_WRITE
+}

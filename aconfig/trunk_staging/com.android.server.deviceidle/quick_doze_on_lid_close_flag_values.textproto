@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.deviceidle"
+  name: "quick_doze_on_lid_close"
+  state: ENABLED
+  permission: READ_WRITE
+}

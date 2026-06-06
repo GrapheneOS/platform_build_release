@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "transparent_policy_reachability_position"
+  state: ENABLED
+  permission: READ_WRITE
+}

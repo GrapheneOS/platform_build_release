@@ -1,0 +1,4 @@
+name: "RELEASE_PROTOLOG_OPTIMIZE_INPUTS"
+value {
+  bool_value: true
+}

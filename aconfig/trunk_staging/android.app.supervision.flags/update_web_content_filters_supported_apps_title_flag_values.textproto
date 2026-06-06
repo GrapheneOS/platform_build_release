@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "update_web_content_filters_supported_apps_title"
+  state: ENABLED
+  permission: READ_WRITE
+}

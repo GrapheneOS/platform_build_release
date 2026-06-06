@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "preferred_activity_xml_scheme"
+  state: ENABLED
+  permission: READ_WRITE
+}

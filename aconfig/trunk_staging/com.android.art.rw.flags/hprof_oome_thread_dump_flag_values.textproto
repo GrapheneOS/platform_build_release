@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "hprof_oome_thread_dump"
+  state: ENABLED
+  permission: READ_WRITE
+}

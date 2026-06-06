@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "validate_bluetooth_name_in_platform_config"
+  state: ENABLED
+  permission: READ_WRITE
+}

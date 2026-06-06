@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.beta.flags"
+  name: "system_server_skip_role_permission_listener"
+  state: ENABLED
+  permission: READ_WRITE
+}

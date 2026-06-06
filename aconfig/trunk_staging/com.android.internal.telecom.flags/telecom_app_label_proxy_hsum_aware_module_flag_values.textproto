@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "telecom_app_label_proxy_hsum_aware_module"
+  state: ENABLED
+  permission: READ_WRITE
+}

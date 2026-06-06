@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "show_bugreport_on_system_user"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.job"
+  name: "intern_job_names_in_perfetto"
+  state: ENABLED
+  permission: READ_WRITE
+}

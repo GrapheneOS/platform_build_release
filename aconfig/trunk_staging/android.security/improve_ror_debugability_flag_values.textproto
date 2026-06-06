@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "improve_ror_debugability"
+  state: ENABLED
+  permission: READ_WRITE
+}

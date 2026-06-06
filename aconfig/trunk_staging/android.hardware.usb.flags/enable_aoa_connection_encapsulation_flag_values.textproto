@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.usb.flags"
+  name: "enable_aoa_connection_encapsulation"
+  state: ENABLED
+  permission: READ_WRITE
+}

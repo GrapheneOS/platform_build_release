@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "charging_ripple_dedicated_window_thread"
+  state: ENABLED
+  permission: READ_WRITE
+}

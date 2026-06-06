@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "synchronous_can_wake_directly_to_gone"
+  state: ENABLED
+  permission: READ_WRITE
+}

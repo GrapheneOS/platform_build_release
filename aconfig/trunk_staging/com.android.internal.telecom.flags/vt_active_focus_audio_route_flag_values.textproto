@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "vt_active_focus_audio_route"
+  state: ENABLED
+  permission: READ_WRITE
+}

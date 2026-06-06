@@ -32,20 +32,11 @@ per-file aconfig/?p??/*,aconfig/?p??/*/*=zoeyhsieh@google.com # For Nextfood pro
 per-file aconfig/*/*,aconfig/*/*/*=opg@google.com
 per-file aconfig/*/*,aconfig/*/*/*=tejaswiy@google.com
 
-per-file flag_values/*/RELEASE_BUILD_AFDO_PROFILE_VERSION.textproto = file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
-per-file flag_values/trunk*/RELEASE_BUILD_CLANG_SHORT_VERSION.textproto = file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
-per-file flag_values/trunk*/RELEASE_BUILD_CLANG_VERSION.textproto = file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
+per-file flag_values/*/RELEASE_BUILD_AFDO_PROFILE_VERSION.textproto=file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
+per-file flag_values/trunk*/RELEASE_BUILD_CLANG_SHORT_VERSION.textproto=file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
+per-file flag_values/trunk*/RELEASE_BUILD_CLANG_VERSION.textproto=file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
 
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_BASE_SDK_EXTENSION_VERSION.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_SDK_EXTENSION_VERSION.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_SDK_VERSION_FULL.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_SDK_VERSION.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_ALL_CODENAMES.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_ALL_PREVIEW_CODENAMES.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_CODENAME.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_KNOWN_CODENAMES.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
-per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_LAST_STABLE.textproto = file:platform/frameworks/base:/SDK_OWNERS # Android SDK
+include platform/build/release:main:/SDK_OWNERS
 
 jham@google.com # emergency backup #{LAST_RESORT_SUGGESTION}
 amithds@google.com # emergency backup #{LAST_RESORT_SUGGESTION}
-rassb@google.com # emergency backup #{LAST_RESORT_SUGGESTION}

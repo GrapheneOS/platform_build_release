@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.bootanimation.flags"
+  name: "boot_animation_2026"
+  state: ENABLED
+  permission: READ_WRITE
+}

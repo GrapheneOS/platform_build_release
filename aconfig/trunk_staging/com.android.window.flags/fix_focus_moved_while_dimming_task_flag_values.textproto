@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "fix_focus_moved_while_dimming_task"
+  state: ENABLED
+  permission: READ_WRITE
+}

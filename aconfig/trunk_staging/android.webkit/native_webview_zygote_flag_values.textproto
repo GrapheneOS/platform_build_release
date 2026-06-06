@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.webkit"
+  name: "native_webview_zygote"
+  state: ENABLED
+  permission: READ_WRITE
+}
