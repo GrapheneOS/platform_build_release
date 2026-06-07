@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.permissioncontroller.flags"
+  name: "auto_revoke_and_hibernation_live_data_refactor"
+  state: ENABLED
+  permission: READ_WRITE
+}
