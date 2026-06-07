@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.internal.telephony.flags"
-  name: "ensure_ims_dereg_for_rtt_when_voice_disabled"
-  state: ENABLED
-  permission: READ_WRITE
-}
