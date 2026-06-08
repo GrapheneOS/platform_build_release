@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.sdv.samples.flags"
+  name: "code_flag_blueprint_sdv"
+  state: ENABLED
+  permission: READ_WRITE
+}
