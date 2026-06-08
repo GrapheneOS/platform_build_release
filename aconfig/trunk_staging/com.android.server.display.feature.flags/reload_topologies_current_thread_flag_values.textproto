@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "reload_topologies_current_thread"
+  state: ENABLED
+  permission: READ_WRITE
+}
