@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.sdv.rpc.flags"
+  name: "rpc_ffi"
+  state: ENABLED
+  permission: READ_WRITE
+}
