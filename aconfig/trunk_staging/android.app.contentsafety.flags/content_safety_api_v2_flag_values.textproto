@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.contentsafety.flags"
+  name: "content_safety_api_v2"
+  state: ENABLED
+  permission: READ_WRITE
+}
