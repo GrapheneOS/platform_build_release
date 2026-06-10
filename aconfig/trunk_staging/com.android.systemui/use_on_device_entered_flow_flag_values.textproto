@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "use_on_device_entered_flow"
+  state: ENABLED
+  permission: READ_WRITE
+}
