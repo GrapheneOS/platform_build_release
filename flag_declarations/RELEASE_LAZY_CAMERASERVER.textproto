@@ -1,0 +1,5 @@
+name: "RELEASE_LAZY_CAMERASERVER"
+namespace: "camera_platform"
+description: "Enables lazy cameraserver"
+workflow: LAUNCH
+containers: "system"
