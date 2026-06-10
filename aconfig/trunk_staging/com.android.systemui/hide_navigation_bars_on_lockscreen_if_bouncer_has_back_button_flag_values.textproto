@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "hide_navigation_bars_on_lockscreen_if_bouncer_has_back_button"
+  state: ENABLED
+  permission: READ_WRITE
+}
