@@ -1,0 +1,11 @@
+name: "RELEASE_GRAPHICS_MODULE"
+namespace: "gpu"
+description: "If true, then graphics module is enabled as an apex"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
