@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "remove_second_uuid_from_codepath"
+  state: ENABLED
+  permission: READ_WRITE
+}
