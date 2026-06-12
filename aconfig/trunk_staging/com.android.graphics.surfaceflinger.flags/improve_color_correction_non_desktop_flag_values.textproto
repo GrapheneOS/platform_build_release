@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.graphics.surfaceflinger.flags"
-  name: "bugfix_clear_present_fence_when_display_off"
+  name: "improve_color_correction_non_desktop"
   state: ENABLED
   permission: READ_WRITE
 }

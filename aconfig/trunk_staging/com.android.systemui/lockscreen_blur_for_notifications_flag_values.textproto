@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "face_auth_avoid_dropped_statuses"
+  name: "lockscreen_blur_for_notifications"
   state: ENABLED
   permission: READ_WRITE
 }
