@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "zram_writeback_use_alarm_manager"
+  state: ENABLED
+  permission: READ_WRITE
+}
