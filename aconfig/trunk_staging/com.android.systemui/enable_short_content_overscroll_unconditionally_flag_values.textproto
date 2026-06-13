@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "notification_panel_animate_size"
+  name: "enable_short_content_overscroll_unconditionally"
   state: ENABLED
   permission: READ_WRITE
 }
