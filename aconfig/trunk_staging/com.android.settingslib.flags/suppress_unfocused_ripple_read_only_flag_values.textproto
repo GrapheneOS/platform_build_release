@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "suppress_unfocused_ripple_read_only"
+  state: ENABLED
+  permission: READ_ONLY
+}
