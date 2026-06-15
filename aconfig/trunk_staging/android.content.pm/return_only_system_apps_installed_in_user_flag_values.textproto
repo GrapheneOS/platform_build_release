@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "return_only_system_apps_installed_in_user"
+  state: ENABLED
+  permission: READ_ONLY
+}
