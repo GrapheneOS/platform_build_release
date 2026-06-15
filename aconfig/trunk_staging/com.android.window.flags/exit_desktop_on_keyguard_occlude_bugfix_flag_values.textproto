@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "exit_desktop_on_keyguard_occlude_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}
