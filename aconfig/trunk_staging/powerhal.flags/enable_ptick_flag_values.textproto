@@ -1,0 +1,6 @@
+flag_value {
+  package: "powerhal.flags"
+  name: "enable_ptick"
+  state: ENABLED
+  permission: READ_WRITE
+}
