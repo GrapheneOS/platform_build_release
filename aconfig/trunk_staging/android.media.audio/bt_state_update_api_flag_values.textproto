@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.audio"
+  name: "bt_state_update_api"
+  state: ENABLED
+  permission: READ_WRITE
+}
