@@ -1,0 +1,6 @@
+flag_value {
+  package: "powerhal.flags"
+  name: "increase_cpu_load_reset_duration"
+  state: ENABLED
+  permission: READ_WRITE
+}
