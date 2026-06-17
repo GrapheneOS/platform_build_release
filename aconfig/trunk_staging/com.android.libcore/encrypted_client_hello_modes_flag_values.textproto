@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.libcore"
+  name: "encrypted_client_hello_modes"
+  state: ENABLED
+  permission: READ_ONLY
+}
