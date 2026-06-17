@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.memory.guardian.flags"
+  name: "heap_dump_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}

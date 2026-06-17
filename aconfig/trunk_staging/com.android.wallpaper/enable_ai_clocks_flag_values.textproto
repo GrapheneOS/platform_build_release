@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wallpaper"
+  name: "enable_ai_clocks"
+  state: ENABLED
+  permission: READ_WRITE
+}
