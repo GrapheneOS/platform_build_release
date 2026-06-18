@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_adjust_sbc_bitpool"
+  state: ENABLED
+  permission: READ_WRITE
+}
