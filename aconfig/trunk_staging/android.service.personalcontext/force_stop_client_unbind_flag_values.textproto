@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "force_stop_client_unbind"
+  state: ENABLED
+  permission: READ_WRITE
+}
