@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "headline_umo"
+  state: ENABLED
+  permission: READ_WRITE
+}
