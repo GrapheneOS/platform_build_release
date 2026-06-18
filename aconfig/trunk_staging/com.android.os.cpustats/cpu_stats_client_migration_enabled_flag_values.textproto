@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.os.cpustats"
+  name: "cpu_stats_client_migration_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
