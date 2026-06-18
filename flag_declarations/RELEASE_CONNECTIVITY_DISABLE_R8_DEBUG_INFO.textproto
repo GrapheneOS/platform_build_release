@@ -1,0 +1,8 @@
+name: "RELEASE_CONNECTIVITY_DISABLE_R8_DEBUG_INFO"
+namespace: "android_core_networking"
+description: "Flag to disable R8 debug info (dxflags --debug) in framework-connectivity"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "com.android.tethering"
