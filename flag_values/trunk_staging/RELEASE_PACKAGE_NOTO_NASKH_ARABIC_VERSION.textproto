@@ -1,0 +1,4 @@
+name: "RELEASE_PACKAGE_NOTO_NASKH_ARABIC_VERSION"
+value {
+  string_value: "2.019"
+}
