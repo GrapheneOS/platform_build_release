@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "show_cursor_on_secure_mirrors"
+  state: ENABLED
+  permission: READ_WRITE
+}
