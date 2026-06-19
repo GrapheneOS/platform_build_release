@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.net.platform.flags"
+  name: "enable_multi_proxy_system_platform"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "add_remote_power_off_disconnect_reason"
+  state: ENABLED
+  permission: READ_WRITE
+}
