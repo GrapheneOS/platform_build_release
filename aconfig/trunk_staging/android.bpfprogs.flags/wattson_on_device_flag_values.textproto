@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.bpfprogs.flags"
+  name: "wattson_on_device"
+  state: ENABLED
+  permission: READ_WRITE
+}

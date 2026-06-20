@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.intentresolver"
+  name: "fix_reported_bounds_rect"
+  state: ENABLED
+  permission: READ_WRITE
+}
