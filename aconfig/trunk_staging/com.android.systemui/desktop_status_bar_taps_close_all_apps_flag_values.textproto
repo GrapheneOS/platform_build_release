@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "desktop_status_bar_taps_close_all_apps"
+  state: ENABLED
+  permission: READ_WRITE
+}
