@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "deprecate_window_opt_out_edge_to_edge_enforcement"
+  state: ENABLED
+  permission: READ_WRITE
+}
