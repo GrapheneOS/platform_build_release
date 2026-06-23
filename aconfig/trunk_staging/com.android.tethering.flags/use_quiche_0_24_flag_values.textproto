@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.tethering.flags"
+  name: "use_quiche_0_24"
+  state: ENABLED
+  permission: READ_WRITE
+}
