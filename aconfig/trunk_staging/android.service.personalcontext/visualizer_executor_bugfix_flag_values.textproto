@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.service.personalcontext"
-  name: "visualizer_executor_bugfix"
-  state: ENABLED
-  permission: READ_WRITE
-}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "nm_remove_must_have_flags"
+  state: ENABLED
+  permission: READ_WRITE
+}
