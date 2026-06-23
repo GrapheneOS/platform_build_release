@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "aapm_pass_status_to_bootloader"
+  state: ENABLED
+  permission: READ_WRITE
+}
