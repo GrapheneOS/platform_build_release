@@ -1,0 +1,4 @@
+name: "RELEASE_ART_ENABLE_BUILD_TIME_DEXOPT"
+value {
+  bool_value: true
+}
