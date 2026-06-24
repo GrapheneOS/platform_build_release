@@ -1,0 +1,4 @@
+name: "RELEASE_OUT_OF_PROCESS_RENDERING"
+value {
+  bool_value: true
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.job"
+  name: "desktop_idleness_tracker_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
