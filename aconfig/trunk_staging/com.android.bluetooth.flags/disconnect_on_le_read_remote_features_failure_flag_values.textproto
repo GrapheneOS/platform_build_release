@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "disconnect_on_le_read_remote_features_failure"
+  state: ENABLED
+  permission: READ_WRITE
+}
