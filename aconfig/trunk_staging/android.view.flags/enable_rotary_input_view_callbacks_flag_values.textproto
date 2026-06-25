@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "enable_rotary_input_view_callbacks"
+  state: ENABLED
+  permission: READ_WRITE
+}
