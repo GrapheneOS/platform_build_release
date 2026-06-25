@@ -1,8 +1,0 @@
-name: "RELEASE_AOAD_USE_RUST"
-namespace: "usb"
-description: "Switch the aoad daemon from C++ to the Rust implementation."
-value: {
-  bool_value: false
-}
-workflow: LAUNCH
-containers: "system"

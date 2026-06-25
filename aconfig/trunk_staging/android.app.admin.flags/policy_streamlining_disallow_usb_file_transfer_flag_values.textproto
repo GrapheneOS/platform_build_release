@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "policy_streamlining_disallow_usb_file_transfer"
+  state: ENABLED
+  permission: READ_WRITE
+}

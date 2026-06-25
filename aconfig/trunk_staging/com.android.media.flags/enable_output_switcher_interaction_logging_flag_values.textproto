@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.media.flags"
-  name: "enable_output_switcher_interaction_logging"
-  state: ENABLED
-  permission: READ_WRITE
-}
