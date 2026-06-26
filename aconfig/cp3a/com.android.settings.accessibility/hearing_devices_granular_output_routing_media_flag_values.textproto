@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.accessibility"
+  name: "hearing_devices_granular_output_routing_media"
+  state: ENABLED
+  permission: READ_ONLY
+}

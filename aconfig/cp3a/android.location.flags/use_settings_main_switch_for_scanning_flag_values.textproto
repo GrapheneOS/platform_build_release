@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.location.flags"
+  name: "use_settings_main_switch_for_scanning"
+  state: ENABLED
+  permission: READ_ONLY
+}

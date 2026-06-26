@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.clipboard"
+  name: "trusted_paste_key_events_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "suppress_apm_wifi_notification_on_restricted_watches"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "separate_starting_window_records"
+  state: ENABLED
+  permission: READ_ONLY
+}

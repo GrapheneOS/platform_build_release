@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "dismiss_action_does_not_run_cancel_action"
+  state: ENABLED
+  permission: READ_ONLY
+}

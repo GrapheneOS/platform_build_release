@@ -1,0 +1,4 @@
+name: "RELEASE_MEDIA3_MIGRATION_FOR_MEDIAPROVIDER"
+value {
+  bool_value: true
+}

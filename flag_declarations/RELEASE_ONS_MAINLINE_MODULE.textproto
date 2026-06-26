@@ -1,0 +1,11 @@
+name:  "RELEASE_ONS_MAINLINE_MODULE"
+namespace:  "telephony"
+description:  "Flag to enable ONS mainline module"
+value: {
+  bool_value: false
+}
+workflow:  LAUNCH
+containers:  "product"
+containers:  "system"
+containers:  "system_ext"
+containers:  "vendor"

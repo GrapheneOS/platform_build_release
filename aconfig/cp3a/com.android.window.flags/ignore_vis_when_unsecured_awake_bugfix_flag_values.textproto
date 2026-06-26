@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "ignore_vis_when_unsecured_awake_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

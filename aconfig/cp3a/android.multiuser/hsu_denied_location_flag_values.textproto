@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "hsu_denied_location"
+  state: ENABLED
+  permission: READ_ONLY
+}

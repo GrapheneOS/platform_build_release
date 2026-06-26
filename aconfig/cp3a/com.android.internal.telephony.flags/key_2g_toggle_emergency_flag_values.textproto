@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "key_2g_toggle_emergency"
+  state: ENABLED
+  permission: READ_ONLY
+}

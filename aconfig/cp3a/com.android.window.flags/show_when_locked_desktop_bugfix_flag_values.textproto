@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "show_when_locked_desktop_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

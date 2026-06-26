@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "scroll_shade_on_bottom_notif_expand"
+  state: ENABLED
+  permission: READ_ONLY
+}

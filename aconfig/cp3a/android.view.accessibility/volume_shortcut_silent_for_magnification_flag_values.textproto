@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "volume_shortcut_silent_for_magnification"
+  state: ENABLED
+  permission: READ_ONLY
+}

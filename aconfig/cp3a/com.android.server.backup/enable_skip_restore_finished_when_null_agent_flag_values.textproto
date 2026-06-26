@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.backup"
+  name: "enable_skip_restore_finished_when_null_agent"
+  state: ENABLED
+  permission: READ_ONLY
+}

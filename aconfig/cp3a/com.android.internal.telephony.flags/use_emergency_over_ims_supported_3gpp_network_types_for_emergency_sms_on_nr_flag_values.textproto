@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "use_emergency_over_ims_supported_3gpp_network_types_for_emergency_sms_on_nr"
+  state: ENABLED
+  permission: READ_ONLY
+}

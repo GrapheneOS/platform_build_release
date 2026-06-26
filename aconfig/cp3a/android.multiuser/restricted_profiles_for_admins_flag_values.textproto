@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "restricted_profiles_for_admins"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_pinned_window_trusted_overlay"
+  state: ENABLED
+  permission: READ_ONLY
+}

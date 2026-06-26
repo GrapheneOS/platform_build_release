@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "allow_null_autofill_value_in_hint"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "desktop_scrim_move_to_display_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

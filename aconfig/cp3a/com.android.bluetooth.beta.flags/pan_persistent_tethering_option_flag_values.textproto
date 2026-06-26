@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.beta.flags"
+  name: "pan_persistent_tethering_option"
+  state: ENABLED
+  permission: READ_ONLY
+}

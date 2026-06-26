@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "magnification_fullscreen_border_fix_corners"
+  state: ENABLED
+  permission: READ_ONLY
+}

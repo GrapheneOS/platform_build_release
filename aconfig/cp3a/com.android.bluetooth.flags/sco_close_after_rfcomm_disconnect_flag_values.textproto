@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "sco_close_after_rfcomm_disconnect"
+  state: ENABLED
+  permission: READ_ONLY
+}

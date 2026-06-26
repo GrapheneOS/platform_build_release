@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "simplify_window_movement"
+  state: ENABLED
+  permission: READ_ONLY
+}

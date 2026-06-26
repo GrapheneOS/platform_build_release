@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "fix_a11y_lock_screen_jank"
+  state: ENABLED
+  permission: READ_ONLY
+}

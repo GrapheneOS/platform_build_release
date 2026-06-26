@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.flags"
+  name: "downscale_uri_icons"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "force_laptop_mode_landscape_rotation"
+  state: ENABLED
+  permission: READ_ONLY
+}

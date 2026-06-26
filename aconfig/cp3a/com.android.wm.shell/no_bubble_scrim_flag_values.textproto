@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "no_bubble_scrim"
+  state: ENABLED
+  permission: READ_ONLY
+}

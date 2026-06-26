@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.shared"
+  name: "notification_sound_enabled_preference"
+  state: ENABLED
+  permission: READ_ONLY
+}

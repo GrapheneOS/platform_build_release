@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "incoming_ctkd_requirements"
+  state: ENABLED
+  permission: READ_ONLY
+}

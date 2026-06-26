@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "use_clipboard_calling_uid"
+  state: ENABLED
+  permission: READ_ONLY
+}

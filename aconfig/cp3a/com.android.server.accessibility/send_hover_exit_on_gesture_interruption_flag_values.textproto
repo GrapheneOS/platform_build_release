@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "send_hover_exit_on_gesture_interruption"
+  state: ENABLED
+  permission: READ_ONLY
+}

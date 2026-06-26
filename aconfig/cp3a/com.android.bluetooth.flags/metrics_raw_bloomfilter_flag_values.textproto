@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "metrics_raw_bloomfilter"
+  state: ENABLED
+  permission: READ_ONLY
+}

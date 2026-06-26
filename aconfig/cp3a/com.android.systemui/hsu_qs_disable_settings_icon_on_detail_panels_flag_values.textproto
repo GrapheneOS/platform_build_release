@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "hsu_qs_disable_settings_icon_on_detail_panels"
+  state: ENABLED
+  permission: READ_ONLY
+}

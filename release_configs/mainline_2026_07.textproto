@@ -1,0 +1,3 @@
+name: "mainline_2026_07"
+inherits: "mainline_2026_06"
+aconfig_value_sets: "aconfig_value_set-platform_build_release-mainline_2026_07"

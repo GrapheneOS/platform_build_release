@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_alt_tab_desk_switch_animations_in_shell"
+  state: ENABLED
+  permission: READ_ONLY
+}

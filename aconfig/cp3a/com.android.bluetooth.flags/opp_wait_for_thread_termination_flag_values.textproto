@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "opp_wait_for_thread_termination"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "use_pairing_algo_for_sc"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "keep_empty_desk_active_in_desktop_first_showing_home"
+  state: ENABLED
+  permission: READ_ONLY
+}

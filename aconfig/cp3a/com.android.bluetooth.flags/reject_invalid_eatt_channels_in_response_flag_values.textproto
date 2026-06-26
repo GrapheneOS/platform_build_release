@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "reject_invalid_eatt_channels_in_response"
+  state: ENABLED
+  permission: READ_ONLY
+}
