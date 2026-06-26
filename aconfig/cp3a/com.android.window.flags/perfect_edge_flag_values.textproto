@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "perfect_edge"
+  state: ENABLED
+  permission: READ_ONLY
+}

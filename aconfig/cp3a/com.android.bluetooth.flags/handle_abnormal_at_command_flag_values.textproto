@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "handle_abnormal_at_command"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "map_fix_memory_leak_in_content_observer"
+  state: ENABLED
+  permission: READ_ONLY
+}

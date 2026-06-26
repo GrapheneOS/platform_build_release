@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "accessibility_key_launch_suw_assistive_options_in_oobe"
+  state: ENABLED
+  permission: READ_ONLY
+}

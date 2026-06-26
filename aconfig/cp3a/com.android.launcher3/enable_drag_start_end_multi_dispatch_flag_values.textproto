@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_drag_start_end_multi_dispatch"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.accessibility"
+  name: "enable_a11y_menu_survey"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "fix_pip_with_bubble_transition"
+  state: ENABLED
+  permission: READ_ONLY
+}

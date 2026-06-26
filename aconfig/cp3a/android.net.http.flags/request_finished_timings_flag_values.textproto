@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.net.http.flags"
+  name: "request_finished_timings"
+  state: ENABLED
+  permission: READ_ONLY
+}

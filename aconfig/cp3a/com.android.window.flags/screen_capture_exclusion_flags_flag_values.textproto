@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "screen_capture_exclusion_flags"
+  state: ENABLED
+  permission: READ_ONLY
+}

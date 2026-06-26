@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "add_user_info_in_profile_off_deadline_alarm"
+  state: ENABLED
+  permission: READ_ONLY
+}

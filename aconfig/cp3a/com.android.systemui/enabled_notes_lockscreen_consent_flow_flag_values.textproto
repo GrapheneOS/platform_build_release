@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "enabled_notes_lockscreen_consent_flow"
+  state: ENABLED
+  permission: READ_ONLY
+}

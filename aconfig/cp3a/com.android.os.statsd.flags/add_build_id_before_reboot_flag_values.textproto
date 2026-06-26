@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.os.statsd.flags"
+  name: "add_build_id_before_reboot"
+  state: ENABLED
+  permission: READ_ONLY
+}

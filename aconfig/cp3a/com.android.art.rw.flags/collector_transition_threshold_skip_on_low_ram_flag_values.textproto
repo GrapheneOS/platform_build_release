@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "collector_transition_threshold_skip_on_low_ram"
+  state: ENABLED
+  permission: READ_ONLY
+}

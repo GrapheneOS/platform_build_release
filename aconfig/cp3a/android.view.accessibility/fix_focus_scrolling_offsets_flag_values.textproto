@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "fix_focus_scrolling_offsets"
+  state: ENABLED
+  permission: READ_ONLY
+}

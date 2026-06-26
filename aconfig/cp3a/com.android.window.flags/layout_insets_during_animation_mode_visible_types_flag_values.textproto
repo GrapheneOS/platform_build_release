@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "layout_insets_during_animation_mode_visible_types"
+  state: ENABLED
+  permission: READ_ONLY
+}

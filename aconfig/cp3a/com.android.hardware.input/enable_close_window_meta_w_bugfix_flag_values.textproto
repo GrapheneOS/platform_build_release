@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.hardware.input"
+  name: "enable_close_window_meta_w_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

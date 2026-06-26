@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "disable_desktop_windowing_full_immersive"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.content.storage.flags"
+  name: "esp_performance_optimizations"
+  state: ENABLED
+  permission: READ_ONLY
+}

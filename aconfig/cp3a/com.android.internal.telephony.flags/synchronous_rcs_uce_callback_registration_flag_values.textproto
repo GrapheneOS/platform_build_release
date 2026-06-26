@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "synchronous_rcs_uce_callback_registration"
+  state: ENABLED
+  permission: READ_ONLY
+}

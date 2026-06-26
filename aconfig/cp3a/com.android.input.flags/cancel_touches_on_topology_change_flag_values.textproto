@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "cancel_touches_on_topology_change"
+  state: ENABLED
+  permission: READ_ONLY
+}

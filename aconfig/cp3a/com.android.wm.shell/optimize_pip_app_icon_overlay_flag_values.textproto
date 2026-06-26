@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "optimize_pip_app_icon_overlay"
+  state: ENABLED
+  permission: READ_ONLY
+}

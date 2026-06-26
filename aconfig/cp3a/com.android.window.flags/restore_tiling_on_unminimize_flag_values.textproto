@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "restore_tiling_on_unminimize"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "hun_timer_pause_on_hover"
+  state: ENABLED
+  permission: READ_ONLY
+}

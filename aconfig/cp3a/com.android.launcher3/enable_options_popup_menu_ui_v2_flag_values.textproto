@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_options_popup_menu_ui_v2"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "appheader_launch_color_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

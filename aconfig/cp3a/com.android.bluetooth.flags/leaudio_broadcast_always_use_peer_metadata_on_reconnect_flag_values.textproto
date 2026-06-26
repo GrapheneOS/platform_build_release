@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_broadcast_always_use_peer_metadata_on_reconnect"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.providers.media.flags"
+  name: "enable_selection_params_follow_ups"
+  state: ENABLED
+  permission: READ_ONLY
+}

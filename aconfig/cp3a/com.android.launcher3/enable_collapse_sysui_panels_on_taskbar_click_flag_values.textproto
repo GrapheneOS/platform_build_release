@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_collapse_sysui_panels_on_taskbar_click"
+  state: ENABLED
+  permission: READ_ONLY
+}

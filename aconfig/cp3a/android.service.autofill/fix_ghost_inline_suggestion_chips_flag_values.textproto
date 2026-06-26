@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.autofill"
+  name: "fix_ghost_inline_suggestion_chips"
+  state: ENABLED
+  permission: READ_ONLY
+}

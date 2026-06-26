@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_opp_batch_cancel_issues"
+  state: ENABLED
+  permission: READ_ONLY
+}

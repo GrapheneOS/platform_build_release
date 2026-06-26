@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "refactor_empty_desk_launch"
+  state: ENABLED
+  permission: READ_ONLY
+}

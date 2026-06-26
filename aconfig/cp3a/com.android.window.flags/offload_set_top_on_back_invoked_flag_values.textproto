@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "offload_set_top_on_back_invoked"
+  state: ENABLED
+  permission: READ_ONLY
+}

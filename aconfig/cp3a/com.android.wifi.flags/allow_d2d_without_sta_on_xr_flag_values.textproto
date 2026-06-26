@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "allow_d2d_without_sta_on_xr"
+  state: ENABLED
+  permission: READ_ONLY
+}

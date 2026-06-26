@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "media_compose_surface_effects"
+  state: ENABLED
+  permission: READ_ONLY
+}

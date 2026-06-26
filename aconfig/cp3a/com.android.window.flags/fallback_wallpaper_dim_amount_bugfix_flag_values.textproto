@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "fallback_wallpaper_dim_amount_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

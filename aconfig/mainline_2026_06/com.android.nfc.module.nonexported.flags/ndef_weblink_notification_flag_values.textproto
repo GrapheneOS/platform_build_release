@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.nfc.module.nonexported.flags"
+  name: "ndef_weblink_notification"
+  state: ENABLED
+  permission: READ_ONLY
+}

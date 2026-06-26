@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "trampoline_launch_task_cleanup"
+  state: ENABLED
+  permission: READ_ONLY
+}

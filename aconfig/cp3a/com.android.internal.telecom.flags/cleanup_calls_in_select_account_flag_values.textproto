@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "cleanup_calls_in_select_account"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_self_reconnection_loop"
+  state: ENABLED
+  permission: READ_ONLY
+}

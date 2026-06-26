@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.example.android.aconfig.demo.flags"
+  name: "platform_beta_release_config_test_flag"
+  state: ENABLED
+  permission: READ_ONLY
+}

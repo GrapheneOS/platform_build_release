@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "fix_desk_switch_alpha_animation"
+  state: ENABLED
+  permission: READ_ONLY
+}

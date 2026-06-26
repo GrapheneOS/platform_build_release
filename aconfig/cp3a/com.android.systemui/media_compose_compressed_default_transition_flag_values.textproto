@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "media_compose_compressed_default_transition"
+  state: ENABLED
+  permission: READ_ONLY
+}
