@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.openxr.flags"
+  name: "openxr_loader_flag"
+  state: ENABLED
+  permission: READ_WRITE
+}
