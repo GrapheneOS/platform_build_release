@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.intentresolver"
+  name: "tap_share_notification"
+  state: ENABLED
+  permission: READ_ONLY
+}

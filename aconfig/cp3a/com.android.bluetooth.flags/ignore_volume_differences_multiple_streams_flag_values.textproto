@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "ignore_volume_differences_multiple_streams"
+  state: ENABLED
+  permission: READ_ONLY
+}

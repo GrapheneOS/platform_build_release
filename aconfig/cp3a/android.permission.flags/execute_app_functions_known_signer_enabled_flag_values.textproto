@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "execute_app_functions_known_signer_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

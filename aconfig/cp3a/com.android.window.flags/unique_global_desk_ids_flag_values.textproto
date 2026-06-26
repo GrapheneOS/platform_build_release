@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "unique_global_desk_ids"
+  state: ENABLED
+  permission: READ_ONLY
+}

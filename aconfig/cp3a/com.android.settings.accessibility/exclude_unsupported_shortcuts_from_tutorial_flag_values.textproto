@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.accessibility"
+  name: "exclude_unsupported_shortcuts_from_tutorial"
+  state: ENABLED
+  permission: READ_ONLY
+}

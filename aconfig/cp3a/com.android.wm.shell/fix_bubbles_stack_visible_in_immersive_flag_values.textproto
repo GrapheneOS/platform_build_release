@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "fix_bubbles_stack_visible_in_immersive"
+  state: ENABLED
+  permission: READ_ONLY
+}

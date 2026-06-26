@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "soft_leaudio_health_disable"
+  state: ENABLED
+  permission: READ_ONLY
+}

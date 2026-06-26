@@ -1,0 +1,4 @@
+name: "RELEASE_AVF_VM_PROFILES"
+value {
+  bool_value: true
+}

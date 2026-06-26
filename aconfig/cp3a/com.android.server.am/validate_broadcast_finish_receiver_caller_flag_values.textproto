@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "validate_broadcast_finish_receiver_caller"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "disconnect_other_domain_calls_on_emergency_redial"
+  state: ENABLED
+  permission: READ_ONLY
+}

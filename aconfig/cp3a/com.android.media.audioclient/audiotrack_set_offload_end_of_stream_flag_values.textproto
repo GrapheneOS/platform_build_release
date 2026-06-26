@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.audioclient"
+  name: "audiotrack_set_offload_end_of_stream"
+  state: ENABLED
+  permission: READ_ONLY
+}

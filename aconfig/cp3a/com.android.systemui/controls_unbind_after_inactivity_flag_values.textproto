@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "controls_unbind_after_inactivity"
+  state: ENABLED
+  permission: READ_ONLY
+}

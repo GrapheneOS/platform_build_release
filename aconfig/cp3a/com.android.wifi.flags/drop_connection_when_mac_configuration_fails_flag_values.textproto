@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "drop_connection_when_mac_configuration_fails"
+  state: ENABLED
+  permission: READ_ONLY
+}

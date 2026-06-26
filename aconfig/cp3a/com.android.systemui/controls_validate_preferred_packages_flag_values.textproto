@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "controls_validate_preferred_packages"
+  state: ENABLED
+  permission: READ_ONLY
+}

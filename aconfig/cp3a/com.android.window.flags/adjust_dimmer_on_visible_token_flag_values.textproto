@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "adjust_dimmer_on_visible_token"
+  state: ENABLED
+  permission: READ_ONLY
+}

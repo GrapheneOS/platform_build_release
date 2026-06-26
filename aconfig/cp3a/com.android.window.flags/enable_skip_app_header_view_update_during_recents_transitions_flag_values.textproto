@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_skip_app_header_view_update_during_recents_transitions"
+  state: ENABLED
+  permission: READ_ONLY
+}

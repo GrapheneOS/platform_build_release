@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "activity_start_interceptor_speedbumps"
+  state: ENABLED
+  permission: READ_ONLY
+}

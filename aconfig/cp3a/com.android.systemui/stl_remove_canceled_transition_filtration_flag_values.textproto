@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "stl_remove_canceled_transition_filtration"
+  state: ENABLED
+  permission: READ_ONLY
+}

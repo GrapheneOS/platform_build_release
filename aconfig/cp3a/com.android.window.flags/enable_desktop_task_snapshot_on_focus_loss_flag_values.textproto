@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_desktop_task_snapshot_on_focus_loss"
+  state: ENABLED
+  permission: READ_ONLY
+}

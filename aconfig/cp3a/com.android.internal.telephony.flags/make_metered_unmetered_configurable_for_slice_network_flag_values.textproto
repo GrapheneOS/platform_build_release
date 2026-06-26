@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "make_metered_unmetered_configurable_for_slice_network"
+  state: ENABLED
+  permission: READ_ONLY
+}

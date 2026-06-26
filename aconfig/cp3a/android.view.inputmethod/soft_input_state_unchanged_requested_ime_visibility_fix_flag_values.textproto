@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "soft_input_state_unchanged_requested_ime_visibility_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

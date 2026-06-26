@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.permissioncontroller.flags"
+  name: "permission_settings_hsu_app_management"
+  state: ENABLED
+  permission: READ_ONLY
+}

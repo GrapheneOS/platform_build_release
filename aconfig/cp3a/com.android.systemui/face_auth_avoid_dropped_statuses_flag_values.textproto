@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "face_auth_avoid_dropped_statuses"
+  state: ENABLED
+  permission: READ_ONLY
+}

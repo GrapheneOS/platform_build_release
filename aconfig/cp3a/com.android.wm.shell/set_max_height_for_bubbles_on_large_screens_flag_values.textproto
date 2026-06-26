@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "set_max_height_for_bubbles_on_large_screens"
+  state: ENABLED
+  permission: READ_ONLY
+}

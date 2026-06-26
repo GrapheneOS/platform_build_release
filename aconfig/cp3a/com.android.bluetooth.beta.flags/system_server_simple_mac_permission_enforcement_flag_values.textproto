@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.beta.flags"
+  name: "system_server_simple_mac_permission_enforcement"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "udfps_dedicated_window_thread"
+  state: ENABLED
+  permission: READ_ONLY
+}

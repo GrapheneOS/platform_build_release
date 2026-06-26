@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "obtain_default_acct_handle_pin_mmi"
+  state: ENABLED
+  permission: READ_ONLY
+}

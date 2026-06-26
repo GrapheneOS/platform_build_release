@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_setconfig_collision_resolution"
+  state: ENABLED
+  permission: READ_ONLY
+}

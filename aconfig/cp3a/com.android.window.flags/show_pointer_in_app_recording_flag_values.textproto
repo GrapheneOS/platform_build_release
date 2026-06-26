@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "show_pointer_in_app_recording"
+  state: ENABLED
+  permission: READ_ONLY
+}

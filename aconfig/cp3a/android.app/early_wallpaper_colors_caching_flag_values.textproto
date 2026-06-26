@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "early_wallpaper_colors_caching"
+  state: ENABLED
+  permission: READ_ONLY
+}

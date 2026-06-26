@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "force_remove_admin_skip_feature_check_for_retail_demo"
+  state: ENABLED
+  permission: READ_ONLY
+}

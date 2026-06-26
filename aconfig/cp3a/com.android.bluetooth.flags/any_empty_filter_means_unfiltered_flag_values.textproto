@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "any_empty_filter_means_unfiltered"
+  state: ENABLED
+  permission: READ_ONLY
+}

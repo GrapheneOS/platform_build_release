@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "notification_accessible_dismiss_button"
+  state: ENABLED
+  permission: READ_ONLY
+}

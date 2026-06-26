@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "packet_reader_no_throw"
+  state: ENABLED
+  permission: READ_ONLY
+}

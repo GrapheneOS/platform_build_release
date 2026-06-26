@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.feature.flags"
+  name: "register_timeout_policy_listeners_when_system_ready"
+  state: ENABLED
+  permission: READ_ONLY
+}

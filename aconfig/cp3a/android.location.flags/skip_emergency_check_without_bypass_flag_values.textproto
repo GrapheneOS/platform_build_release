@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.location.flags"
+  name: "skip_emergency_check_without_bypass"
+  state: ENABLED
+  permission: READ_ONLY
+}

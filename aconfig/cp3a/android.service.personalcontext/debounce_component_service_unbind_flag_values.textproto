@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "debounce_component_service_unbind"
+  state: ENABLED
+  permission: READ_ONLY
+}

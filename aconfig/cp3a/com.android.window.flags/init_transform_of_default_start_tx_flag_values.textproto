@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "init_transform_of_default_start_tx"
+  state: ENABLED
+  permission: READ_ONLY
+}

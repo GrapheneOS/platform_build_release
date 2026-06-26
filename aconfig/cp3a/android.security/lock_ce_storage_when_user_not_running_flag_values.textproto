@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "lock_ce_storage_when_user_not_running"
+  state: ENABLED
+  permission: READ_ONLY
+}

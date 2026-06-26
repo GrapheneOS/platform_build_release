@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "use_top_opaque_background_color_for_caption"
+  state: ENABLED
+  permission: READ_ONLY
+}

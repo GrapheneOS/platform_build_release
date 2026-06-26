@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.shared"
+  name: "brightness_system_ui_dialog"
+  state: ENABLED
+  permission: READ_ONLY
+}

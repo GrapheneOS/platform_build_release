@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "bugfix_apply_selected_mode_on_hotplug"
+  state: ENABLED
+  permission: READ_ONLY
+}

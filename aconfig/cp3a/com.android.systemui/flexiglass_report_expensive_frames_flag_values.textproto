@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "flexiglass_report_expensive_frames"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "fix_a11y_service_connection_race"
+  state: ENABLED
+  permission: READ_ONLY
+}

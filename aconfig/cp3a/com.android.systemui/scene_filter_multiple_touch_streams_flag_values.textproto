@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "scene_filter_multiple_touch_streams"
+  state: ENABLED
+  permission: READ_ONLY
+}

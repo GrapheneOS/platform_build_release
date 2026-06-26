@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "stk_sms_packing"
+  state: ENABLED
+  permission: READ_ONLY
+}

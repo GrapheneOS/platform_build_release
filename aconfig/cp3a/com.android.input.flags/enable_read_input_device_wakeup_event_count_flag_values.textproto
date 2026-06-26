@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "enable_read_input_device_wakeup_event_count"
+  state: ENABLED
+  permission: READ_ONLY
+}

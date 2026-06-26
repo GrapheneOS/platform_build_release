@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "add_escape_hatch_for_stuck_voip"
+  state: ENABLED
+  permission: READ_ONLY
+}

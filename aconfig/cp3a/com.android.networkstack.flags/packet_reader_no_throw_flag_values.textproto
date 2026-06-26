@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.networkstack.flags"
+  name: "packet_reader_no_throw"
+  state: ENABLED
+  permission: READ_ONLY
+}

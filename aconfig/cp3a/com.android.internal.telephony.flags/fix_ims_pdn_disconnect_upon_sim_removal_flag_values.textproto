@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "fix_ims_pdn_disconnect_upon_sim_removal"
+  state: ENABLED
+  permission: READ_ONLY
+}
