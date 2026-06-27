@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.text.flags"
+  name: "add_supplemental_font"
+  state: ENABLED
+  permission: READ_WRITE
+}

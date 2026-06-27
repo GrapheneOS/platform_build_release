@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "talisman_crash_on_job_errors"
+  state: ENABLED
+  permission: READ_WRITE
+}

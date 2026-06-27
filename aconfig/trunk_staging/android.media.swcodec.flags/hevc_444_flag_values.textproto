@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.swcodec.flags"
+  name: "hevc_444"
+  state: ENABLED
+  permission: READ_WRITE
+}
