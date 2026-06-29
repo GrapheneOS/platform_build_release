@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "main_thread_idle_timer"
+  state: ENABLED
+  permission: READ_WRITE
+}
