@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "skip_nonowned_optional_app_image"
+  state: ENABLED
+  permission: READ_WRITE
+}
