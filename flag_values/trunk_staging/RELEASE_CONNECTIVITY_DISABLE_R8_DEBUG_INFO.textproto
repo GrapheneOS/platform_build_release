@@ -1,0 +1,4 @@
+name: "RELEASE_CONNECTIVITY_DISABLE_R8_DEBUG_INFO"
+value {
+  bool_value: true
+}
