@@ -1,0 +1,8 @@
+name: "RELEASE_SDK_JAVA_VERSION"
+namespace: "android_sdk"
+description: "Java version for platform SDK stubs compilation"
+workflow: MANUAL
+containers: "host"
+value: {
+  string_value: "1.8"
+}
