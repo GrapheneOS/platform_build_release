@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "policy_streamlining_user_configured_vpn"
+  state: ENABLED
+  permission: READ_WRITE
+}
