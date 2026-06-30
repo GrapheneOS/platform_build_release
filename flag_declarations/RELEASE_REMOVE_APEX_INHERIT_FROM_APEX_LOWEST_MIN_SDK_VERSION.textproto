@@ -1,0 +1,11 @@
+name: "RELEASE_REMOVE_APEX_INHERIT_FROM_APEX_LOWEST_MIN_SDK_VERSION"
+namespace: "build"
+description: "Remove apex_inherit from apex-lowest-min-sdk-version cc_defaults"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
