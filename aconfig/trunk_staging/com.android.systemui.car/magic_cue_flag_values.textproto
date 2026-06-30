@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.car"
+  name: "magic_cue"
+  state: ENABLED
+  permission: READ_WRITE
+}

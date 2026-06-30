@@ -19,15 +19,17 @@ morrislin@google.com # Temporary primary
 amhk@google.com # Temporary primary
 
 per-file release_configs/?p??.textproto=jainne@google.com # New platform release configs
-per-file aconfig/?p??/*,aconfig/?p??/*/*=bkhalife@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=chapin@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=jainne@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=lokeshgoel@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=lubomir@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=pscovanner@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=rajukulkarni@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=ramprasathd@google.com # For Nextfood promotion requests
-per-file aconfig/?p??/*,aconfig/?p??/*/*=zoeyhsieh@google.com # For Nextfood promotion requests
+per-file aconfig/?p??/*,aconfig/?p??/*/*=bkhalife@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=chapin@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=jainne@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=lokeshgoel@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=lubomir@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=pscovanner@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=rajukulkarni@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=ramprasathd@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+per-file aconfig/?p??/*,aconfig/?p??/*/*=zoeyhsieh@google.com # For Nextfood promotion requests #{LAST_RESORT_SUGGESTION}
+
+per-file flag_values/*,flag_values/*/*.textproto,aconfig/*=jainne@google.com # For migration topics #{LAST_RESORT_SUGGESTION}
 
 per-file aconfig/*/*,aconfig/*/*/*=opg@google.com
 per-file aconfig/*/*,aconfig/*/*/*=tejaswiy@google.com
