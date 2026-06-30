@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "gaming_and_streaming_slice"
+  state: ENABLED
+  permission: READ_WRITE
+}
