@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.os.statsd.flags"
+  name: "stats_event_overwrite_timestamp"
+  state: ENABLED
+  permission: READ_WRITE
+}
