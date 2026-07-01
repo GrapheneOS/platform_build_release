@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "all_apps_floating_search_bar"
+  state: ENABLED
+  permission: READ_WRITE
+}
