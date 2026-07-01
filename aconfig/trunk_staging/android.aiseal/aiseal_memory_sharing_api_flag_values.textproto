@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.aiseal"
+  name: "aiseal_memory_sharing_api"
+  state: ENABLED
+  permission: READ_WRITE
+}
