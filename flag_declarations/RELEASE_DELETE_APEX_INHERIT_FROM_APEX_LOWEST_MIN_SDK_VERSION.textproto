@@ -1,5 +1,5 @@
-name: "RELEASE_REMOVE_APEX_INHERIT_FROM_APEX_LOWEST_MIN_SDK_VERSION"
-namespace: "build"
+name: "RELEASE_DELETE_APEX_INHERIT_FROM_APEX_LOWEST_MIN_SDK_VERSION"
+namespace: "modularization"
 description: "Remove apex_inherit from apex-lowest-min-sdk-version cc_defaults"
 value: {
   bool_value: false
