@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.profcollect"
+  name: "enable_profcollect_service_uploader"
+  state: ENABLED
+  permission: READ_WRITE
+}
