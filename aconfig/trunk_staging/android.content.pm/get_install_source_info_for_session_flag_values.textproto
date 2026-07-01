@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "get_install_source_info_for_session"
+  state: ENABLED
+  permission: READ_WRITE
+}
