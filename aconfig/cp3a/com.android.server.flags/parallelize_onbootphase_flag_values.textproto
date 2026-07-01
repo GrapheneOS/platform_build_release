@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.flags"
+  name: "parallelize_onbootphase"
+  state: ENABLED
+  permission: READ_ONLY
+}
