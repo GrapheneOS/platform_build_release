@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.appwidget.flags"
+  name: "replaceable_remote_compose_player"
+  state: ENABLED
+  permission: READ_WRITE
+}
