@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "depth_controller_cleanup"
+  state: ENABLED
+  permission: READ_ONLY
+}
