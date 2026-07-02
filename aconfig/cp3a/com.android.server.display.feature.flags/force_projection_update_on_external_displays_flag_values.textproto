@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "force_projection_update_on_external_displays"
+  state: ENABLED
+  permission: READ_ONLY
+}
