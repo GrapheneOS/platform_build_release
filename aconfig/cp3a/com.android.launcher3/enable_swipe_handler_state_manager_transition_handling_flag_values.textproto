@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_swipe_handler_state_manager_transition_handling"
+  state: ENABLED
+  permission: READ_ONLY
+}
