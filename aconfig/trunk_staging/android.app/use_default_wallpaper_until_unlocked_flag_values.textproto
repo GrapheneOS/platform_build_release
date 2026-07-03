@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.app"
-  name: "use_default_wallpaper_until_unlocked"
-  state: ENABLED
-  permission: READ_WRITE
-}
