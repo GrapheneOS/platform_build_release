@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "end_going_away_transition_on_lockscreen_shown"
+  state: ENABLED
+  permission: READ_ONLY
+}
