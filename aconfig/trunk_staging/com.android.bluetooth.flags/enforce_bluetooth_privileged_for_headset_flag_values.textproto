@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "enforce_bluetooth_privileged_for_headset"
+  state: ENABLED
+  permission: READ_WRITE
+}
