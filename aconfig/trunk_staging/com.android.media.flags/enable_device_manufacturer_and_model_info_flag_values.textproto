@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.flags"
+  name: "enable_device_manufacturer_and_model_info"
+  state: ENABLED
+  permission: READ_WRITE
+}
