@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "notification_transparent_badge_ring"
+  state: ENABLED
+  permission: READ_WRITE
+}
