@@ -8,7 +8,8 @@ config" is TOO LATE to get the answer.  When feasible, use a Build Flag.
 
 # How it works
 
-At startup, Soong checks for a file named `soong_env/${TARGET_RELEASE}.json` in:
+At startup, Soong checks for a file named
+`build_config/soong_env/${TARGET_RELEASE}.json` in:
 - `build/release`
 - `vendor/google_shared/build/release`
 - `vendor/google/release`
@@ -24,11 +25,11 @@ The value of each environment variable used by Soong is:
 
 ## Syntax
 
-The file `soong_env/${TARGET_RELEASE}.json` contains a json object containing
-the `env_default` map: the name of the environment variable is the key, and the
-value to assign is the value.  For example, to set `SOONG_NINJA` to `siso` (when
-not already set) on `trunk_staging`, then `soong_env/trunk_staging.json` would
-contain:
+The file `build_config/soong_env/${TARGET_RELEASE}.json` contains a json object
+containing the `env_default` map: the name of the environment variable is the
+key, and the value to assign is the value.  For example, to set `SOONG_NINJA` to
+`siso` (when not already set) on `trunk_staging`, then
+`build_config/soong_env/trunk_staging.json` would contain:
 ```
 {
   "env_default: {
