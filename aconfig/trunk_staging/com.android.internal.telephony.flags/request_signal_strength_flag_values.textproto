@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "request_signal_strength"
+  state: ENABLED
+  permission: READ_WRITE
+}
