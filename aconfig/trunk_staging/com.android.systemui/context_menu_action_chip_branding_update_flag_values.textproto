@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "context_menu_action_chip_branding_update"
+  state: ENABLED
+  permission: READ_WRITE
+}
