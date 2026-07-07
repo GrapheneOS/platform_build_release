@@ -1,0 +1,4 @@
+name: "RELEASE_DELETE_APEX_INHERIT_FROM_APEX_LOWEST_MIN_SDK_VERSION"
+value {
+  bool_value: true
+}
