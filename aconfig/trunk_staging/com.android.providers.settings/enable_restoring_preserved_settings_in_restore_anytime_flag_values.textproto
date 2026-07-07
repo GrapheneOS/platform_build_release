@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.providers.settings"
+  name: "enable_restoring_preserved_settings_in_restore_anytime"
+  state: ENABLED
+  permission: READ_WRITE
+}
