@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "scan_pi_optimization_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
