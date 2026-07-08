@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.internal.telephony.flags"
-  name: "hide_non_active_opportunistic_subscriptions"
+  name: "ims_connection_retry_and_cleanup_fix"
   state: ENABLED
   permission: READ_WRITE
 }

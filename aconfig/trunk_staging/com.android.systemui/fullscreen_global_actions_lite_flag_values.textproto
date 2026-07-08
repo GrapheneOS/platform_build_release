@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "synchronous_can_wake_directly_to_gone"
+  name: "fullscreen_global_actions_lite"
   state: ENABLED
   permission: READ_WRITE
 }
