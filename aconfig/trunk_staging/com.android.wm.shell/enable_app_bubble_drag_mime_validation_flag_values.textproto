@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "enable_app_bubble_drag_mime_validation"
+  state: ENABLED
+  permission: READ_WRITE
+}
