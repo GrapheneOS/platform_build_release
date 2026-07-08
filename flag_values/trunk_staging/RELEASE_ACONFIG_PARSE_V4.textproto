@@ -1,0 +1,4 @@
+name: "RELEASE_ACONFIG_PARSE_V4"
+value {
+  bool_value: true
+}
