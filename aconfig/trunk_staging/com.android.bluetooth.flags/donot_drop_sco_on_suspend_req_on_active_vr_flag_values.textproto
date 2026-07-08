@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.bluetooth.flags"
-  name: "donot_drop_sco_on_suspend_req_on_active_vr"
-  state: ENABLED
-  permission: READ_WRITE
-}
