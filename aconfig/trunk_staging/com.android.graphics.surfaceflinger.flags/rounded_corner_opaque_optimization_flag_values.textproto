@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "rounded_corner_opaque_optimization"
+  state: ENABLED
+  permission: READ_WRITE
+}
