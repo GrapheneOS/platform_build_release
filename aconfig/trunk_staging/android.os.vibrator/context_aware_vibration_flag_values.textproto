@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.vibrator"
+  name: "context_aware_vibration"
+  state: ENABLED
+  permission: READ_WRITE
+}
