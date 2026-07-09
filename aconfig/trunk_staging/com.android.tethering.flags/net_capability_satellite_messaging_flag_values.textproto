@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.tethering.flags"
+  name: "net_capability_satellite_messaging"
+  state: ENABLED
+  permission: READ_WRITE
+}
