@@ -1,0 +1,4 @@
+name: "RELEASE_AVF_ENABLE_WAYLAND_BRIDGE"
+value {
+  bool_value: true
+}
