@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.dreams"
+  name: "dream_overlay_trigger_actions_from_key_events"
+  state: ENABLED
+  permission: READ_WRITE
+}
