@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "skip_auto_connect_for_iop_devices"
+  state: ENABLED
+  permission: READ_ONLY
+}
