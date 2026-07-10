@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.flags"
+  name: "enable_hsum_mount_restrictions_for_pluggables"
+  state: ENABLED
+  permission: READ_WRITE
+}
