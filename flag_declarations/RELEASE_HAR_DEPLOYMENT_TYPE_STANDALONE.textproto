@@ -1,0 +1,12 @@
+name: "RELEASE_HAR_DEPLOYMENT_TYPE_STANDALONE"
+namespace: "car_display_safety"
+description: "Changes deployment type for HAR from APEX to standalone files on product/ partition on SDV-Media"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
+bugs: "518057897"
