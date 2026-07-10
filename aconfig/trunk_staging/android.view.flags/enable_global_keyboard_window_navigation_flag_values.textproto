@@ -1,6 +1,6 @@
 flag_value {
   package: "android.view.flags"
-  name: "forward_text_selection_to_systemui"
+  name: "enable_global_keyboard_window_navigation"
   state: ENABLED
   permission: READ_WRITE
 }

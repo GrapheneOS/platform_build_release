@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.usb.flags"
+  name: "enable_feature_usb_device"
+  state: ENABLED
+  permission: READ_WRITE
+}
