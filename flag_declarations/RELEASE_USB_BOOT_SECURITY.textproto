@@ -1,0 +1,5 @@
+name: "RELEASE_USB_BOOT_SECURITY"
+namespace: "preload_safety"
+description: "Build flag to control whether the USB boot agent is included in the build"
+workflow: LAUNCH
+containers: "system"
