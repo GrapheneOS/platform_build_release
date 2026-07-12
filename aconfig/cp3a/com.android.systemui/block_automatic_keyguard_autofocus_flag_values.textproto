@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "block_automatic_keyguard_autofocus"
+  state: ENABLED
+  permission: READ_ONLY
+}
