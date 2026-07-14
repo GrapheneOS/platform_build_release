@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.bluetooth.flags"
-  name: "btsec_disable_legacy_auto_pair"
+  name: "preload_gatt_database"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }

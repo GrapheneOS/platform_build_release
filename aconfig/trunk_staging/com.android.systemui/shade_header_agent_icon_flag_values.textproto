@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "hun_rendering_without_blur_fix"
+  name: "shade_header_agent_icon"
   state: ENABLED
   permission: READ_WRITE
 }

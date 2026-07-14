@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "enable_experimental_bubbles_controller"
+  name: "secure_content_failure_ui"
   state: ENABLED
   permission: READ_WRITE
 }

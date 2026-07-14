@@ -1,0 +1,4 @@
+name: "RELEASE_USB_BOOT_SECURITY"
+value {
+  bool_value: true
+}
