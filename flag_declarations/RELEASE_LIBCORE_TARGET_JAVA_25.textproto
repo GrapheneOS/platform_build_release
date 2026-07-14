@@ -1,0 +1,11 @@
+name: "RELEASE_LIBCORE_TARGET_JAVA_25"
+namespace: "core_libraries"
+description: "Control whether libcore targets Java 25."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
