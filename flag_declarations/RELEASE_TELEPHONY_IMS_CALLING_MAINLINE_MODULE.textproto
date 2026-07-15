@@ -1,0 +1,11 @@
+name: "RELEASE_TELEPHONY_IMS_CALLING_MAINLINE_MODULE"
+namespace: "telephony"
+description: "If true, then telephony IMS calling module (Domain Selection, TCS, ims framework) is enabled as an apex"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
