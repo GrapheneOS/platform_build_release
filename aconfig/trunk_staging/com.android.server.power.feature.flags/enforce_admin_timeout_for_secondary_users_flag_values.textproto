@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.feature.flags"
+  name: "enforce_admin_timeout_for_secondary_users"
+  state: ENABLED
+  permission: READ_WRITE
+}
