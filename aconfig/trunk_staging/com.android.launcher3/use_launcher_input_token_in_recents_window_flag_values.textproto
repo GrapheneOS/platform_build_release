@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "use_launcher_input_token_in_recents_window"
+  state: ENABLED
+  permission: READ_WRITE
+}
