@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.location.flags"
+  name: "prevent_extra_location_controller_sandbox_escape"
+  state: ENABLED
+  permission: READ_WRITE
+}
