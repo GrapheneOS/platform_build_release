@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.stats_hal"
+  name: "add_timestamp_to_vendor_atom"
+  state: ENABLED
+  permission: READ_WRITE
+}
