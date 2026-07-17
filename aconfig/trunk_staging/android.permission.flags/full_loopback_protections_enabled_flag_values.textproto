@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "full_loopback_protections_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
