@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.graphics.surfaceflinger.flags"
-  name: "isolate_display_refresh"
-  state: ENABLED
-  permission: READ_WRITE
-}
