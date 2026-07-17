@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "fix_notification_shade_integration"
+  state: ENABLED
+  permission: READ_WRITE
+}
