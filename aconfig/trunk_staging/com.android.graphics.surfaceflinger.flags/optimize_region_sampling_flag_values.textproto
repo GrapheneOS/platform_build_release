@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "optimize_region_sampling"
+  state: ENABLED
+  permission: READ_WRITE
+}
