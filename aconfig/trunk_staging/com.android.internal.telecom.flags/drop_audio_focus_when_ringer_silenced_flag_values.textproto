@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "drop_audio_focus_when_ringer_silenced"
+  state: ENABLED
+  permission: READ_WRITE
+}
