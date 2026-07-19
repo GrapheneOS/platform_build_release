@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.provider"
+  name: "prefix_phone_number_blocking"
+  state: ENABLED
+  permission: READ_WRITE
+}
