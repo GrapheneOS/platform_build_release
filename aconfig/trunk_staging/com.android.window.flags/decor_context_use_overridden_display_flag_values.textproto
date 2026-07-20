@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "decor_context_use_overridden_display"
+  state: ENABLED
+  permission: READ_WRITE
+}
