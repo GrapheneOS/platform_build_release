@@ -1,0 +1,12 @@
+name: "RELEASE_CAR_SDV_GATEWAY_COMMS"
+namespace: "car_sdv"
+description: "Controls linkage of the SDV Gateway to use the SDV Comms abstraction layer."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
+bugs: "407498982"

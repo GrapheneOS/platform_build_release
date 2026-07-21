@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.cellbroadcastreceiver.flags"
+  name: "show_translate_target_language"
+  state: ENABLED
+  permission: READ_WRITE
+}
