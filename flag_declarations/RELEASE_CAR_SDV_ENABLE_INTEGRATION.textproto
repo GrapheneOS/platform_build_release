@@ -1,0 +1,12 @@
+name: "RELEASE_CAR_SDV_ENABLE_INTEGRATION"
+namespace: "car_sdv"
+description: "Enables SDV IVI integration in Cuttlefish Automotive targets."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
+bugs: "510265107"
