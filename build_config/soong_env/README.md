@@ -32,7 +32,7 @@ key, and the value to assign is the value.  For example, to set `SOONG_NINJA` to
 `build_config/soong_env/trunk_staging.json` would contain:
 ```
 {
-  "env_default: {
+  "env_default": {
     "SOONG_NINJA": "siso"
   }
 }
