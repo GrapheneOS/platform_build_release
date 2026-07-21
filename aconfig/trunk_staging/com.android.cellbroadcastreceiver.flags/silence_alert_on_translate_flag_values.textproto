@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.cellbroadcastreceiver.flags"
+  name: "silence_alert_on_translate"
+  state: ENABLED
+  permission: READ_WRITE
+}
