@@ -1,0 +1,4 @@
+name: "RELEASE_ACONFIG_STORAGE_VERSION"
+value {
+  string_value: "4"
+}
