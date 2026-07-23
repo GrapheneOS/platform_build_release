@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "nssl_unclipped_single_pass_rendering"
+  state: ENABLED
+  permission: READ_WRITE
+}
