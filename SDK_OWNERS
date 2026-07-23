@@ -11,3 +11,4 @@ per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_ALL_PREVIEW_
 per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_CODENAME.textproto=file:platform/frameworks/base:/SDK_OWNERS
 per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_KNOWN_CODENAMES.textproto=file:platform/frameworks/base:/SDK_OWNERS
 per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_VERSION_LAST_STABLE.textproto=file:platform/frameworks/base:/SDK_OWNERS
+per-file {flag_declarations,flag_values/*}/RELEASE_PLATFORM_SDK_PACKAGE_REVISION.textproto=file:platform/frameworks/base:/SDK_OWNERS
