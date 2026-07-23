@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.graphics.surfaceflinger.flags"
-  name: "kawase2_off_critical_path"
-  state: ENABLED
-  permission: READ_WRITE
-}
