@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "status_bar_agent_icon_egress"
+  state: ENABLED
+  permission: READ_WRITE
+}
