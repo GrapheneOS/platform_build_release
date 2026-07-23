@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.hardware.input"
+  name: "meta_questions_shortcut"
+  state: ENABLED
+  permission: READ_WRITE
+}

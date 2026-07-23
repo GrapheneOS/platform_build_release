@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.tracing"
+  name: "issue_recording_use_screen_recording_service"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "admin_states_on_managed_devices"
+  state: ENABLED
+  permission: READ_WRITE
+}
