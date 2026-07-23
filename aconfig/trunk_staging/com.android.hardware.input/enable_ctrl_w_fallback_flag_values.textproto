@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.hardware.input"
+  name: "enable_ctrl_w_fallback"
+  state: ENABLED
+  permission: READ_WRITE
+}
