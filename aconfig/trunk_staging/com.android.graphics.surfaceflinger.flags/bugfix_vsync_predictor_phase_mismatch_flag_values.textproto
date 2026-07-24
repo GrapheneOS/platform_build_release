@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.graphics.surfaceflinger.flags"
-  name: "isolate_display_refresh"
+  name: "bugfix_vsync_predictor_phase_mismatch"
   state: ENABLED
   permission: READ_WRITE
 }
