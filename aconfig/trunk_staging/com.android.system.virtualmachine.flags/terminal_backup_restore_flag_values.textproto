@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.system.virtualmachine.flags"
+  name: "terminal_backup_restore"
+  state: ENABLED
+  permission: READ_WRITE
+}
