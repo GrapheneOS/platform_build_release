@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.init.flags"
+  name: "ueventd_priority_subsystems"
+  state: ENABLED
+  permission: READ_ONLY
+}
