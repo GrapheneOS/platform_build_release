@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "restrict_cross_user_current_to_system_contexts"
+  state: ENABLED
+  permission: READ_WRITE
+}
