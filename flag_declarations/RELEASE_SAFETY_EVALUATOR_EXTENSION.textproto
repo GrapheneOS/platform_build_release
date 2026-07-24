@@ -1,0 +1,11 @@
+name: "RELEASE_SAFETY_EVALUATOR_EXTENSION"
+namespace: "permissions"
+description: "Enables the Android Safety Evaluator System Extension library and server service."
+value {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
+containers: "system_ext"
+containers: "product"
+containers: "vendor"
