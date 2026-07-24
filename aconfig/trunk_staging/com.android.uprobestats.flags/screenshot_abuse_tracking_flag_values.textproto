@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.uprobestats.flags"
+  name: "screenshot_abuse_tracking"
+  state: ENABLED
+  permission: READ_WRITE
+}
