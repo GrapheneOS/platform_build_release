@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "wallpaper_observed_insets"
+  state: ENABLED
+  permission: READ_WRITE
+}
