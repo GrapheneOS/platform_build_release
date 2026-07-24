@@ -1,0 +1,11 @@
+name: "RELEASE_PLATFORM_SDK_PACKAGE_REVISION"
+namespace: "android_sdk"
+description: "The revision of an Android SDK release. Used to differentiate updates of the same release, like patch sets of the same change in Gerrit."
+value: {
+  string_value: "1"
+}
+workflow: MANUAL
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
