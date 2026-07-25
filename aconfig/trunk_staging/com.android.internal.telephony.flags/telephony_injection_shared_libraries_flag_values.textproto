@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.internal.telephony.flags"
-  name: "telephony_injection_shared_libraries"
-  state: ENABLED
-  permission: READ_WRITE
-}
