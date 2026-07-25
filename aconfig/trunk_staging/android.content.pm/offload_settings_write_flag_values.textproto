@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "offload_settings_write"
+  state: ENABLED
+  permission: READ_WRITE
+}
