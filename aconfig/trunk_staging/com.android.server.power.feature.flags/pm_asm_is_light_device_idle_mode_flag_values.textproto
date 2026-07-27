@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.feature.flags"
+  name: "pm_asm_is_light_device_idle_mode"
+  state: ENABLED
+  permission: READ_WRITE
+}
