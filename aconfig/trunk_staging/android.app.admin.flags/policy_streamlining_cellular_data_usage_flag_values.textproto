@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "policy_streamlining_cellular_data_usage"
+  state: ENABLED
+  permission: READ_WRITE
+}

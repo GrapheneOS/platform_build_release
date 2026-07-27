@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "apps_filter_serialize_component_visibility_recompute"
+  state: ENABLED
+  permission: READ_WRITE
+}

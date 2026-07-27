@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "reduce_lock_on_process_start"
+  state: ENABLED
+  permission: READ_WRITE
+}

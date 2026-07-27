@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.uprobestats.flags"
+  name: "generic_instrumentation"
+  state: ENABLED
+  permission: READ_WRITE
+}
