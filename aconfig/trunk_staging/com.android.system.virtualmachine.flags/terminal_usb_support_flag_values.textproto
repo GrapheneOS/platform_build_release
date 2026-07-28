@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.system.virtualmachine.flags"
+  name: "terminal_usb_support"
+  state: ENABLED
+  permission: READ_WRITE
+}
