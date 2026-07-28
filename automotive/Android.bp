@@ -18,3 +18,10 @@ release_config_contributions {
         "release_configs/*.textproto",
     ],
 }
+
+build_flag_declarations {
+    name: "build_flags-build-release-automotive",
+    srcs: [
+        "flag_declarations/RELEASE_*.textproto",
+    ],
+}
