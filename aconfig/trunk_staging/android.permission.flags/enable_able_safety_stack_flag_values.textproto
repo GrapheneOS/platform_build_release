@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "enable_able_safety_stack"
+  state: ENABLED
+  permission: READ_WRITE
+}
