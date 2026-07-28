@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.providers.media.flags"
+  name: "enable_location_processing_for_search"
+  state: ENABLED
+  permission: READ_WRITE
+}
