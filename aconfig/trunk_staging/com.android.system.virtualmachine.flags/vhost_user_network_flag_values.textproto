@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.system.virtualmachine.flags"
+  name: "vhost_user_network"
+  state: ENABLED
+  permission: READ_WRITE
+}
