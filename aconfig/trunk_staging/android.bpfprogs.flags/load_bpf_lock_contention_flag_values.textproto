@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.bpfprogs.flags"
-  name: "load_bpf_lock_contention"
-  state: ENABLED
-  permission: READ_WRITE
-}
