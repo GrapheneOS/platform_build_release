@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "animation_leak_detection"
+  state: ENABLED
+  permission: READ_WRITE
+}
