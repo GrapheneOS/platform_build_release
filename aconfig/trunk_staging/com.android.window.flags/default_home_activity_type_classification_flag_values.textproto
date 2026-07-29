@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "default_home_activity_type_classification"
+  state: ENABLED
+  permission: READ_WRITE
+}
