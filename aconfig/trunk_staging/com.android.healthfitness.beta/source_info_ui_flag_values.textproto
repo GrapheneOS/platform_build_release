@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.healthfitness.beta"
+  name: "source_info_ui"
+  state: ENABLED
+  permission: READ_WRITE
+}

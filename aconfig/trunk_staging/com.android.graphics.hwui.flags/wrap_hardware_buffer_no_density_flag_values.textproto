@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.hwui.flags"
+  name: "wrap_hardware_buffer_no_density"
+  state: ENABLED
+  permission: READ_WRITE
+}

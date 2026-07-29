@@ -1,0 +1,9 @@
+name: "RELEASE_WINDOWMANAGER_CHANGELOGGING"
+namespace: "windowing_tools"
+description: "Enable source-to-source transformations for WindowManager changelogging"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
+

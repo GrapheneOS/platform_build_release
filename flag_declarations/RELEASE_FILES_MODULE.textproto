@@ -1,0 +1,8 @@
+name: "RELEASE_FILES_MODULE"
+description: "Files module will be the APEX module replacing DocumentsUI"
+namespace: "files"
+value {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
