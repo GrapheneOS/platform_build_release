@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_recents_window_visible_state"
+  state: ENABLED
+  permission: READ_WRITE
+}
