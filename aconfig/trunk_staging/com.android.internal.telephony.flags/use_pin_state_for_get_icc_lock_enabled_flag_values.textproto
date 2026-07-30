@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "use_pin_state_for_get_icc_lock_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
