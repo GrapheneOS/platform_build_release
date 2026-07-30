@@ -1,0 +1,11 @@
+name: "RELEASE_LIBCXX_HARDENING_MODE"
+namespace: "llvm_and_toolchains"
+description: "Specifies what default mode of libcxx hardening to use. Currently allowed values: \"\", \"FAST\"."
+value: {
+  string_value: ""
+}
+workflow: PREBUILT
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
