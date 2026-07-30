@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "resolve_resumed_activity_from_leaf_task"
+  state: ENABLED
+  permission: READ_ONLY
+}
