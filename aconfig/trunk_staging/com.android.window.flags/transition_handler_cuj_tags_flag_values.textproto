@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "transition_handler_cuj_tags"
+  state: ENABLED
+  permission: READ_ONLY
+}
