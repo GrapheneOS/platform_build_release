@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "lazy_hal_version_manager"
+  state: ENABLED
+  permission: READ_WRITE
+}

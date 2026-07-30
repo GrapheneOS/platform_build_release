@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "key_event_stream_use_default_display_id"
+  state: ENABLED
+  permission: READ_WRITE
+}

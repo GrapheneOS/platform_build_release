@@ -1,0 +1,6 @@
+flag_value {
+  package: "powerhal.flags"
+  name: "disable_prefer_idle"
+  state: ENABLED
+  permission: READ_WRITE
+}

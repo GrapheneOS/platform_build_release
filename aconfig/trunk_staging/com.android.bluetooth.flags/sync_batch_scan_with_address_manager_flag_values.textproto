@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "sync_batch_scan_with_address_manager"
+  state: ENABLED
+  permission: READ_WRITE
+}
