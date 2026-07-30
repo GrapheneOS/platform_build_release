@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.audio"
+  name: "sticky_mute_on_pc"
+  state: ENABLED
+  permission: READ_WRITE
+}
