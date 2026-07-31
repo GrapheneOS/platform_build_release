@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "remote_callback_list_unfrozen_callback"
+  state: ENABLED
+  permission: READ_WRITE
+}
