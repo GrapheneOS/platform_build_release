@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.power.feature.flags"
-  name: "pm_asm_is_device_idle_mode"
+  name: "tap_to_wake_cd"
   state: ENABLED
   permission: READ_WRITE
 }
