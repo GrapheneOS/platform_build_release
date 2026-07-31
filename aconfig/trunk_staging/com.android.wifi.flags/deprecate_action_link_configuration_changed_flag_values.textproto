@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "deprecate_action_link_configuration_changed"
+  state: ENABLED
+  permission: READ_WRITE
+}
