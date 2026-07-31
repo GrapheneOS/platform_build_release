@@ -1,0 +1,11 @@
+name: "RELEASE_ACONFIG_OPTIMIZE_READ_WRITE_JAVA"
+namespace: "system_performance"
+description: "When true, optimize production read-write Java aconfig flag reads using direct static field access."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
