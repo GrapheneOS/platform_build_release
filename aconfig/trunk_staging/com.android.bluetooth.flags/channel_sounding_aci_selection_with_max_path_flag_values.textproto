@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "channel_sounding_aci_selection_with_max_path"
+  state: ENABLED
+  permission: READ_WRITE
+}
