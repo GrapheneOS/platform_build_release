@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "prevent_debugging_bypass"
+  state: ENABLED
+  permission: READ_WRITE
+}
