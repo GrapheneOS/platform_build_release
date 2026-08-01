@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.provider"
+  name: "concurrent_settings_cache"
+  state: ENABLED
+  permission: READ_WRITE
+}
