@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.print.flags"
+  name: "skip_unneeded_print_cleanup"
+  state: ENABLED
+  permission: READ_WRITE
+}
