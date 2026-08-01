@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.print.flags"
+  name: "enable_print_spooler_auto_unbind"
+  state: ENABLED
+  permission: READ_WRITE
+}
