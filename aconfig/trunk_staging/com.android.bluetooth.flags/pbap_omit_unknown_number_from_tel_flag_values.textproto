@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "pbap_omit_unknown_number_from_tel"
+  state: ENABLED
+  permission: READ_WRITE
+}
