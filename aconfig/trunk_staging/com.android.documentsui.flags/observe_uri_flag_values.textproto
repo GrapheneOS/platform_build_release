@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.documentsui.flags"
+  name: "observe_uri"
+  state: ENABLED
+  permission: READ_ONLY
+}

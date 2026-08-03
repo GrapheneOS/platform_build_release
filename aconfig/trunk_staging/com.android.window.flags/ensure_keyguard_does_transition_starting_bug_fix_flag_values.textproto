@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.window.flags"
-  name: "ensure_keyguard_does_transition_starting_bug_fix"
-  state: ENABLED
-  permission: READ_ONLY
-}

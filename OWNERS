@@ -34,6 +34,7 @@ per-file flag_values/*,flag_values/*/*.textproto,aconfig/*=jainne@google.com # F
 
 per-file aconfig/*/*,aconfig/*/*/*=opg@google.com
 per-file aconfig/*/*,aconfig/*/*/*=tejaswiy@google.com
+per-file aconfig/*/*,aconfig/*/*/*.textproto=sweap-agent-service@google.com # Flag cleanup #{LAST_RESORT_SUGGESTION}
 
 per-file flag_values/*/RELEASE_BUILD_AFDO_PROFILE_VERSION.textproto=file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
 per-file flag_values/trunk*/RELEASE_BUILD_CLANG_SHORT_VERSION.textproto=file:platform/prebuilts/clang/host/linux-x86:/OWNERS # Android LLVM Toolchain
