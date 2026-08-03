@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "exact_fgs_type_matching"
+  state: ENABLED
+  permission: READ_WRITE
+}
