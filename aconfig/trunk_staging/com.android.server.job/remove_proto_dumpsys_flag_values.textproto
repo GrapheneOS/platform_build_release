@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.job"
+  name: "remove_proto_dumpsys"
+  state: ENABLED
+  permission: READ_WRITE
+}
