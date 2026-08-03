@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.libgui.flags"
+  name: "bbq_support_scaling_modes"
+  state: ENABLED
+  permission: READ_WRITE
+}
