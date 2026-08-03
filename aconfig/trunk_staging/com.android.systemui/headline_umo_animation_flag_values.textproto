@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.systemui"
-  name: "headline_umo_animation"
-  state: ENABLED
-  permission: READ_WRITE
-}
