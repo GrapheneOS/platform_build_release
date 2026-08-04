@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.healthfitness.beta"
+  name: "shared_uid_support"
+  state: ENABLED
+  permission: READ_WRITE
+}
