@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "remove_redundant_dic_onstartanimation_on_display_configuration_change"
+  state: ENABLED
+  permission: READ_WRITE
+}
