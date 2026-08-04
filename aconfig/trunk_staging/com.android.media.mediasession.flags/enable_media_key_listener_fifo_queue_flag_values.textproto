@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.mediasession.flags"
+  name: "enable_media_key_listener_fifo_queue"
+  state: ENABLED
+  permission: READ_WRITE
+}
