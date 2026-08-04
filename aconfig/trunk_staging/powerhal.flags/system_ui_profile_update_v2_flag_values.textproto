@@ -1,0 +1,6 @@
+flag_value {
+  package: "powerhal.flags"
+  name: "system_ui_profile_update_v2"
+  state: ENABLED
+  permission: READ_WRITE
+}
