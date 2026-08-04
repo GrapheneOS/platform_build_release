@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "custom_empty_process_limit"
+  state: ENABLED
+  permission: READ_WRITE
+}
