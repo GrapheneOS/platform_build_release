@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "ignore_vonr_user_preference_when_toggle_hidden"
+  state: ENABLED
+  permission: READ_WRITE
+}
