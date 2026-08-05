@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_gatt_cl_send_next_cmd_inq_l2cap_failure"
+  state: ENABLED
+  permission: READ_WRITE
+}
