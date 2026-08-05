@@ -1,0 +1,4 @@
+name: "RELEASE_DMESGD_RUST_BACKEND"
+value {
+  bool_value: true
+}
