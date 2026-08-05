@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.systemui"
-  name: "status_bar_notification_icons_in_compose"
-  state: ENABLED
-  permission: READ_WRITE
-}
