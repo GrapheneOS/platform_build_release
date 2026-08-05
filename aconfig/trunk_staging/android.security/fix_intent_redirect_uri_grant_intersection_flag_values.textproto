@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "fix_intent_redirect_uri_grant_intersection"
+  state: ENABLED
+  permission: READ_WRITE
+}
