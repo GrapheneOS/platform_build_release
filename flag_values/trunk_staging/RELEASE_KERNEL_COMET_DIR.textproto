@@ -1,4 +1,4 @@
 name: "RELEASE_KERNEL_COMET_DIR"
 value: {
-  string_value: "device/google/comet-kernels/6.12/trunk-15943203"
+  string_value: "device/google/comet-kernels/6.12/trunk-16008118"
 }

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "eliminate_perfetto_hprof_listener_thread"
+  state: ENABLED
+  permission: READ_WRITE
+}

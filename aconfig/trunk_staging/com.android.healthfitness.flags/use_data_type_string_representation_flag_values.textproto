@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.healthfitness.flags"
+  name: "use_data_type_string_representation"
+  state: ENABLED
+  permission: READ_WRITE
+}

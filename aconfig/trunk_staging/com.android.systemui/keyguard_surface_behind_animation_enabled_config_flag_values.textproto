@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "keyguard_surface_behind_animation_enabled_config"
+  state: ENABLED
+  permission: READ_WRITE
+}

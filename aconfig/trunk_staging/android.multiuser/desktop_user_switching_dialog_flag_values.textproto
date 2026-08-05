@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "desktop_user_switching_dialog"
+  state: ENABLED
+  permission: READ_WRITE
+}
