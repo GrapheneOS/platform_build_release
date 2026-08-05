@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.sdv.telemetry.flags"
+  name: "array_subscript_enabled2"
+  state: ENABLED
+  permission: READ_WRITE
+}
