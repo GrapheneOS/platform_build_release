@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.codec"
+  name: "reclaim_resources_on_process_frozen"
+  state: ENABLED
+  permission: READ_WRITE
+}
