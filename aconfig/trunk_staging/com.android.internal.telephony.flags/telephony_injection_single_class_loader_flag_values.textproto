@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "telephony_injection_single_class_loader"
+  state: ENABLED
+  permission: READ_WRITE
+}
