@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.beta.flags"
+  name: "storage_batch_datastore_write"
+  state: ENABLED
+  permission: READ_WRITE
+}
