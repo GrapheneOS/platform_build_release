@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.sdv.telemetry.flags"
+  name: "vehicle_properties_enabled"
+  state: ENABLED
+  permission: READ_WRITE
+}
