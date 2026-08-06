@@ -1,0 +1,9 @@
+name: "RELEASE_CAR_SDV_TELEMETRY_STATS_PUBLISHER"
+namespace: "car_sdv"
+description: "Controls inclusion of the SDV telemetry stats publisher in the build."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
+bugs: "537243385"

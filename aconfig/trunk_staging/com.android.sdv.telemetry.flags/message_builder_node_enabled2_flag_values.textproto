@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.sdv.telemetry.flags"
+  name: "message_builder_node_enabled2"
+  state: ENABLED
+  permission: READ_WRITE
+}
