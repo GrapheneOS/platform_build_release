@@ -1,0 +1,4 @@
+name: "RELEASE_CAR_SDV_TELEMETRY_STATS_PUBLISHER"
+value {
+  bool_value: true
+}
