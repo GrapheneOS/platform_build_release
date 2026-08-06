@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_workspace_animation_for_overview_transition_from_desk"
+  state: ENABLED
+  permission: READ_WRITE
+}
