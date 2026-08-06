@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "display_aware_autofill_dialog"
+  state: ENABLED
+  permission: READ_WRITE
+}
