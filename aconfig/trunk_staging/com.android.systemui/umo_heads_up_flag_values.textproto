@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "umo_heads_up"
+  state: ENABLED
+  permission: READ_WRITE
+}
