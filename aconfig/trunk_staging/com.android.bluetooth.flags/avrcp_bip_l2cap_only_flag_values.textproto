@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "avrcp_bip_l2cap_only"
+  state: ENABLED
+  permission: READ_WRITE
+}
