@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "enable_cross_device_unlock"
+  state: ENABLED
+  permission: READ_WRITE
+}
