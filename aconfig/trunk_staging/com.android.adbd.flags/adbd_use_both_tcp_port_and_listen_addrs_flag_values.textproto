@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.adbd.flags"
+  name: "adbd_use_both_tcp_port_and_listen_addrs"
+  state: ENABLED
+  permission: READ_WRITE
+}
