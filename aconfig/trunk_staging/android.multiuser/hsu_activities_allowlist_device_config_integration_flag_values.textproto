@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "hsu_activities_allowlist_device_config_integration"
+  state: ENABLED
+  permission: READ_WRITE
+}
