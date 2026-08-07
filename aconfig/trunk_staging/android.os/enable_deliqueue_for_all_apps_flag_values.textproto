@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "enable_deliqueue_for_all_apps"
+  state: ENABLED
+  permission: READ_WRITE
+}
