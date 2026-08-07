@@ -1,0 +1,11 @@
+name: "RELEASE_STRIP_UNUSED_JNI_ARCH_BY_DEFAULT"
+namespace: "system_performance"
+description: "Default strip_unused_jni_arch to true for non-presigned app_import modules"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "product"
+containers: "system"
+containers: "system_ext"
+containers: "vendor"
