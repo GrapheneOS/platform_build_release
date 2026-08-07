@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "enable_angle_denylist_wildcard"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.codec"
+  name: "reuse_linear_mapping"
+  state: ENABLED
+  permission: READ_WRITE
+}

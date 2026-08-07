@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.mediasession.flags"
+  name: "use_suggest_for_controller_activity_hw_vol_adjust"
+  state: ENABLED
+  permission: READ_WRITE
+}

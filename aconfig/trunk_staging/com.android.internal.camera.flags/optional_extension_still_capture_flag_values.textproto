@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.camera.flags"
+  name: "optional_extension_still_capture"
+  state: ENABLED
+  permission: READ_WRITE
+}
