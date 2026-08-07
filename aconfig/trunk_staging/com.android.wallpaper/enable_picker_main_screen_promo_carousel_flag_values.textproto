@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wallpaper"
+  name: "enable_picker_main_screen_promo_carousel"
+  state: ENABLED
+  permission: READ_WRITE
+}
