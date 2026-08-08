@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.shared"
+  name: "app_launch_quick_affordances"
+  state: ENABLED
+  permission: READ_WRITE
+}
