@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "reenable_uicc_applications_on_embedded_subscriptions"
+  state: ENABLED
+  permission: READ_WRITE
+}
