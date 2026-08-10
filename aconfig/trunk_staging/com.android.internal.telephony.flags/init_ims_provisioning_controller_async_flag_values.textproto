@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "init_ims_provisioning_controller_async"
+  state: ENABLED
+  permission: READ_WRITE
+}
