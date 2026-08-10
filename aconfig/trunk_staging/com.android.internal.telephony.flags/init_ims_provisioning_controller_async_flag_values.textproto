@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.internal.telephony.flags"
-  name: "reset_timers_on_sa_to_lte_transit"
+  name: "init_ims_provisioning_controller_async"
   state: ENABLED
   permission: READ_WRITE
 }
