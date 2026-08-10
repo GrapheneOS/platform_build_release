@@ -1,0 +1,6 @@
+flag_value {
+  package: "powerhal.flags"
+  name: "enable_fastdevfreq"
+  state: ENABLED
+  permission: READ_WRITE
+}
