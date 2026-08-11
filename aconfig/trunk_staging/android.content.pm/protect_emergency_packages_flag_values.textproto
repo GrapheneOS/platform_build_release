@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.content.pm"
-  name: "protect_emergency_packages"
-  state: ENABLED
-  permission: READ_WRITE
-}
