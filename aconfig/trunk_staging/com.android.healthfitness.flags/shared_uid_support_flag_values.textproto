@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.healthfitness.flags"
-  name: "shared_uid_support"
-  state: ENABLED
-  permission: READ_WRITE
-}
