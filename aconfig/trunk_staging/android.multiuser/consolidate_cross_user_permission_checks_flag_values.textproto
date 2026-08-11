@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "consolidate_cross_user_permission_checks"
+  state: ENABLED
+  permission: READ_WRITE
+}
