@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.healthfitness.flags"
-  name: "shared_uid_support"
+  name: "export_import_nice_to_have"
   state: ENABLED
-  permission: READ_WRITE
+  permission: READ_ONLY
 }

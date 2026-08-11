@@ -1,0 +1,7 @@
+name: "RELEASE_NATIVE_OMAPI_CUTTLEFISH"
+namespace: "hardware_backed_security"
+description: "Target-isolated flag to enable Native Rust OMAPI on Cuttlefish via Gantry."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH

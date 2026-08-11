@@ -1,0 +1,15 @@
+// Copyright 2026 Google Inc. All rights reserved.
+
+release_config_contributions {
+    name: "release_config_contributions-build_release_native_omapi",
+    srcs: [
+        "release_configs/*.textproto",
+    ],
+}
+
+build_flag_declarations {
+    name: "build_flags-build-release-native_omapi",
+    srcs: [
+        "flag_declarations/RELEASE_*.textproto",
+    ],
+}
