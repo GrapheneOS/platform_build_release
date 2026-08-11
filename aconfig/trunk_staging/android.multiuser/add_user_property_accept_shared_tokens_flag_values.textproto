@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "add_user_property_accept_shared_tokens"
+  state: ENABLED
+  permission: READ_WRITE
+}
