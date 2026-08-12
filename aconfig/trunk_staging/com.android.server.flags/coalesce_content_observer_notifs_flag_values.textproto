@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.flags"
+  name: "coalesce_content_observer_notifs"
+  state: ENABLED
+  permission: READ_WRITE
+}
