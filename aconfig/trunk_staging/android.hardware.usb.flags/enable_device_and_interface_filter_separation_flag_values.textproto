@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.usb.flags"
+  name: "enable_device_and_interface_filter_separation"
+  state: ENABLED
+  permission: READ_WRITE
+}
