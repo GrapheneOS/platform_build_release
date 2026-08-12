@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.os.binder.flags"
-  name: "invalidate_permission_cache"
-  state: ENABLED
-  permission: READ_ONLY
-}
