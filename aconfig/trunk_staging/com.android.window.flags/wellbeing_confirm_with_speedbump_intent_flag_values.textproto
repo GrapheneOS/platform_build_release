@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "wellbeing_confirm_with_speedbump_intent"
+  state: ENABLED
+  permission: READ_WRITE
+}
