@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "inactive_desktop_reparent_transition_fix"
+  state: ENABLED
+  permission: READ_WRITE
+}
