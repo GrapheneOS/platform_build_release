@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "l2cap_disconnect_on_invalid_sdu_len"
+  state: ENABLED
+  permission: READ_WRITE
+}
