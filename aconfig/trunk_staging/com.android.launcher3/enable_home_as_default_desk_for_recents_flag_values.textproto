@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_home_as_default_desk_for_recents"
+  state: ENABLED
+  permission: READ_WRITE
+}
