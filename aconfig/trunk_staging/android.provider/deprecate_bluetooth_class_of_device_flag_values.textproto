@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.provider"
+  name: "deprecate_bluetooth_class_of_device"
+  state: ENABLED
+  permission: READ_WRITE
+}
