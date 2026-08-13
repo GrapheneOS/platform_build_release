@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.usage"
+  name: "optimize_pending_events_write"
+  state: ENABLED
+  permission: READ_WRITE
+}
