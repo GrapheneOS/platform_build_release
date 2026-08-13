@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.beta.flags"
+  name: "avrcp_lazy_initialization"
+  state: ENABLED
+  permission: READ_WRITE
+}
