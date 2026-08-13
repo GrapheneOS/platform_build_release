@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "pbap_client_sdp_supported_features"
+  state: ENABLED
+  permission: READ_WRITE
+}
