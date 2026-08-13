@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.hwui.flags"
+  name: "cleanup_unused_contexts"
+  state: ENABLED
+  permission: READ_WRITE
+}
