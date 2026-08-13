@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.net.vcn"
+  name: "validation_recovery_strategies"
+  state: ENABLED
+  permission: READ_WRITE
+}
