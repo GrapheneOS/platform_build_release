@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "clean_up_spurious_provider_connections"
+  state: ENABLED
+  permission: READ_WRITE
+}
