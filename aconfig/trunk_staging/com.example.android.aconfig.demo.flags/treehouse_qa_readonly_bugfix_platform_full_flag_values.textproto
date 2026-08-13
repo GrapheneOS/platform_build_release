@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.example.android.aconfig.demo.flags"
+  name: "treehouse_qa_readonly_bugfix_platform_full"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.providers.settings"
-  name: "load_config_resources_from_user_context"
-  state: ENABLED
-  permission: READ_WRITE
-}

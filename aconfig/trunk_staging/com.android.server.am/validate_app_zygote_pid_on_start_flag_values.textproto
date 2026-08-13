@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "validate_app_zygote_pid_on_start"
+  state: ENABLED
+  permission: READ_WRITE
+}

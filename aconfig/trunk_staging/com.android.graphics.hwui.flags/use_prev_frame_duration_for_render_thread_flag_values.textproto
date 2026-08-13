@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.hwui.flags"
+  name: "use_prev_frame_duration_for_render_thread"
+  state: ENABLED
+  permission: READ_WRITE
+}
