@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security.keystore2"
+  name: "sqlite_query_optimizations"
+  state: ENABLED
+  permission: READ_ONLY
+}
