@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.job"
+  name: "use_shared_appscheduling_io_thread"
+  state: ENABLED
+  permission: READ_WRITE
+}

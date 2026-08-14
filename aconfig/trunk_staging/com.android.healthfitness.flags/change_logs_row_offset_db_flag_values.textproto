@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.healthfitness.flags"
-  name: "change_logs_row_offset_db"
-  state: ENABLED
-  permission: READ_WRITE
-}

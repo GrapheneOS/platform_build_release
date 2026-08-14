@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "low_level_tracing"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.usage"
+  name: "use_carrier_privileges_callback_for_app_standby"
+  state: ENABLED
+  permission: READ_WRITE
+}

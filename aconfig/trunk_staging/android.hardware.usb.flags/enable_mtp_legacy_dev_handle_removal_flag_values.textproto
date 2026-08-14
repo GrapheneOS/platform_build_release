@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.usb.flags"
+  name: "enable_mtp_legacy_dev_handle_removal"
+  state: ENABLED
+  permission: READ_WRITE
+}

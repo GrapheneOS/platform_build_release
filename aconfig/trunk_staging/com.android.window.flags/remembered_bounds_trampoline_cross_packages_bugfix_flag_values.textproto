@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "remembered_bounds_trampoline_cross_packages_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}

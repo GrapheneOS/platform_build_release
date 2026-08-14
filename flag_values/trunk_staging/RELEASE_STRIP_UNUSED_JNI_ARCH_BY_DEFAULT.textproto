@@ -1,0 +1,4 @@
+name: "RELEASE_STRIP_UNUSED_JNI_ARCH_BY_DEFAULT"
+value {
+  bool_value: true
+}

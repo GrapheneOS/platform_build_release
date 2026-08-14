@@ -1,0 +1,4 @@
+name: "RELEASE_CAR_FRAMEWORK_WATCHDOG_FLASHMEMORY_REFACTOR"
+value {
+  bool_value: true
+}

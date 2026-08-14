@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.job"
+  name: "prioritize_active_restrictions_over_soft_constraints"
+  state: ENABLED
+  permission: READ_WRITE
+}
