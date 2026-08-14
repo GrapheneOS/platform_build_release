@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "notify_recents_to_back"
+  state: ENABLED
+  permission: READ_WRITE
+}
