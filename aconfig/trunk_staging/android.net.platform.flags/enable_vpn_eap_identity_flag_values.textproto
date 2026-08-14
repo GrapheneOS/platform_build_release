@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.net.platform.flags"
+  name: "enable_vpn_eap_identity"
+  state: ENABLED
+  permission: READ_WRITE
+}
