@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.healthfitness.flags"
-  name: "matchmaking_ui"
-  state: ENABLED
-  permission: READ_ONLY
-}
