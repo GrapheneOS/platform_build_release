@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.view.flags"
-  name: "enable_global_keyboard_window_navigation"
-  state: ENABLED
-  permission: READ_WRITE
-}
