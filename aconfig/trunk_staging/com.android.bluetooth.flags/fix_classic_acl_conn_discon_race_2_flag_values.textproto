@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_classic_acl_conn_discon_race_2"
+  state: ENABLED
+  permission: READ_WRITE
+}
