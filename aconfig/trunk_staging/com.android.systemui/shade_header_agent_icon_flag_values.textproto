@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.systemui"
-  name: "shade_header_agent_icon"
-  state: ENABLED
-  permission: READ_WRITE
-}
