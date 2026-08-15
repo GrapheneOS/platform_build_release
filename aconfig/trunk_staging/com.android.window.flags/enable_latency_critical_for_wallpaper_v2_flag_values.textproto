@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_latency_critical_for_wallpaper_v2"
+  state: ENABLED
+  permission: READ_WRITE
+}
