@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "clear_prefetch_on_clear_cache"
+  state: ENABLED
+  permission: READ_WRITE
+}
