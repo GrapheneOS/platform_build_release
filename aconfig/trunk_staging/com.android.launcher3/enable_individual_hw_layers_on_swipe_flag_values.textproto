@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.launcher3"
-  name: "enable_taskbar_transition_manager"
+  name: "enable_individual_hw_layers_on_swipe"
   state: ENABLED
   permission: READ_WRITE
 }
