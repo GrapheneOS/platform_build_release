@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "projected_mode_launch_keep_source_display_bugfix"
+  state: ENABLED
+  permission: READ_WRITE
+}
