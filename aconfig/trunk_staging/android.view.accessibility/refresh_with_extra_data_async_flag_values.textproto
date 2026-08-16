@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "refresh_with_extra_data_async"
+  state: ENABLED
+  permission: READ_WRITE
+}
