@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "desktop_hide_and_remove"
+  state: ENABLED
+  permission: READ_WRITE
+}
