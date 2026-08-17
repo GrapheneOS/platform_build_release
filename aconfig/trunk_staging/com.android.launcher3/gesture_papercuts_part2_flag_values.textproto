@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "gesture_papercuts_part2"
+  state: ENABLED
+  permission: READ_WRITE
+}
