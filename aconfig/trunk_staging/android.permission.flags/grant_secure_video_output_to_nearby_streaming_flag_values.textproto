@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "grant_secure_video_output_to_nearby_streaming"
+  state: ENABLED
+  permission: READ_WRITE
+}
