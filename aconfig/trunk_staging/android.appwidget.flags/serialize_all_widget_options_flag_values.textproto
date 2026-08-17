@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.appwidget.flags"
+  name: "serialize_all_widget_options"
+  state: ENABLED
+  permission: READ_WRITE
+}
