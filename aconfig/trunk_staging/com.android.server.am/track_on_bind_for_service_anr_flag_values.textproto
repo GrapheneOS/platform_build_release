@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "track_on_bind_for_service_anr"
+  state: ENABLED
+  permission: READ_WRITE
+}
