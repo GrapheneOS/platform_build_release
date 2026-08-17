@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.autofill"
+  name: "fix_inline_content_provider_memory_leak"
+  state: ENABLED
+  permission: READ_WRITE
+}

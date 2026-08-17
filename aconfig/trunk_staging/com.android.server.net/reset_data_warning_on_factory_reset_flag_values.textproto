@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.net"
+  name: "reset_data_warning_on_factory_reset"
+  state: ENABLED
+  permission: READ_WRITE
+}
