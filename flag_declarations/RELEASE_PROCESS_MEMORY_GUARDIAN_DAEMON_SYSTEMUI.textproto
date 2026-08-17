@@ -1,0 +1,5 @@
+name: "RELEASE_PROCESS_MEMORY_GUARDIAN_DAEMON_SYSTEMUI"
+namespace: "system_performance"
+description: "Enables SystemUI memory limits for Process Memory Guardian Daemon."
+workflow: LAUNCH
+containers: "system"
