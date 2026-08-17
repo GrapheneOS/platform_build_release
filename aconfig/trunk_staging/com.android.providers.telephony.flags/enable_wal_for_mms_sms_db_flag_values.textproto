@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.providers.telephony.flags"
+  name: "enable_wal_for_mms_sms_db"
+  state: ENABLED
+  permission: READ_WRITE
+}
