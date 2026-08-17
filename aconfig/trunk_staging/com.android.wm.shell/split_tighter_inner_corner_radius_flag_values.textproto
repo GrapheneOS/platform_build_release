@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "split_tighter_inner_corner_radius"
+  state: ENABLED
+  permission: READ_WRITE
+}
