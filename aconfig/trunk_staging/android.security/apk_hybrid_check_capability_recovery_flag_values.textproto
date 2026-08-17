@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "apk_hybrid_check_capability_recovery"
+  state: ENABLED
+  permission: READ_WRITE
+}
