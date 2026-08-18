@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.server.display.feature.flags"
-  name: "brightness_slider_constraint_bypass"
-  state: ENABLED
-  permission: READ_WRITE
-}

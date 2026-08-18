@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_gatt_read_by_type_cont"
+  state: ENABLED
+  permission: READ_WRITE
+}

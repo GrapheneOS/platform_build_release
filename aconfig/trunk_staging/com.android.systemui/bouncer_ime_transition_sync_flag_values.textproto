@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "bouncer_ime_transition_sync"
+  state: ENABLED
+  permission: READ_WRITE
+}

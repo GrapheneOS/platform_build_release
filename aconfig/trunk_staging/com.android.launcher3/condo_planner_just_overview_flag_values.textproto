@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "condo_planner_just_overview"
+  state: ENABLED
+  permission: READ_WRITE
+}

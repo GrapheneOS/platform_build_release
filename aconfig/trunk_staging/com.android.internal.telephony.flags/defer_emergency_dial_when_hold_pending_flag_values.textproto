@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "defer_emergency_dial_when_hold_pending"
+  state: ENABLED
+  permission: READ_WRITE
+}
