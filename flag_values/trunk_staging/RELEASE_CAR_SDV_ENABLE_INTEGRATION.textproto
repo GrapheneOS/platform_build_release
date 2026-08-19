@@ -1,0 +1,4 @@
+name: "RELEASE_CAR_SDV_ENABLE_INTEGRATION"
+value {
+  bool_value: true
+}
