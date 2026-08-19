@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "accurate_smart_suggestions_logging"
+  state: ENABLED
+  permission: READ_WRITE
+}
