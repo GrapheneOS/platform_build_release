@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell.automotive"
+  name: "enable_root_task_visibility_barrier"
+  state: ENABLED
+  permission: READ_WRITE
+}
