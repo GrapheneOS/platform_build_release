@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "dispose_stale_uicc_ports"
+  state: ENABLED
+  permission: READ_WRITE
+}
