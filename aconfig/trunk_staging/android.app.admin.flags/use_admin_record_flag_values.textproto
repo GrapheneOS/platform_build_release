@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "use_admin_record"
+  state: ENABLED
+  permission: READ_WRITE
+}

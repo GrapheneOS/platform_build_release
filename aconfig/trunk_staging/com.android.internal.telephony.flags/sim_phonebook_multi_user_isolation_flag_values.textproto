@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "sim_phonebook_multi_user_isolation"
+  state: ENABLED
+  permission: READ_WRITE
+}

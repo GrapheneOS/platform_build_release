@@ -1,0 +1,11 @@
+name: "RELEASE_ACONFIG_CPP_LAZY_INIT"
+namespace: "kernel_memory_management"
+description: "When true, enables lazy loading for cc_aconfig_library C++ flag providers to eliminate static initializers at boot."
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
+containers: "vendor"
+containers: "product"
+containers: "system_ext"
