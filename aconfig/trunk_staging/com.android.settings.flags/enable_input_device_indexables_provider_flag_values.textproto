@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "enable_input_device_indexables_provider"
+  state: ENABLED
+  permission: READ_WRITE
+}
