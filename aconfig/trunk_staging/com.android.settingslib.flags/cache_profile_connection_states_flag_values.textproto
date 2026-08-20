@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "cache_profile_connection_states"
+  state: ENABLED
+  permission: READ_WRITE
+}
