@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "return_signal_strength_copy"
+  state: ENABLED
+  permission: READ_WRITE
+}
