@@ -1,0 +1,5 @@
+name: "RELEASE_APEX_CONTRIBUTIONS_ADSERVICES_TVP"
+namespace: "modularization"
+description: "flag to enable prebuilts for mainline adservices tvp"
+workflow: MANUAL
+containers: "system"
