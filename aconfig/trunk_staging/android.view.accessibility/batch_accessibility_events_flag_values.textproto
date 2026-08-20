@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "batch_accessibility_events"
+  state: ENABLED
+  permission: READ_WRITE
+}
