@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "fgs_boot_completed_allowlist_separation"
+  state: ENABLED
+  permission: READ_WRITE
+}
