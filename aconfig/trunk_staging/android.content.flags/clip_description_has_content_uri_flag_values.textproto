@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.flags"
+  name: "clip_description_has_content_uri"
+  state: ENABLED
+  permission: READ_WRITE
+}

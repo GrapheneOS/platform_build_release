@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "rfcomm_allow_scn_1_allocation"
+  state: ENABLED
+  permission: READ_WRITE
+}

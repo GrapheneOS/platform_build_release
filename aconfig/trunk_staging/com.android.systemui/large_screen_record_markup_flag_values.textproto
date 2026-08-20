@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.systemui"
-  name: "fix_notes_role_in_freeform"
+  name: "large_screen_record_markup"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }
