@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.example.android.aconfig.demo.flags"
+  name: "treehouse_qa_readonly_standard_platform_leak"
+  state: ENABLED
+  permission: READ_ONLY
+}
