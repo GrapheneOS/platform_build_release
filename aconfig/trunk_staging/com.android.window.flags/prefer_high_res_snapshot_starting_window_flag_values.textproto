@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "prefer_high_res_snapshot_starting_window"
+  state: ENABLED
+  permission: READ_WRITE
+}
