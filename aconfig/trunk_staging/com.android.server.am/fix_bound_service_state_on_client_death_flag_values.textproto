@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "fix_bound_service_state_on_client_death"
+  state: ENABLED
+  permission: READ_WRITE
+}
