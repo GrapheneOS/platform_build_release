@@ -1,5 +1,5 @@
 {
   "env_default": {
-    "SOONG_CACHE_DUMPVARS": "true"
+    "USE_RBEPROXY": "false"
   }
 }
