@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.privatecompute.flags"
+  name: "enable_pcc_data_directory_apis"
+  state: ENABLED
+  permission: READ_WRITE
+}

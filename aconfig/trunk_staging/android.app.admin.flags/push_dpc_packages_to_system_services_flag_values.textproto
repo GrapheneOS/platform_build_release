@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "push_dpc_packages_to_system_services"
+  state: ENABLED
+  permission: READ_WRITE
+}

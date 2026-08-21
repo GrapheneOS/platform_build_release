@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "propagate_sip_invite_extras_synchronously"
+  state: ENABLED
+  permission: READ_WRITE
+}

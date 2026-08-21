@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.tv.settings"
+  name: "enable_physical_keyboard_layouts_per_ime_subtype"
+  state: ENABLED
+  permission: READ_WRITE
+}
