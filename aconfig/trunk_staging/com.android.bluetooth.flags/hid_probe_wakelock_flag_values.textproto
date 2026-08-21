@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "hid_probe_wakelock"
+  state: ENABLED
+  permission: READ_WRITE
+}
