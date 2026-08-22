@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "safe_update_connection_extras"
+  state: ENABLED
+  permission: READ_WRITE
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "fix_hsu_own_package_not_found_crash"
+  state: ENABLED
+  permission: READ_WRITE
+}

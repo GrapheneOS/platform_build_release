@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "guard_concurrent_swap_merge_hold"
+  state: ENABLED
+  permission: READ_WRITE
+}
