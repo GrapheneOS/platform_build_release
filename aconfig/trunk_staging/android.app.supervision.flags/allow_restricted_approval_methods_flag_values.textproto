@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "allow_restricted_approval_methods"
+  state: ENABLED
+  permission: READ_WRITE
+}
