@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "prevent_radio_on_when_apm_on"
+  state: ENABLED
+  permission: READ_WRITE
+}
