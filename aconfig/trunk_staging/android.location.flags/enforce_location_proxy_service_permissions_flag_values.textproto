@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.location.flags"
+  name: "enforce_location_proxy_service_permissions"
+  state: ENABLED
+  permission: READ_WRITE
+}
