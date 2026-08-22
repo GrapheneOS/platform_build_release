@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.autofill"
+  name: "destroy_augmented_autofill_on_destroy"
+  state: ENABLED
+  permission: READ_WRITE
+}
