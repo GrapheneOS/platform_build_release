@@ -1,0 +1,8 @@
+name: "RELEASE_WLAN_CGY4_FW_DIR"
+namespace: "pixel_wifi"
+description: "Directory for the release WLAN firmware for CGY4."
+value: {
+  string_value: "."
+}
+workflow: PREBUILT
+containers: "vendor"
