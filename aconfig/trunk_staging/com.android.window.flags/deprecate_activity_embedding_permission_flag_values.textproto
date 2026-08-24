@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "deprecate_activity_embedding_permission"
+  state: ENABLED
+  permission: READ_WRITE
+}
