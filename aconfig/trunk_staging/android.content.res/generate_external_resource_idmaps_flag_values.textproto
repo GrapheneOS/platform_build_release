@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.res"
+  name: "generate_external_resource_idmaps"
+  state: ENABLED
+  permission: READ_WRITE
+}
