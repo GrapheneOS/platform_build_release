@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "layer_caching_defer_low_priority"
+  state: ENABLED
+  permission: READ_WRITE
+}
