@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "dim_by_app_id"
+  state: ENABLED
+  permission: READ_WRITE
+}
