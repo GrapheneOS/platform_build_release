@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.traceur.flags"
+  name: "use_trace_config_protos"
+  state: ENABLED
+  permission: READ_WRITE
+}
