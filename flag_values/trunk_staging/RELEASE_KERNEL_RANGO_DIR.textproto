@@ -1,4 +1,4 @@
 name: "RELEASE_KERNEL_RANGO_DIR"
 value: {
-  string_value: "device/google/laguna-kernels/6.12/trunk-16095540/rango"
+  string_value: "device/google/laguna-kernels/6.12/trunk-16150303/rango"
 }

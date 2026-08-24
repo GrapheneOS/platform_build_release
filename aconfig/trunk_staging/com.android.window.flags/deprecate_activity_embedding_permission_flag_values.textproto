@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "app_compat_refactoring_use_activity_leash_for_letterboxing"
+  name: "deprecate_activity_embedding_permission"
   state: ENABLED
   permission: READ_WRITE
 }

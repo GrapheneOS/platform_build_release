@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "extend_esid_sn_length"
+  state: ENABLED
+  permission: READ_WRITE
+}
