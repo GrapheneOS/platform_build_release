@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "prevent_intent_redirect_in_finished_dispatcher"
+  state: ENABLED
+  permission: READ_WRITE
+}
