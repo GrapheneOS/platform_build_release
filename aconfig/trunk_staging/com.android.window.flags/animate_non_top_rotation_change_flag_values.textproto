@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "animate_non_top_rotation_change"
+  state: ENABLED
+  permission: READ_WRITE
+}
