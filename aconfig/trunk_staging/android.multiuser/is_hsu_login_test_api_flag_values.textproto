@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "is_hsu_login_test_api"
+  state: ENABLED
+  permission: READ_WRITE
+}
