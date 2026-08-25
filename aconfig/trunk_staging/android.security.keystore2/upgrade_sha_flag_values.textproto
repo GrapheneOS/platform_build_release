@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.security.keystore2"
-  name: "upgrade_sha"
-  state: ENABLED
-  permission: READ_ONLY
-}
