@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_recents_view_reset_state_handling"
+  state: ENABLED
+  permission: READ_WRITE
+}
