@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "enable_inliner_weights"
+  state: ENABLED
+  permission: READ_WRITE
+}

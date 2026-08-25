@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "safe_sdp_dumpsys"
+  state: ENABLED
+  permission: READ_WRITE
+}

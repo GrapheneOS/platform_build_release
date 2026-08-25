@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.graphics.hwui.flags"
-  name: "ripple_drawable_hw_accel_mask"
-  state: ENABLED
-  permission: READ_WRITE
-}

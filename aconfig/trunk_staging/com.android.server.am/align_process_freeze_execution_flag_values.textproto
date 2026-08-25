@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.server.am"
-  name: "align_process_freeze_execution"
-  state: ENABLED
-  permission: READ_WRITE
-}

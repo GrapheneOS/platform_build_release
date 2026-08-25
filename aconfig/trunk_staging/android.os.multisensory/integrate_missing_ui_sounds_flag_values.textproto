@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.multisensory"
+  name: "integrate_missing_ui_sounds"
+  state: ENABLED
+  permission: READ_WRITE
+}
