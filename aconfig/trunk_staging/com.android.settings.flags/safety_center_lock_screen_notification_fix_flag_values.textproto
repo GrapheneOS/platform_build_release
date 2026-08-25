@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "safety_center_lock_screen_notification_fix"
+  state: ENABLED
+  permission: READ_WRITE
+}
