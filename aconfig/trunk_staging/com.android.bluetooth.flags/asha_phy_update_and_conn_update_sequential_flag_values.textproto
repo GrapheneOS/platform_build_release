@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "asha_phy_update_and_conn_update_sequential"
+  state: ENABLED
+  permission: READ_WRITE
+}
