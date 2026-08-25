@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.car.feature"
+  name: "init_users_pending_unlock"
+  state: ENABLED
+  permission: READ_WRITE
+}
