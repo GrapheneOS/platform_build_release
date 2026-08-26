@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "nm_old_nas_migration_cleanup"
+  state: ENABLED
+  permission: READ_WRITE
+}
