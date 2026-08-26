@@ -1,6 +1,0 @@
-flag_value {
-  package: "android.content.pm"
-  name: "verification_service_multiuser"
-  state: ENABLED
-  permission: READ_WRITE
-}
