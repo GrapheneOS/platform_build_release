@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.hardware.input"
-  name: "enable_new_26q4_keycodes"
-  state: ENABLED
-  permission: READ_WRITE
-}
