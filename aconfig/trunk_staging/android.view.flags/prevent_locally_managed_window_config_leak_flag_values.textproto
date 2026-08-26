@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "prevent_locally_managed_window_config_leak"
+  state: ENABLED
+  permission: READ_WRITE
+}

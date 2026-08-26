@@ -1,6 +1,6 @@
 flag_value {
   package: "android.companion.virtualdevice.flags"
-  name: "computer_control_managed_profiles"
+  name: "computer_control_v7"
   state: ENABLED
-  permission: READ_ONLY
+  permission: READ_WRITE
 }

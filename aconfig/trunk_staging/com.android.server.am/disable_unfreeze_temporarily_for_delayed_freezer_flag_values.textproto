@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "disable_unfreeze_temporarily_for_delayed_freezer"
+  state: ENABLED
+  permission: READ_WRITE
+}

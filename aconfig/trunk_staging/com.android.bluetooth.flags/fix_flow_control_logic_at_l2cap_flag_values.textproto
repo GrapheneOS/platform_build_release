@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_flow_control_logic_at_l2cap"
+  state: ENABLED
+  permission: READ_WRITE
+}
