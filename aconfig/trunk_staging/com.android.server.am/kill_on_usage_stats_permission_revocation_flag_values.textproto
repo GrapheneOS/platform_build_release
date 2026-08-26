@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "kill_on_usage_stats_permission_revocation"
+  state: ENABLED
+  permission: READ_WRITE
+}
