@@ -1,0 +1,8 @@
+name: "RELEASE_FORCE_USE_QUICHE_0_24"
+namespace: "android_core_networking"
+description: "Force using quiche 0.24.8 in Tethering APEX"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "com.android.tethering"
