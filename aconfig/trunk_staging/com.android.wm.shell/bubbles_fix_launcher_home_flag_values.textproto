@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "bubbles_fix_launcher_home"
+  state: ENABLED
+  permission: READ_WRITE
+}
