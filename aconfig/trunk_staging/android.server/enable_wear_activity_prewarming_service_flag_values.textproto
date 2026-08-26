@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.server"
+  name: "enable_wear_activity_prewarming_service"
+  state: ENABLED
+  permission: READ_WRITE
+}
