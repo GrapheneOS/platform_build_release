@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.libvulkan.flags"
+  name: "next_gen_vulkan_layers"
+  state: ENABLED
+  permission: READ_WRITE
+}
