@@ -1,5 +1,5 @@
 name: "RELEASE_APEX_CONTRIBUTIONS_WEBAPP"
-namespace: "lse_desktop_experience"
+namespace: "modularization"
 description: "Specify whether to use prebuilts or source for this module"
 workflow: MANUAL
 containers: "product"
