@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "display_compat_mode_per_app_override"
+  state: ENABLED
+  permission: READ_WRITE
+}
