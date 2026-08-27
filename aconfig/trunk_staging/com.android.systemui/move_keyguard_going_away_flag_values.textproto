@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "move_keyguard_going_away"
+  state: ENABLED
+  permission: READ_WRITE
+}
