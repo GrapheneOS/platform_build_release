@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "unify_destroy_surface_on_exit"
+  state: ENABLED
+  permission: READ_WRITE
+}
