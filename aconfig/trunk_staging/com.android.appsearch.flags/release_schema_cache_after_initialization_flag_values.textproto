@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.appsearch.flags"
+  name: "release_schema_cache_after_initialization"
+  state: ENABLED
+  permission: READ_WRITE
+}
