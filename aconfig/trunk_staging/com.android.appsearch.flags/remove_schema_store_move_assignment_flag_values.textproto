@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.appsearch.flags"
+  name: "remove_schema_store_move_assignment"
+  state: ENABLED
+  permission: READ_WRITE
+}
