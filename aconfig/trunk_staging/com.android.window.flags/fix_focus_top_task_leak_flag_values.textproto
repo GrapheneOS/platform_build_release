@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "notify_recents_to_back"
+  name: "fix_focus_top_task_leak"
   state: ENABLED
   permission: READ_WRITE
 }

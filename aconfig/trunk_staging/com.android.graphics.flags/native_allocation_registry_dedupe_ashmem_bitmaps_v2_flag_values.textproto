@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.flags"
+  name: "native_allocation_registry_dedupe_ashmem_bitmaps_v2"
+  state: ENABLED
+  permission: READ_WRITE
+}

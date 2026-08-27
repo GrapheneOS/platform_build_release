@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.feature.flags"
+  name: "optimize_dropbox_db_trim"
+  state: ENABLED
+  permission: READ_WRITE
+}

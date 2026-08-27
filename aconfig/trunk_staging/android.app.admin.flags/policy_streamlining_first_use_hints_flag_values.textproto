@@ -1,6 +1,6 @@
 flag_value {
   package: "android.app.admin.flags"
-  name: "allow_device_controller_reboot"
+  name: "policy_streamlining_first_use_hints"
   state: ENABLED
   permission: READ_WRITE
 }
