@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "catalyst_migration_27q1"
+  state: ENABLED
+  permission: READ_WRITE
+}
