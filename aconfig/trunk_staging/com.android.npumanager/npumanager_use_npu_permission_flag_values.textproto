@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.npumanager"
+  name: "npumanager_use_npu_permission"
+  state: ENABLED
+  permission: READ_WRITE
+}
