@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "collect_change_for_previously_visible_tasks"
+  state: ENABLED
+  permission: READ_WRITE
+}
