@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.server.am"
-  name: "error_dialog_for_visible_background_users"
+  name: "encapsulate_cur_sched_group"
   state: ENABLED
   permission: READ_WRITE
 }

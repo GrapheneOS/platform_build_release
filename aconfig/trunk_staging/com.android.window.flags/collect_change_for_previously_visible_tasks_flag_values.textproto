@@ -1,6 +1,6 @@
 flag_value {
   package: "com.android.window.flags"
-  name: "enable_task_positioner_refactor_for_listed_apps"
+  name: "collect_change_for_previously_visible_tasks"
   state: ENABLED
   permission: READ_WRITE
 }

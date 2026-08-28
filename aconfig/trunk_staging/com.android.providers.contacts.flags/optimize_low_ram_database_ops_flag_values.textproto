@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.providers.contacts.flags"
+  name: "optimize_low_ram_database_ops"
+  state: ENABLED
+  permission: READ_WRITE
+}

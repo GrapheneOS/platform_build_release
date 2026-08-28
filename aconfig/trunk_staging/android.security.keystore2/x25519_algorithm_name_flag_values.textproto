@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security.keystore2"
+  name: "x25519_algorithm_name"
+  state: ENABLED
+  permission: READ_ONLY
+}

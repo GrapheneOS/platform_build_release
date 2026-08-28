@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "customizable_ramping_ringer"
+  state: ENABLED
+  permission: READ_WRITE
+}

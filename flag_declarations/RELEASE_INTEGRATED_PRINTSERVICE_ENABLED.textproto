@@ -1,0 +1,8 @@
+name: "RELEASE_INTEGRATED_PRINTSERVICE_ENABLED"
+namespace: "printing"
+description: "b/532272264 Include IntegratedPrintService"
+value: {
+  bool_value: false
+}
+workflow: LAUNCH
+containers: "system"
