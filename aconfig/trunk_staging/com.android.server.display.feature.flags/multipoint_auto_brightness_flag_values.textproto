@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "multipoint_auto_brightness"
+  state: ENABLED
+  permission: READ_WRITE
+}
