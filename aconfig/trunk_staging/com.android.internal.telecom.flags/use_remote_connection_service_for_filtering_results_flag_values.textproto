@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "use_remote_connection_service_for_filtering_results"
+  state: ENABLED
+  permission: READ_WRITE
+}
