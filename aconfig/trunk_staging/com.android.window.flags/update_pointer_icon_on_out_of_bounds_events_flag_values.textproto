@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "update_pointer_icon_on_out_of_bounds_events"
+  state: ENABLED
+  permission: READ_WRITE
+}
