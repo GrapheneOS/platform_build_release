@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.launcher3"
-  name: "show_task_description_icon_in_taskbar"
-  state: ENABLED
-  permission: READ_WRITE
-}
