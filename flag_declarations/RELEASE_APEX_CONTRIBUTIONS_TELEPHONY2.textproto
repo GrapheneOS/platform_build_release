@@ -1,5 +1,5 @@
 name: "RELEASE_APEX_CONTRIBUTIONS_TELEPHONY2"
-namespace: "telephony"
+namespace: "modularization"
 description: "The contributions made by apexes (source or prebuilts) to the rest of the build."
 workflow: MANUAL
 containers: "product"

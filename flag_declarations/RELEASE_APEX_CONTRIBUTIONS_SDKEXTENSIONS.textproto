@@ -1,5 +1,5 @@
 name: "RELEASE_APEX_CONTRIBUTIONS_SDKEXTENSIONS"
-namespace: "android_UNKNOWN"
+namespace: "modularization"
 description: "Specify whether to use prebuilts or source this module"
 workflow: MANUAL
 containers: "product"

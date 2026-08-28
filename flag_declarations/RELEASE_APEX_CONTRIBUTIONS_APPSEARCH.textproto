@@ -1,5 +1,5 @@
 name: "RELEASE_APEX_CONTRIBUTIONS_APPSEARCH"
-namespace: "android_UNKNOWN"
+namespace: "modularization"
 description: ""
 workflow: MANUAL
 containers: "product"
