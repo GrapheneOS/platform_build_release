@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "rfcomm_devb_send_msc"
+  state: ENABLED
+  permission: READ_WRITE
+}
