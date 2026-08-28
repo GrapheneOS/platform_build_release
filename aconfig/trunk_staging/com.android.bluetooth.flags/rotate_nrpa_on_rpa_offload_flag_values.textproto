@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "rotate_nrpa_on_rpa_offload"
+  state: ENABLED
+  permission: READ_WRITE
+}
