@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.networkstack.flags"
+  name: "apf_handle_garp_filter"
+  state: ENABLED
+  permission: READ_WRITE
+}

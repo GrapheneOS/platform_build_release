@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "add_sub_id_to_ims_config_changed_intent"
+  state: ENABLED
+  permission: READ_WRITE
+}
