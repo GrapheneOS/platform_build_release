@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.camera.flags"
+  name: "cct_results_for_auto_awb"
+  state: ENABLED
+  permission: READ_WRITE
+}
