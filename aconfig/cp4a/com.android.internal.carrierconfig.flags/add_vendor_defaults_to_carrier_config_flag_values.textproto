@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.carrierconfig.flags"
+  name: "add_vendor_defaults_to_carrier_config"
+  state: ENABLED
+  permission: READ_ONLY
+}

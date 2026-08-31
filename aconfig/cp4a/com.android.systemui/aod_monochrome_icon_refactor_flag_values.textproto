@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "aod_monochrome_icon_refactor"
+  state: ENABLED
+  permission: READ_ONLY
+}

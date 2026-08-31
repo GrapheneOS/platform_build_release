@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "prevent_multi_hfp_disconnect"
+  state: ENABLED
+  permission: READ_ONLY
+}

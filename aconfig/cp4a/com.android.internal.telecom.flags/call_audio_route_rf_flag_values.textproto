@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "call_audio_route_rf"
+  state: ENABLED
+  permission: READ_ONLY
+}

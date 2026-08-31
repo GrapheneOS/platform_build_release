@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.flags"
+  name: "allow_share_cast_foldable_phone_in_media_chooser_dialog"
+  state: ENABLED
+  permission: READ_ONLY
+}

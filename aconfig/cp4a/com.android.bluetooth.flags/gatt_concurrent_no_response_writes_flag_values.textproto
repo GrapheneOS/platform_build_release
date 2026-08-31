@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "gatt_concurrent_no_response_writes"
+  state: ENABLED
+  permission: READ_ONLY
+}

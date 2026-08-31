@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.npumanager"
+  name: "request_unload_reason"
+  state: ENABLED
+  permission: READ_ONLY
+}

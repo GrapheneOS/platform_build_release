@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_preserve_desktop_z_order_on_exit"
+  state: ENABLED
+  permission: READ_ONLY
+}

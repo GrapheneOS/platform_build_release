@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "suppress_scans_during_low_latency_d2d"
+  state: ENABLED
+  permission: READ_ONLY
+}

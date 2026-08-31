@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.localtransport"
+  name: "enable_local_transport_configurable_quota"
+  state: ENABLED
+  permission: READ_ONLY
+}

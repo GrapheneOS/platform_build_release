@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "hide_app_handle_in_split_portrait"
+  state: ENABLED
+  permission: READ_ONLY
+}

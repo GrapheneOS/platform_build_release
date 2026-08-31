@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "time_picker_focused_hint_color_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

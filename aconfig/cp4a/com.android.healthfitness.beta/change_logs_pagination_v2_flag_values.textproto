@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.healthfitness.beta"
+  name: "change_logs_pagination_v2"
+  state: ENABLED
+  permission: READ_ONLY
+}

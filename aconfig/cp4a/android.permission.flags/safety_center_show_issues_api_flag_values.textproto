@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "safety_center_show_issues_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

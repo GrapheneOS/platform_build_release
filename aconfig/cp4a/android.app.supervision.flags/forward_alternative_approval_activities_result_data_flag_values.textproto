@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "forward_alternative_approval_activities_result_data"
+  state: ENABLED
+  permission: READ_ONLY
+}

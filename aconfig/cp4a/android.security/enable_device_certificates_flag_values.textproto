@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "enable_device_certificates"
+  state: ENABLED
+  permission: READ_ONLY
+}

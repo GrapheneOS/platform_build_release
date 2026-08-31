@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "propagate_conference_video_state_to_participants"
+  state: ENABLED
+  permission: READ_ONLY
+}

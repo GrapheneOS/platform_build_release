@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.car.displaysafety"
+  name: "har_startup_optimizations"
+  state: ENABLED
+  permission: READ_ONLY
+}

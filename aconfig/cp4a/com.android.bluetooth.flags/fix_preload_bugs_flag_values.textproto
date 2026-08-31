@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_preload_bugs"
+  state: ENABLED
+  permission: READ_ONLY
+}

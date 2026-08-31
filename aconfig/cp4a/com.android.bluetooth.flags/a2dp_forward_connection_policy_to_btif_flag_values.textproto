@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_forward_connection_policy_to_btif"
+  state: ENABLED
+  permission: READ_ONLY
+}

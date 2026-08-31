@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "defer_refresh_rate_events_for_sleeping_apps2"
+  state: ENABLED
+  permission: READ_ONLY
+}

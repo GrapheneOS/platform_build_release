@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.profiling.anomaly.beta.flags"
+  name: "anomaly_detector_rule_engine"
+  state: ENABLED
+  permission: READ_ONLY
+}

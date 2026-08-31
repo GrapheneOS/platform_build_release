@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "battery_change_report_deduplication"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.companion.virtualdevice.flags"
+  name: "vdm_app_ops"
+  state: ENABLED
+  permission: READ_ONLY
+}

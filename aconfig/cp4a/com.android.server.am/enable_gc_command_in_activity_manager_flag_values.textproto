@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "enable_gc_command_in_activity_manager"
+  state: ENABLED
+  permission: READ_ONLY
+}

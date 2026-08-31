@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "dual_shade_nssl_expansion_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "reject_overview_to_home_gesture"
+  state: ENABLED
+  permission: READ_ONLY
+}

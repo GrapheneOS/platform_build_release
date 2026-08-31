@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.res"
+  name: "keep_theme_settings_null_on_boot"
+  state: ENABLED
+  permission: READ_ONLY
+}

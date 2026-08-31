@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "resolve_embedded_window_display"
+  state: ENABLED
+  permission: READ_ONLY
+}

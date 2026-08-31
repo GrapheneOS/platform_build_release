@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.widget.flags"
+  name: "enable_context_menu_look_up"
+  state: ENABLED
+  permission: READ_ONLY
+}

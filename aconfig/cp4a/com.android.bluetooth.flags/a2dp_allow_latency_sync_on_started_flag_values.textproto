@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_allow_latency_sync_on_started"
+  state: ENABLED
+  permission: READ_ONLY
+}

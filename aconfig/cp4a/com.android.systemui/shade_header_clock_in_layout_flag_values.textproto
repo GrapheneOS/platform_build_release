@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "shade_header_clock_in_layout"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.appfunctions.flags"
+  name: "fix_get_package_uid_in_logging"
+  state: ENABLED
+  permission: READ_ONLY
+}

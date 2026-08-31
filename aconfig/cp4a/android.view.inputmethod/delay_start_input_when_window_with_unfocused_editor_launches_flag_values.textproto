@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "delay_start_input_when_window_with_unfocused_editor_launches"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_home_task_dismiss_handling"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.hardware.input"
+  name: "enable_poem_input_customization_api_v2"
+  state: ENABLED
+  permission: READ_ONLY
+}

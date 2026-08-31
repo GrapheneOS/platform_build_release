@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.accessibility"
+  name: "redundant_font_size_tooltip_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

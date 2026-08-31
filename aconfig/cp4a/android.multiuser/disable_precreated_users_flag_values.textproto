@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "disable_precreated_users"
+  state: ENABLED
+  permission: READ_ONLY
+}

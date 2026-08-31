@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "support_targeted_hold_actions"
+  state: ENABLED
+  permission: READ_ONLY
+}

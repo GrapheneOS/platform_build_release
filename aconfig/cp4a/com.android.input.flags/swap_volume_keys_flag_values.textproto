@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "swap_volume_keys"
+  state: ENABLED
+  permission: READ_ONLY
+}

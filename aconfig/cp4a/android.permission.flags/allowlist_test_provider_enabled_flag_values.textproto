@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "allowlist_test_provider_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

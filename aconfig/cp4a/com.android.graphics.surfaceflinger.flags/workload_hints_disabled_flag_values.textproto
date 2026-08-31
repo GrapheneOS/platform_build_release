@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "workload_hints_disabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

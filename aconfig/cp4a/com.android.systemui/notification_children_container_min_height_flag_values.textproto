@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "notification_children_container_min_height"
+  state: ENABLED
+  permission: READ_ONLY
+}

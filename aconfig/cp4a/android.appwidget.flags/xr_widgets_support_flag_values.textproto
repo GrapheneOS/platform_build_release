@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.appwidget.flags"
+  name: "xr_widgets_support"
+  state: ENABLED
+  permission: READ_ONLY
+}

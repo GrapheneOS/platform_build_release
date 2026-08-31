@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.aaudio"
+  name: "ambisonics_support_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

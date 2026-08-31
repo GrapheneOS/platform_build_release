@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.text.flags"
+  name: "emoji_presentation_font_fallback"
+  state: ENABLED
+  permission: READ_ONLY
+}

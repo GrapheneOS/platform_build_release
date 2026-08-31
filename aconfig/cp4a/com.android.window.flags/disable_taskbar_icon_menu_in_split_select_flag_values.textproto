@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "disable_taskbar_icon_menu_in_split_select"
+  state: ENABLED
+  permission: READ_ONLY
+}

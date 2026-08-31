@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "send_service_changed_indication_upon_reconnection"
+  state: ENABLED
+  permission: READ_ONLY
+}

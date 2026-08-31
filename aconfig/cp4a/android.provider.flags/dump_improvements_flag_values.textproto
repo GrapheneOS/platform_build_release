@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.provider.flags"
+  name: "dump_improvements"
+  state: ENABLED
+  permission: READ_ONLY
+}

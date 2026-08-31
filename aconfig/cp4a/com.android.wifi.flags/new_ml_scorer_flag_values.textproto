@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "new_ml_scorer"
+  state: ENABLED
+  permission: READ_ONLY
+}

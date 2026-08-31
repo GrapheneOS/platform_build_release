@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "transition_focus_on_death"
+  state: ENABLED
+  permission: READ_ONLY
+}

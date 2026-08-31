@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "animate_shade_ls_alpha"
+  state: ENABLED
+  permission: READ_ONLY
+}

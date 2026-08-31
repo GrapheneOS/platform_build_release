@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "manage_bonds_by_transport"
+  state: ENABLED
+  permission: READ_ONLY
+}

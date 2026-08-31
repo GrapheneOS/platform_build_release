@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.healthfitness.beta"
+  name: "device_utils_profile_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

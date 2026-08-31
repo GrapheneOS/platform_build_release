@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.car"
+  name: "global_gestures"
+  state: ENABLED
+  permission: READ_ONLY
+}

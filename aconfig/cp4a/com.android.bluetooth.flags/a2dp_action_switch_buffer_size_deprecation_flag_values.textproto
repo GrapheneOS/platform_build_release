@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_action_switch_buffer_size_deprecation"
+  state: ENABLED
+  permission: READ_ONLY
+}

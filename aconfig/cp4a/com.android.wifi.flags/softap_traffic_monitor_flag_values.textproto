@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "softap_traffic_monitor"
+  state: ENABLED
+  permission: READ_ONLY
+}

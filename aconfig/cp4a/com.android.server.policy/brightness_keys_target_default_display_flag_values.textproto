@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.policy"
+  name: "brightness_keys_target_default_display"
+  state: ENABLED
+  permission: READ_ONLY
+}

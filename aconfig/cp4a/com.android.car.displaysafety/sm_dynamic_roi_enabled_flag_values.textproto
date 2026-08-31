@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.car.displaysafety"
+  name: "sm_dynamic_roi_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

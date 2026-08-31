@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "suppress_reordering_allowed_during_interaction"
+  state: ENABLED
+  permission: READ_ONLY
+}

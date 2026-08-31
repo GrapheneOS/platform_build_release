@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_mtu_exchange_race_condition"
+  state: ENABLED
+  permission: READ_ONLY
+}

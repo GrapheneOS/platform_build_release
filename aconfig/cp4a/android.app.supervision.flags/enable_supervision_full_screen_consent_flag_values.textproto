@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "enable_supervision_full_screen_consent"
+  state: ENABLED
+  permission: READ_ONLY
+}

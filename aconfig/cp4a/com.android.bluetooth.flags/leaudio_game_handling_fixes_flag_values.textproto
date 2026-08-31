@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_game_handling_fixes"
+  state: ENABLED
+  permission: READ_ONLY
+}

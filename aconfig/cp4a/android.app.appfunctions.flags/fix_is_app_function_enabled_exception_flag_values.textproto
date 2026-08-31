@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.appfunctions.flags"
+  name: "fix_is_app_function_enabled_exception"
+  state: ENABLED
+  permission: READ_ONLY
+}

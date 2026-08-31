@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "show_biometric_prompt_when_activity_gains_window_focus"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "gatt_fix_service_discovery_done_cb"
+  state: ENABLED
+  permission: READ_ONLY
+}

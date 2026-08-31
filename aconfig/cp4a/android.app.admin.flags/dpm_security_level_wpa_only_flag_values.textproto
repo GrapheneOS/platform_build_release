@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "dpm_security_level_wpa_only"
+  state: ENABLED
+  permission: READ_ONLY
+}

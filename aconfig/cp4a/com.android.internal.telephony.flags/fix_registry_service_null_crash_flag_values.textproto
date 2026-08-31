@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "fix_registry_service_null_crash"
+  state: ENABLED
+  permission: READ_ONLY
+}

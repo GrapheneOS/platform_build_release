@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.appfunctions.flags"
+  name: "enable_restricting_function_callers"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "set_remaining_split_stage_windowing_mode_on_desktop_exit"
+  state: ENABLED
+  permission: READ_ONLY
+}

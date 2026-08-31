@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "early_init_egl_driver"
+  state: ENABLED
+  permission: READ_ONLY
+}

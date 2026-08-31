@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "optimize_scan_detail_cache_size"
+  state: ENABLED
+  permission: READ_ONLY
+}

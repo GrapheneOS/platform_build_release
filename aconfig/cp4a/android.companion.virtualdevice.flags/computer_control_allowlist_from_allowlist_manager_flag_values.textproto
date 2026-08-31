@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.companion.virtualdevice.flags"
+  name: "computer_control_allowlist_from_allowlist_manager"
+  state: ENABLED
+  permission: READ_ONLY
+}

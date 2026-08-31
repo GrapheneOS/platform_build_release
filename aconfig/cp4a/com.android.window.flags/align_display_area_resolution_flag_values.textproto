@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "align_display_area_resolution"
+  state: ENABLED
+  permission: READ_ONLY
+}

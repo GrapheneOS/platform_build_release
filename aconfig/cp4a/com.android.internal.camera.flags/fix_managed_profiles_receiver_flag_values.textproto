@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.camera.flags"
+  name: "fix_managed_profiles_receiver"
+  state: ENABLED
+  permission: READ_ONLY
+}

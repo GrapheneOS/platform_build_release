@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.res"
+  name: "migrate_to_theme_service"
+  state: ENABLED
+  permission: READ_ONLY
+}

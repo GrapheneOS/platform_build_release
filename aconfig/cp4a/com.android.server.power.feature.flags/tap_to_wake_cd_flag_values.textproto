@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.feature.flags"
+  name: "tap_to_wake_cd"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.backup"
+  name: "log_package_size_during_backup_and_restore"
+  state: ENABLED
+  permission: READ_ONLY
+}

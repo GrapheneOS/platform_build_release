@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.npumanager"
+  name: "work_status_listener"
+  state: ENABLED
+  permission: READ_ONLY
+}

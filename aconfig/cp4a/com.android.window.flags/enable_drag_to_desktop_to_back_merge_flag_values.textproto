@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_drag_to_desktop_to_back_merge"
+  state: ENABLED
+  permission: READ_ONLY
+}

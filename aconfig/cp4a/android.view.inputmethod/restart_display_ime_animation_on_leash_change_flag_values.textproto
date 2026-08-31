@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "restart_display_ime_animation_on_leash_change"
+  state: ENABLED
+  permission: READ_ONLY
+}

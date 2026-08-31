@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.audio"
+  name: "absolute_volume_ramp_on_stream_switch"
+  state: ENABLED
+  permission: READ_ONLY
+}

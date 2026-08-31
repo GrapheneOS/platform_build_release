@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_peripheral_api_impl_improvement"
+  state: ENABLED
+  permission: READ_ONLY
+}

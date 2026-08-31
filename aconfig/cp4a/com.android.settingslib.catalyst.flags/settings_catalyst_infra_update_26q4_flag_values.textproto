@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.catalyst.flags"
+  name: "settings_catalyst_infra_update_26q4"
+  state: ENABLED
+  permission: READ_ONLY
+}

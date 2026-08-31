@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "adm_le_active_device_change_forbid_connection_policies"
+  state: ENABLED
+  permission: READ_ONLY
+}

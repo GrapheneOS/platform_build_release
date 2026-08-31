@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "registered_app_store"
+  state: ENABLED
+  permission: READ_ONLY
+}

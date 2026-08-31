@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.compose.animation.scene"
+  name: "redesign_element_state"
+  state: ENABLED
+  permission: READ_ONLY
+}

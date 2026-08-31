@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "enable_le_audio_sharing_discovery_first"
+  state: ENABLED
+  permission: READ_ONLY
+}

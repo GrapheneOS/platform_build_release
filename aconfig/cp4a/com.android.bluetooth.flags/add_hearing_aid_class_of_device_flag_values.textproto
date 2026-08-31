@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "add_hearing_aid_class_of_device"
+  state: ENABLED
+  permission: READ_ONLY
+}

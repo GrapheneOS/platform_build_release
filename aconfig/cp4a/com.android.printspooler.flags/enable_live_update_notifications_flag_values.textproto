@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.printspooler.flags"
+  name: "enable_live_update_notifications"
+  state: ENABLED
+  permission: READ_ONLY
+}

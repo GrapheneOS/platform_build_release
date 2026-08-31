@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.flags"
+  name: "converge_mr2_request_scan_and_start_scan"
+  state: ENABLED
+  permission: READ_ONLY
+}

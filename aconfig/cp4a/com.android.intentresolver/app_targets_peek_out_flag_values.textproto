@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.intentresolver"
+  name: "app_targets_peek_out"
+  state: ENABLED
+  permission: READ_ONLY
+}

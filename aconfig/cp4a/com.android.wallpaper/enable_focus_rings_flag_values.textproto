@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wallpaper"
+  name: "enable_focus_rings"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "skip_recents_reset_for_state_animation_cancel"
+  state: ENABLED
+  permission: READ_ONLY
+}

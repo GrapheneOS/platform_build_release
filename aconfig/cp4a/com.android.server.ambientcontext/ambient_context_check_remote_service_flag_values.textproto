@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.ambientcontext"
+  name: "ambient_context_check_remote_service"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.audio"
+  name: "leaudio_member_spatial_enable"
+  state: ENABLED
+  permission: READ_ONLY
+}

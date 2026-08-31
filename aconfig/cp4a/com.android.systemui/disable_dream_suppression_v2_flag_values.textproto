@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "disable_dream_suppression_v2"
+  state: ENABLED
+  permission: READ_ONLY
+}

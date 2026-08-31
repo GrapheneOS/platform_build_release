@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "always_revoke_audio_capability_above_bfgs"
+  state: ENABLED
+  permission: READ_ONLY
+}

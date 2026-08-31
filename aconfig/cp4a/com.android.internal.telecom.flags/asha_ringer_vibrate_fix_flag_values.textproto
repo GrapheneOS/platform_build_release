@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "asha_ringer_vibrate_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "handle_qos_update_during_handover"
+  state: ENABLED
+  permission: READ_ONLY
+}

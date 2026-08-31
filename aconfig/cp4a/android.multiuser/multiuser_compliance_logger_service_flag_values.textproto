@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "multiuser_compliance_logger_service"
+  state: ENABLED
+  permission: READ_ONLY
+}

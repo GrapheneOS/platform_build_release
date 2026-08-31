@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.usb.flags"
+  name: "mtp_harden_protocol_parsing"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.car"
+  name: "activity_blocking_activity_compose"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "enforce_non_null_worksource"
+  state: ENABLED
+  permission: READ_ONLY
+}

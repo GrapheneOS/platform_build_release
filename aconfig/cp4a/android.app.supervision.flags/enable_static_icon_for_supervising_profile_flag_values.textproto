@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "enable_static_icon_for_supervising_profile"
+  state: ENABLED
+  permission: READ_ONLY
+}

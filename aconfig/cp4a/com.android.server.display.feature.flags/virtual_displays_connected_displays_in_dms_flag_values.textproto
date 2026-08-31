@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "virtual_displays_connected_displays_in_dms"
+  state: ENABLED
+  permission: READ_ONLY
+}

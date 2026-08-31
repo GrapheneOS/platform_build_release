@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "cleanup_letterbox_repository_on_task_removal"
+  state: ENABLED
+  permission: READ_ONLY
+}

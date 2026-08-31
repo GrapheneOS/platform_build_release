@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "fix_stuck_pointers_on_reconfig"
+  state: ENABLED
+  permission: READ_ONLY
+}

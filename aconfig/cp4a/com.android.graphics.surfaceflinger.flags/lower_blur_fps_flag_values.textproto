@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "lower_blur_fps"
+  state: ENABLED
+  permission: READ_ONLY
+}

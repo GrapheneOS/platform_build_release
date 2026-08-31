@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "check_uid_permission_non_installed_apps_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "qs_cast_tile_filter_media_projection"
+  state: ENABLED
+  permission: READ_ONLY
+}

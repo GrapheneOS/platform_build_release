@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.healthfitness.flags"
+  name: "deprecate_data_download_flow"
+  state: ENABLED
+  permission: READ_ONLY
+}

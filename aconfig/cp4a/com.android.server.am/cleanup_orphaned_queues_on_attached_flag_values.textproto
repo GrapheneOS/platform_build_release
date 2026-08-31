@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "cleanup_orphaned_queues_on_attached"
+  state: ENABLED
+  permission: READ_ONLY
+}

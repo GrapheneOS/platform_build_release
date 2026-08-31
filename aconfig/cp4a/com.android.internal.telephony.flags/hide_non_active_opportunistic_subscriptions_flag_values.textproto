@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "hide_non_active_opportunistic_subscriptions"
+  state: ENABLED
+  permission: READ_ONLY
+}

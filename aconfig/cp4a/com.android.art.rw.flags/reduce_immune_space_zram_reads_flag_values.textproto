@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "reduce_immune_space_zram_reads"
+  state: ENABLED
+  permission: READ_ONLY
+}

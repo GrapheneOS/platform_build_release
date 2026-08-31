@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "fix_expandable_color_recomposition"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.providers.media.flags"
+  name: "enable_multi_box_xmp_redaction"
+  state: ENABLED
+  permission: READ_ONLY
+}

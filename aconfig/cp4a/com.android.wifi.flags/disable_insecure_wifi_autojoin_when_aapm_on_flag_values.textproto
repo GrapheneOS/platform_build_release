@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "disable_insecure_wifi_autojoin_when_aapm_on"
+  state: ENABLED
+  permission: READ_ONLY
+}

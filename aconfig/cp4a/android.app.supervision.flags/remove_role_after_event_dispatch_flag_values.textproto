@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "remove_role_after_event_dispatch"
+  state: ENABLED
+  permission: READ_ONLY
+}

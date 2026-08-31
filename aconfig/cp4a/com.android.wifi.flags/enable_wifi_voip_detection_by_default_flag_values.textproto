@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "enable_wifi_voip_detection_by_default"
+  state: ENABLED
+  permission: READ_ONLY
+}

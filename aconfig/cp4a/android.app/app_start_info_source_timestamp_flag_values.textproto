@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "app_start_info_source_timestamp"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "absolute_volume_single_volume_device"
+  state: ENABLED
+  permission: READ_ONLY
+}

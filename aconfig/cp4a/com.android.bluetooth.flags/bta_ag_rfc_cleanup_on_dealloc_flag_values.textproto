@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "bta_ag_rfc_cleanup_on_dealloc"
+  state: ENABLED
+  permission: READ_ONLY
+}

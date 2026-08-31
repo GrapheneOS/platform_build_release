@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "clamp_lockout_end_time"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "silence_ringer_during_incoming_call"
+  state: ENABLED
+  permission: READ_ONLY
+}

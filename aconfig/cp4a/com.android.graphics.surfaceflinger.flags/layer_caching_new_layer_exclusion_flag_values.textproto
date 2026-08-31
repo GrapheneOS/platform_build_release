@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "layer_caching_new_layer_exclusion"
+  state: ENABLED
+  permission: READ_ONLY
+}

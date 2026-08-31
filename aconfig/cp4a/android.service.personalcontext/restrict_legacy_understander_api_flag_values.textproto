@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "restrict_legacy_understander_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

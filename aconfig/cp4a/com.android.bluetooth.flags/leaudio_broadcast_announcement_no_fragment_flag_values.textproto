@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_broadcast_announcement_no_fragment"
+  state: ENABLED
+  permission: READ_ONLY
+}

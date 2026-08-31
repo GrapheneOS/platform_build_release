@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "remove_below_back_gesture_flag"
+  state: ENABLED
+  permission: READ_ONLY
+}

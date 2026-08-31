@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.biometrics"
+  name: "prompt_auth_purpose"
+  state: ENABLED
+  permission: READ_ONLY
+}

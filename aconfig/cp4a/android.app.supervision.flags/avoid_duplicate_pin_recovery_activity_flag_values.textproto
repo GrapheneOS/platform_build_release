@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "avoid_duplicate_pin_recovery_activity"
+  state: ENABLED
+  permission: READ_ONLY
+}

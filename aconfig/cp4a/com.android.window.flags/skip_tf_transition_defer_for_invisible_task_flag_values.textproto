@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "skip_tf_transition_defer_for_invisible_task"
+  state: ENABLED
+  permission: READ_ONLY
+}

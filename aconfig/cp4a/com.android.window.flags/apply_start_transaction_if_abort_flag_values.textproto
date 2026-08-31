@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "apply_start_transaction_if_abort"
+  state: ENABLED
+  permission: READ_ONLY
+}

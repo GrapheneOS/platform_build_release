@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "prevent_eventhub_iterator_invalidation"
+  state: ENABLED
+  permission: READ_ONLY
+}

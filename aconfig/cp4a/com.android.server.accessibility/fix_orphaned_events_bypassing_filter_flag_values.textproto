@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "fix_orphaned_events_bypassing_filter"
+  state: ENABLED
+  permission: READ_ONLY
+}

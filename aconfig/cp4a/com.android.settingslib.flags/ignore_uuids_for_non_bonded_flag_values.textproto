@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "ignore_uuids_for_non_bonded"
+  state: ENABLED
+  permission: READ_ONLY
+}

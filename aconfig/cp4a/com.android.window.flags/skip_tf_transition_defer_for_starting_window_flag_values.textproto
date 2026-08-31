@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "skip_tf_transition_defer_for_starting_window"
+  state: ENABLED
+  permission: READ_ONLY
+}

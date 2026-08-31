@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "fix_split_screen_aspect_ratio_divider"
+  state: ENABLED
+  permission: READ_ONLY
+}

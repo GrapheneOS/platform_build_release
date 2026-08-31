@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.tethering.flags"
+  name: "deprecate_apfcapabilities_apis"
+  state: ENABLED
+  permission: READ_ONLY
+}

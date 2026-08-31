@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "pbap_omit_duplicate_permission_broadcast"
+  state: ENABLED
+  permission: READ_ONLY
+}

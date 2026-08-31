@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "invalid_channel_vibration_cleanup"
+  state: ENABLED
+  permission: READ_ONLY
+}

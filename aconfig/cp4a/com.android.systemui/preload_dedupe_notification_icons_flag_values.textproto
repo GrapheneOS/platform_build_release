@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "preload_dedupe_notification_icons"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "enable_supervising_profile_package_allowlisting"
+  state: ENABLED
+  permission: READ_ONLY
+}

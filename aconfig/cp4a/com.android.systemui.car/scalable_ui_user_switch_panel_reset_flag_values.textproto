@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.car"
+  name: "scalable_ui_user_switch_panel_reset"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "migrate_to_new_input_consumer"
+  state: ENABLED
+  permission: READ_ONLY
+}

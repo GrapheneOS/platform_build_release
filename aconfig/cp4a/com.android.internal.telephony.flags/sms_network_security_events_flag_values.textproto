@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "sms_network_security_events"
+  state: ENABLED
+  permission: READ_ONLY
+}

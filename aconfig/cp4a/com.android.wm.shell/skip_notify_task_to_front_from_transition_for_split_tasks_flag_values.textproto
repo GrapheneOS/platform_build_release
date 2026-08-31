@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "skip_notify_task_to_front_from_transition_for_split_tasks"
+  state: ENABLED
+  permission: READ_ONLY
+}

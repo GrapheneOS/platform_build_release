@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "check_hfp_for_bt_available"
+  state: ENABLED
+  permission: READ_ONLY
+}

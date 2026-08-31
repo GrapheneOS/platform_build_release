@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.system.virtualmachine.flags"
+  name: "microdroid_pvm_gic_its"
+  state: ENABLED
+  permission: READ_ONLY
+}

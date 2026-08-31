@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.car"
+  name: "automotive_scene_container_bouncer"
+  state: ENABLED
+  permission: READ_ONLY
+}

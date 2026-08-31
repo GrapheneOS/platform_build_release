@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.signalcollector.flags"
+  name: "content_observer_signal_collector"
+  state: ENABLED
+  permission: READ_ONLY
+}

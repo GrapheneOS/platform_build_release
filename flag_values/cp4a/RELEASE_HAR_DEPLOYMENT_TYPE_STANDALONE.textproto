@@ -1,0 +1,4 @@
+name: "RELEASE_HAR_DEPLOYMENT_TYPE_STANDALONE"
+value {
+  bool_value: true
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "time_based_gc_triggering_generational_heuristics"
+  state: ENABLED
+  permission: READ_ONLY
+}

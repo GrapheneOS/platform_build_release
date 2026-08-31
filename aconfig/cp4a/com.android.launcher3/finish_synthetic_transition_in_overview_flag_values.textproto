@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "finish_synthetic_transition_in_overview"
+  state: ENABLED
+  permission: READ_ONLY
+}

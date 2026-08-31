@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "lock_task_block_finish_embedded"
+  state: ENABLED
+  permission: READ_ONLY
+}

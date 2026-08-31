@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.vibrator"
+  name: "haptics_fallback_support"
+  state: ENABLED
+  permission: READ_ONLY
+}

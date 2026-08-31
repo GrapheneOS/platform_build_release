@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.companion.virtualdevice.flags"
+  name: "normalize_computer_control"
+  state: ENABLED
+  permission: READ_ONLY
+}

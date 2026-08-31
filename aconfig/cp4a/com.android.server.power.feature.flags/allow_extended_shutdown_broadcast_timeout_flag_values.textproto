@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.feature.flags"
+  name: "allow_extended_shutdown_broadcast_timeout"
+  state: ENABLED
+  permission: READ_ONLY
+}

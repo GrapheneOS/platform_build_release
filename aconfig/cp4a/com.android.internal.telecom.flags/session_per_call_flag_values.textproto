@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "session_per_call"
+  state: ENABLED
+  permission: READ_ONLY
+}

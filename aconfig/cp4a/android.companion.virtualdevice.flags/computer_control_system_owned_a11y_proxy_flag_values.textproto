@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.companion.virtualdevice.flags"
+  name: "computer_control_system_owned_a11y_proxy"
+  state: ENABLED
+  permission: READ_ONLY
+}

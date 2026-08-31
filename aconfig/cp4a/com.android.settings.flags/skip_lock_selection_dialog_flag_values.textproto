@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "skip_lock_selection_dialog"
+  state: ENABLED
+  permission: READ_ONLY
+}

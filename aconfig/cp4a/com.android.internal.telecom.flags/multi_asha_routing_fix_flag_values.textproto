@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "multi_asha_routing_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

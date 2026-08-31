@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.car.feature"
+  name: "background_audio_while_driving_refactor"
+  state: ENABLED
+  permission: READ_ONLY
+}

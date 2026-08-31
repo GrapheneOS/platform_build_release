@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "gatt_connection_update"
+  state: ENABLED
+  permission: READ_ONLY
+}

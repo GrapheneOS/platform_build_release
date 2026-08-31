@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "enable_bubble_task_bounds_update"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "shortcut_prefix_matching"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.jank"
+  name: "flush_pending_stats"
+  state: ENABLED
+  permission: READ_ONLY
+}

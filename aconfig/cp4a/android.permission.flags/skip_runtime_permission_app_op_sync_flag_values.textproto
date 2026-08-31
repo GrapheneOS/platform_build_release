@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.permission.flags"
+  name: "skip_runtime_permission_app_op_sync"
+  state: ENABLED
+  permission: READ_ONLY
+}

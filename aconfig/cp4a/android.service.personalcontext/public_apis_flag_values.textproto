@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "public_apis"
+  state: ENABLED
+  permission: READ_ONLY
+}

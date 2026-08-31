@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_task_lpm_explicit_launch_root_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

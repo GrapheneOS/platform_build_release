@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.hwui.flags"
+  name: "perfetto_tracking_dedupe_ashmem_bitmaps_v2"
+  state: ENABLED
+  permission: READ_ONLY
+}

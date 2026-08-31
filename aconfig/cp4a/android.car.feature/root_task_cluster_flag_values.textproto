@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.car.feature"
+  name: "root_task_cluster"
+  state: ENABLED
+  permission: READ_ONLY
+}

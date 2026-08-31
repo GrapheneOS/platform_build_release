@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "remote_callback_list_deadlock_resolution"
+  state: ENABLED
+  permission: READ_ONLY
+}

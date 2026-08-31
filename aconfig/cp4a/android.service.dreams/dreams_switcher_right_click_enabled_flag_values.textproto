@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.dreams"
+  name: "dreams_switcher_right_click_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

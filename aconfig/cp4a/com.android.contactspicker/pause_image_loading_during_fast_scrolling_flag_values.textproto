@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.contactspicker"
+  name: "pause_image_loading_during_fast_scrolling"
+  state: ENABLED
+  permission: READ_ONLY
+}

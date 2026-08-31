@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "debounce_widget_provider_changes"
+  state: ENABLED
+  permission: READ_ONLY
+}

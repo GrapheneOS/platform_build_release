@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "downgrade_self_broadcasts"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "packed_switch_simplification"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.art.rw.flags"
+  name: "hprof_copy_prefork_smaps"
+  state: ENABLED
+  permission: READ_ONLY
+}

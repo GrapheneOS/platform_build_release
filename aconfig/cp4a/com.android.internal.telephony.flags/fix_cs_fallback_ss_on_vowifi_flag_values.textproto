@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "fix_cs_fallback_ss_on_vowifi"
+  state: ENABLED
+  permission: READ_ONLY
+}

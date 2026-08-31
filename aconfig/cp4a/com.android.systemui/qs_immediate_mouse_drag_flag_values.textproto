@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "qs_immediate_mouse_drag"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_fix_cis_handle_assign_on_cig_reuse"
+  state: ENABLED
+  permission: READ_ONLY
+}

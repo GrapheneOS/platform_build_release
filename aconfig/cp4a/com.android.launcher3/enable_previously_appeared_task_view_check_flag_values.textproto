@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_previously_appeared_task_view_check"
+  state: ENABLED
+  permission: READ_ONLY
+}

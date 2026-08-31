@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.contentsafety.flags"
+  name: "content_restriction_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "top_sleeping_imperceptible"
+  state: ENABLED
+  permission: READ_ONLY
+}

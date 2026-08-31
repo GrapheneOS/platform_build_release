@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.profiling"
+  name: "improve_callstack_state_invalidation"
+  state: ENABLED
+  permission: READ_ONLY
+}

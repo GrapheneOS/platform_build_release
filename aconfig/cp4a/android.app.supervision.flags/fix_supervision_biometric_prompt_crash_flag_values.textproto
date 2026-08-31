@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "fix_supervision_biometric_prompt_crash"
+  state: ENABLED
+  permission: READ_ONLY
+}

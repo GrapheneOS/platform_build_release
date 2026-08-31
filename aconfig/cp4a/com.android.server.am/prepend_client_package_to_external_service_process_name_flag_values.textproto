@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "prepend_client_package_to_external_service_process_name"
+  state: ENABLED
+  permission: READ_ONLY
+}

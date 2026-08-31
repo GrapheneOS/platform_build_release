@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "surface_based_workflows"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "dialing_call_error_dialog"
+  state: ENABLED
+  permission: READ_ONLY
+}

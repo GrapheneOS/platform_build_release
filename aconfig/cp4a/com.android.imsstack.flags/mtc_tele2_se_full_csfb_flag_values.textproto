@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.imsstack.flags"
+  name: "mtc_tele2_se_full_csfb"
+  state: ENABLED
+  permission: READ_ONLY
+}

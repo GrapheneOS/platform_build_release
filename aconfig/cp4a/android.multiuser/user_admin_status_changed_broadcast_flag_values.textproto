@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "user_admin_status_changed_broadcast"
+  state: ENABLED
+  permission: READ_ONLY
+}

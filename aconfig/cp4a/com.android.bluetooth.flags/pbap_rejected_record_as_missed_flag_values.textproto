@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "pbap_rejected_record_as_missed"
+  state: ENABLED
+  permission: READ_ONLY
+}

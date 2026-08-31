@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "ignore_network_suggested_retry_fallback"
+  state: ENABLED
+  permission: READ_ONLY
+}

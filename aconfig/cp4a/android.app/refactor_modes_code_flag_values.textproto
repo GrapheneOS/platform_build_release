@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "refactor_modes_code"
+  state: ENABLED
+  permission: READ_ONLY
+}

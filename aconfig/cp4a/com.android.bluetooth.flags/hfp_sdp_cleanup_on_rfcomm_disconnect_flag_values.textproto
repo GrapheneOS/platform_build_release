@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "hfp_sdp_cleanup_on_rfcomm_disconnect"
+  state: ENABLED
+  permission: READ_ONLY
+}

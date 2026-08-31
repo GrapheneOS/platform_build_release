@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.ext.services.flags"
+  name: "otp_detection_via_tc_static_library_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

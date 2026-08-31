@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "determine_previous_visibility_of_display_ime_from_insets"
+  state: ENABLED
+  permission: READ_ONLY
+}

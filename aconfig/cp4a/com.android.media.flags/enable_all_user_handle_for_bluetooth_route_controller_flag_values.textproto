@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.flags"
+  name: "enable_all_user_handle_for_bluetooth_route_controller"
+  state: ENABLED
+  permission: READ_ONLY
+}

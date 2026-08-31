@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "bugfix_clear_present_fence_when_display_off"
+  state: ENABLED
+  permission: READ_ONLY
+}

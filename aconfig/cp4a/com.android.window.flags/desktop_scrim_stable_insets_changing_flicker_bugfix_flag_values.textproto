@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "desktop_scrim_stable_insets_changing_flicker_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

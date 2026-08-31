@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "memory_budgets_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

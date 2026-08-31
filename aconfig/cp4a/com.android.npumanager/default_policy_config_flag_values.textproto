@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.npumanager"
+  name: "default_policy_config"
+  state: ENABLED
+  permission: READ_ONLY
+}

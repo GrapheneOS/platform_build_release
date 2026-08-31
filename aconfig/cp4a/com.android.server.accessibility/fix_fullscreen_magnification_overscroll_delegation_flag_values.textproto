@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "fix_fullscreen_magnification_overscroll_delegation"
+  state: ENABLED
+  permission: READ_ONLY
+}

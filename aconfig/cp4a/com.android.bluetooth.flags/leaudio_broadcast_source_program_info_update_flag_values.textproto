@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_broadcast_source_program_info_update"
+  state: ENABLED
+  permission: READ_ONLY
+}

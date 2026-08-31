@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "move_ime_requested_changed_listener_to_imms_handler"
+  state: ENABLED
+  permission: READ_ONLY
+}
