@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "rssi_threshold_for_le_conn"
+  state: ENABLED
+  permission: READ_ONLY
+}

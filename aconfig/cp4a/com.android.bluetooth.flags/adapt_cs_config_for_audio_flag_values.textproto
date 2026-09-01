@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "adapt_cs_config_for_audio"
+  state: ENABLED
+  permission: READ_ONLY
+}

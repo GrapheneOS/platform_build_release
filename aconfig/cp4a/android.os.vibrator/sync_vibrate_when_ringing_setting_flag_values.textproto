@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.vibrator"
+  name: "sync_vibrate_when_ringing_setting"
+  state: ENABLED
+  permission: READ_ONLY
+}

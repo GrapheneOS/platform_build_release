@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.bootanimation.flags"
+  name: "boot_animation_unify"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.accessibility"
+  name: "hearing_device_control_api_screen"
+  state: ENABLED
+  permission: READ_ONLY
+}

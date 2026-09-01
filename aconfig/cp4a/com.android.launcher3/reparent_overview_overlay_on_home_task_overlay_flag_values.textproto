@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "reparent_overview_overlay_on_home_task_overlay"
+  state: ENABLED
+  permission: READ_ONLY
+}

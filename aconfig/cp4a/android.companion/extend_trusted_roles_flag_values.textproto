@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.companion"
+  name: "extend_trusted_roles"
+  state: ENABLED
+  permission: READ_ONLY
+}

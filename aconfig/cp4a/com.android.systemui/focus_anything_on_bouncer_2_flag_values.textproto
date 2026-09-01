@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "focus_anything_on_bouncer_2"
+  state: ENABLED
+  permission: READ_ONLY
+}

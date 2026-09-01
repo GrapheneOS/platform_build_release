@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.mediasession.flags"
+  name: "push_media_key_event_session_from_service_on_add"
+  state: ENABLED
+  permission: READ_ONLY
+}

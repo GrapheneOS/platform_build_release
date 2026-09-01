@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.system.virtualmachine.flags"
+  name: "guest_file_sharing"
+  state: ENABLED
+  permission: READ_ONLY
+}

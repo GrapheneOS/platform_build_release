@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.admin.flags"
+  name: "use_remove_user_when_possible_for_wipe_foreground_user"
+  state: ENABLED
+  permission: READ_ONLY
+}

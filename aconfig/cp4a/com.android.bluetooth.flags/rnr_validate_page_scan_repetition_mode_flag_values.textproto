@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "rnr_validate_page_scan_repetition_mode"
+  state: ENABLED
+  permission: READ_ONLY
+}

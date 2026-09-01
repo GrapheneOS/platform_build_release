@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.telecom.flags"
+  name: "support_tethered_call_property"
+  state: ENABLED
+  permission: READ_ONLY
+}

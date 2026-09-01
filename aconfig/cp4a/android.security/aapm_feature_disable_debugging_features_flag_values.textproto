@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "aapm_feature_disable_debugging_features"
+  state: ENABLED
+  permission: READ_ONLY
+}

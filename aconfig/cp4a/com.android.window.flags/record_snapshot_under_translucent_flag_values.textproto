@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "record_snapshot_under_translucent"
+  state: ENABLED
+  permission: READ_ONLY
+}

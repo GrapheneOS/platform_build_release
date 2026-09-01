@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell.automotive"
+  name: "enable_mumd_car_wm_shell"
+  state: ENABLED
+  permission: READ_ONLY
+}

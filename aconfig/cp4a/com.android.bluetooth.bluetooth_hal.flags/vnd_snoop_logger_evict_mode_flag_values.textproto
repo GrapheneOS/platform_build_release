@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.bluetooth_hal.flags"
+  name: "vnd_snoop_logger_evict_mode"
+  state: ENABLED
+  permission: READ_ONLY
+}

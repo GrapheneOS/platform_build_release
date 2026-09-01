@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_all_apps_edu_for_overswipe"
+  state: ENABLED
+  permission: READ_ONLY
+}

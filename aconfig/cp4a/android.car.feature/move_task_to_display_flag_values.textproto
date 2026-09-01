@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.car.feature"
+  name: "move_task_to_display"
+  state: ENABLED
+  permission: READ_ONLY
+}

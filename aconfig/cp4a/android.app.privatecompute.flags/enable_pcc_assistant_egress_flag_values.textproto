@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.privatecompute.flags"
+  name: "enable_pcc_assistant_egress"
+  state: ENABLED
+  permission: READ_ONLY
+}

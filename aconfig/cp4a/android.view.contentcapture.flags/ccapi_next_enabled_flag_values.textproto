@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.contentcapture.flags"
+  name: "ccapi_next_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

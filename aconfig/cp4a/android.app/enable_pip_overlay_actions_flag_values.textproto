@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "enable_pip_overlay_actions"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.car.carlauncher"
+  name: "widgets"
+  state: ENABLED
+  permission: READ_ONLY
+}

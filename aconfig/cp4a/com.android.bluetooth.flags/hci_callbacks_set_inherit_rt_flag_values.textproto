@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "hci_callbacks_set_inherit_rt"
+  state: ENABLED
+  permission: READ_ONLY
+}

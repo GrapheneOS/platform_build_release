@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "user_present_broadcast"
+  state: ENABLED
+  permission: READ_ONLY
+}

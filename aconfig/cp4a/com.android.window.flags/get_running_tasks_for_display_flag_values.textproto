@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "get_running_tasks_for_display"
+  state: ENABLED
+  permission: READ_ONLY
+}

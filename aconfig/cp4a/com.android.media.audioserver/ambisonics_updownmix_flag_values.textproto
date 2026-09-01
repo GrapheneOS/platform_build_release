@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.audioserver"
+  name: "ambisonics_updownmix"
+  state: ENABLED
+  permission: READ_ONLY
+}

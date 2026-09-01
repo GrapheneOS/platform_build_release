@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "improve_color_correction_non_desktop"
+  state: ENABLED
+  permission: READ_ONLY
+}

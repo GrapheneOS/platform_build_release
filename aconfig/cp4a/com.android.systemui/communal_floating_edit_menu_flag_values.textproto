@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "communal_floating_edit_menu"
+  state: ENABLED
+  permission: READ_ONLY
+}

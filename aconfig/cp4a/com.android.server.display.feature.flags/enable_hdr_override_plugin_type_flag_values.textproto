@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "enable_hdr_override_plugin_type"
+  state: ENABLED
+  permission: READ_ONLY
+}

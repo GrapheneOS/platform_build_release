@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_maximize_non_resizable_in_place"
+  state: ENABLED
+  permission: READ_ONLY
+}

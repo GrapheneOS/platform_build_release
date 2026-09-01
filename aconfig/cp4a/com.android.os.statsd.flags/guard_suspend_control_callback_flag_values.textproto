@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.os.statsd.flags"
+  name: "guard_suspend_control_callback"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "lockless_separate_profile_challenge_key_read"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "enable_incoming_call_light_colors"
+  state: ENABLED
+  permission: READ_ONLY
+}

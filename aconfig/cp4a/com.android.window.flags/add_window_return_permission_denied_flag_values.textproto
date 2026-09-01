@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "add_window_return_permission_denied"
+  state: ENABLED
+  permission: READ_ONLY
+}

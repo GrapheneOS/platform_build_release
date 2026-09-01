@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "consider_l2c_header_bytes_for_mps_selection"
+  state: ENABLED
+  permission: READ_ONLY
+}

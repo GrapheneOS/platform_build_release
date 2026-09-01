@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "fix_expanded_notification_a11y_traversal"
+  state: ENABLED
+  permission: READ_ONLY
+}

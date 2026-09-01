@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "le_acl_idle_timeout_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

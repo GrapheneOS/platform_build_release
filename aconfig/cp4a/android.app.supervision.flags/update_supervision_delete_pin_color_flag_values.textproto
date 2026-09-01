@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "update_supervision_delete_pin_color"
+  state: ENABLED
+  permission: READ_ONLY
+}

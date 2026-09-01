@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_bubble_bar_in_app_display_progress_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

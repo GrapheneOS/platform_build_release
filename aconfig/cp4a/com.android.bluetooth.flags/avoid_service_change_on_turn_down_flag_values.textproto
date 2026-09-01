@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "avoid_service_change_on_turn_down"
+  state: ENABLED
+  permission: READ_ONLY
+}

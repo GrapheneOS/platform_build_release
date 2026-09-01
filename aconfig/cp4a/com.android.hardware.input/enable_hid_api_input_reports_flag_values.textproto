@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.hardware.input"
+  name: "enable_hid_api_input_reports"
+  state: ENABLED
+  permission: READ_ONLY
+}

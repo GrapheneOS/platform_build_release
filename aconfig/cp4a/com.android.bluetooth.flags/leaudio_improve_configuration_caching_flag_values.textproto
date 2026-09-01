@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_improve_configuration_caching"
+  state: ENABLED
+  permission: READ_ONLY
+}

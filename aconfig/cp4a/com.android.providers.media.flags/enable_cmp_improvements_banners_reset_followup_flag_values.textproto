@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.providers.media.flags"
+  name: "enable_cmp_improvements_banners_reset_followup"
+  state: ENABLED
+  permission: READ_ONLY
+}

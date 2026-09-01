@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.media.codec"
+  name: "reclaim_resources_pending_removal_coalesce_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

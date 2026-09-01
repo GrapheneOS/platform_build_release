@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "improve_message_on_invalid_context_storage_access"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "aapm_enterprise_integration"
+  state: ENABLED
+  permission: READ_ONLY
+}

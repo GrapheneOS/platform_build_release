@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "encryption_using_transient_application_key"
+  state: ENABLED
+  permission: READ_ONLY
+}

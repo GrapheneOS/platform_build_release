@@ -1,0 +1,4 @@
+name: "RELEASE_KERNEL_LYNX_DIR"
+value {
+  string_value: "device/google/lynx-kernels/6.12/trunk-16167503"
+}

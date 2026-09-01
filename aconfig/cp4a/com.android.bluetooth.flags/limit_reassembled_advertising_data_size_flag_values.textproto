@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "limit_reassembled_advertising_data_size"
+  state: ENABLED
+  permission: READ_ONLY
+}

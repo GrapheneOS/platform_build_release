@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.ext.services.flags"
+  name: "merge_system_adjustments_with_smart_suggestions"
+  state: ENABLED
+  permission: READ_ONLY
+}

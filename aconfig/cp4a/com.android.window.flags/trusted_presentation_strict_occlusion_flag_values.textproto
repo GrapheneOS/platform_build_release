@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "trusted_presentation_strict_occlusion"
+  state: ENABLED
+  permission: READ_ONLY
+}

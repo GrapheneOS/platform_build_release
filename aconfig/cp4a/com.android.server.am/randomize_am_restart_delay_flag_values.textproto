@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "randomize_am_restart_delay"
+  state: ENABLED
+  permission: READ_ONLY
+}

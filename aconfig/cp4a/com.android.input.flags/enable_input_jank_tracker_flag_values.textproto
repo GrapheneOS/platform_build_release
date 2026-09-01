@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "enable_input_jank_tracker"
+  state: ENABLED
+  permission: READ_ONLY
+}

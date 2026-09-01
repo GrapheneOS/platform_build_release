@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os"
+  name: "scudo_purge_all_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

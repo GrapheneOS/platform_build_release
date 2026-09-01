@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "enable_bt_force_disconnect"
+  state: ENABLED
+  permission: READ_ONLY
+}

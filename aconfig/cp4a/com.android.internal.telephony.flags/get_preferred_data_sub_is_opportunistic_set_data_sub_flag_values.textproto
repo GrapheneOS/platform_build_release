@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "get_preferred_data_sub_is_opportunistic_set_data_sub"
+  state: ENABLED
+  permission: READ_ONLY
+}

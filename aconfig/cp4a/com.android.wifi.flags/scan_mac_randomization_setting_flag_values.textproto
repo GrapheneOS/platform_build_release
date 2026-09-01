@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "scan_mac_randomization_setting"
+  state: ENABLED
+  permission: READ_ONLY
+}

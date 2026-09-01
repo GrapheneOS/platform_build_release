@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "async_relayout_on_activity_launch"
+  state: ENABLED
+  permission: READ_ONLY
+}

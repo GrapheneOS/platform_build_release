@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.privatecompute.flags"
+  name: "pcc_permission_changes_v2"
+  state: ENABLED
+  permission: READ_ONLY
+}

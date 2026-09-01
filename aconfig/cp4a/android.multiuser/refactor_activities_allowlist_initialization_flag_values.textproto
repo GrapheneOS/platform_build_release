@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.multiuser"
+  name: "refactor_activities_allowlist_initialization"
+  state: ENABLED
+  permission: READ_ONLY
+}

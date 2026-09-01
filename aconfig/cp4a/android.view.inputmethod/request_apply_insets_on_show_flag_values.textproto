@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "request_apply_insets_on_show"
+  state: ENABLED
+  permission: READ_ONLY
+}

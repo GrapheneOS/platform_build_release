@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "fix_motion_event_recycling_race"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.audioserver"
+  name: "enable_hotword_concurrent_recording"
+  state: ENABLED
+  permission: READ_ONLY
+}

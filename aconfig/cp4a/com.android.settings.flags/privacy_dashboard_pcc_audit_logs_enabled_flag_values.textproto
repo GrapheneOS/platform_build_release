@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "privacy_dashboard_pcc_audit_logs_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

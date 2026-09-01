@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "fullscreen_global_actions_lite"
+  state: ENABLED
+  permission: READ_ONLY
+}

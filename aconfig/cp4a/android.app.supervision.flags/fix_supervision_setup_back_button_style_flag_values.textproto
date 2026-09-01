@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "fix_supervision_setup_back_button_style"
+  state: ENABLED
+  permission: READ_ONLY
+}

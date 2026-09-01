@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "wakelock_sco_conn_open"
+  state: ENABLED
+  permission: READ_ONLY
+}

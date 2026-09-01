@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.mediasession.flags"
+  name: "expose_bitmap_size_limit_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

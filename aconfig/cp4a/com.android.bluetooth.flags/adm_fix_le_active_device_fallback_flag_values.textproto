@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "adm_fix_le_active_device_fallback"
+  state: ENABLED
+  permission: READ_ONLY
+}

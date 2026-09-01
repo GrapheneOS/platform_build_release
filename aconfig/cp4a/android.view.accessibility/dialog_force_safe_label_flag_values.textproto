@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "dialog_force_safe_label"
+  state: ENABLED
+  permission: READ_ONLY
+}

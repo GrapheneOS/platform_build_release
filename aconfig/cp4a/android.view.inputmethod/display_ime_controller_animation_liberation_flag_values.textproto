@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "display_ime_controller_animation_liberation"
+  state: ENABLED
+  permission: READ_ONLY
+}

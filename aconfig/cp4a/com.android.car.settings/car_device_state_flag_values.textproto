@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.car.settings"
+  name: "car_device_state"
+  state: ENABLED
+  permission: READ_ONLY
+}

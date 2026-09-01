@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "rtt_termination_async"
+  state: ENABLED
+  permission: READ_ONLY
+}

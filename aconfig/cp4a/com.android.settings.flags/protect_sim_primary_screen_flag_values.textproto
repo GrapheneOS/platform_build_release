@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "protect_sim_primary_screen"
+  state: ENABLED
+  permission: READ_ONLY
+}

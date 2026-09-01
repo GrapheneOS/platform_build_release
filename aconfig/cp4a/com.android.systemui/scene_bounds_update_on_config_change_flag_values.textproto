@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "scene_bounds_update_on_config_change"
+  state: ENABLED
+  permission: READ_ONLY
+}

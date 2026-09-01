@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "init_visual_indicator_regions_for_large_tablets"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "sync_invisible_to_client_if_no_window"
+  state: ENABLED
+  permission: READ_ONLY
+}

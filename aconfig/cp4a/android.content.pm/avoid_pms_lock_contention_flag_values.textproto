@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.content.pm"
+  name: "avoid_pms_lock_contention"
+  state: ENABLED
+  permission: READ_ONLY
+}

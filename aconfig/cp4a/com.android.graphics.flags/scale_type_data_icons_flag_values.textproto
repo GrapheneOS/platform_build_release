@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.flags"
+  name: "scale_type_data_icons"
+  state: ENABLED
+  permission: READ_ONLY
+}

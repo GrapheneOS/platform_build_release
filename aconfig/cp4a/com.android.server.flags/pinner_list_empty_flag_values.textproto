@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.flags"
+  name: "pinner_list_empty"
+  state: ENABLED
+  permission: READ_ONLY
+}

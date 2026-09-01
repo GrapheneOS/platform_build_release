@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "lockscreen_bundle_header_blur"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.accessibility"
+  name: "enable_magnification_preference_dynamic_update_via_input_listener"
+  state: ENABLED
+  permission: READ_ONLY
+}

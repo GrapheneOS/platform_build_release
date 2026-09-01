@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.btaudio.hal.flags"
+  name: "audio_session_cb_deadlock_guard"
+  state: ENABLED
+  permission: READ_ONLY
+}

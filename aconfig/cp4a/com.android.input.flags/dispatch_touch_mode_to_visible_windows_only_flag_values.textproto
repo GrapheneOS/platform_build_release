@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.input.flags"
+  name: "dispatch_touch_mode_to_visible_windows_only"
+  state: ENABLED
+  permission: READ_ONLY
+}

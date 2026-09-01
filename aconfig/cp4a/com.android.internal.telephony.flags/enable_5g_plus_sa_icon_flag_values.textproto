@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "enable_5g_plus_sa_icon"
+  state: ENABLED
+  permission: READ_ONLY
+}

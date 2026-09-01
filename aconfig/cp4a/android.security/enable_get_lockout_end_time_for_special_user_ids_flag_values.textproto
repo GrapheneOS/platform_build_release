@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "enable_get_lockout_end_time_for_special_user_ids"
+  state: ENABLED
+  permission: READ_ONLY
+}

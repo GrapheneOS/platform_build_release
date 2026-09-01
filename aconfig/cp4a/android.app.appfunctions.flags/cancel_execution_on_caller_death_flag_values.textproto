@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.appfunctions.flags"
+  name: "cancel_execution_on_caller_death"
+  state: ENABLED
+  permission: READ_ONLY
+}

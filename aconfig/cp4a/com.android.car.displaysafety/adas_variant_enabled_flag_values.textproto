@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.car.displaysafety"
+  name: "adas_variant_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

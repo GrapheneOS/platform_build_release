@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "ignore_zero_byte_writes_to_l2cap"
+  state: ENABLED
+  permission: READ_ONLY
+}

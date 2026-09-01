@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.contactspicker"
+  name: "deduplicate_phone_numbers"
+  state: ENABLED
+  permission: READ_ONLY
+}

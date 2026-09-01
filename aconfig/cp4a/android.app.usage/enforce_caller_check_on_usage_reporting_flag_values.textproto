@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.usage"
+  name: "enforce_caller_check_on_usage_reporting"
+  state: ENABLED
+  permission: READ_ONLY
+}

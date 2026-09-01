@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.networkstack.flags"
+  name: "network_monitor_dns_ddr"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_populate_leaudioconfig_at_start_session"
+  state: ENABLED
+  permission: READ_ONLY
+}

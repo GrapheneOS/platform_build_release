@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.audio"
+  name: "drop_ext_volume_on_mode_switch"
+  state: ENABLED
+  permission: READ_ONLY
+}

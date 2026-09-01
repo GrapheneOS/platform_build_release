@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.bpfprogs.flags"
+  name: "use_bpf_wakeup_sources"
+  state: ENABLED
+  permission: READ_ONLY
+}

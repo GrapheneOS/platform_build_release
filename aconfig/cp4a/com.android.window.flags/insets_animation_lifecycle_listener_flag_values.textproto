@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "insets_animation_lifecycle_listener"
+  state: ENABLED
+  permission: READ_ONLY
+}

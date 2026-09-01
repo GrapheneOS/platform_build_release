@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "configurable_ime_animation_duration"
+  state: ENABLED
+  permission: READ_ONLY
+}

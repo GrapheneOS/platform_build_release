@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.dreams"
+  name: "dream_policy_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

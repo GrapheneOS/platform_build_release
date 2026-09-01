@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "warn_dialogs_for_unsupported_imes"
+  state: ENABLED
+  permission: READ_ONLY
+}

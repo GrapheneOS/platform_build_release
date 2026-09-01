@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "use_ons_mainline"
+  state: ENABLED
+  permission: READ_ONLY
+}

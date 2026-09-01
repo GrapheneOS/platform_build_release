@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "animation_library_spring_wobble"
+  state: ENABLED
+  permission: READ_ONLY
+}

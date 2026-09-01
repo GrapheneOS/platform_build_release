@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_handle_invalid_remote_behavior_on_ase_notifications"
+  state: ENABLED
+  permission: READ_ONLY
+}

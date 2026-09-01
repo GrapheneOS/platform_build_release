@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui.shared"
+  name: "disable_cts_on_biometric_prompt"
+  state: ENABLED
+  permission: READ_ONLY
+}

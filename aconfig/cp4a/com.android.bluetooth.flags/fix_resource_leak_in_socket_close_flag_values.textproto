@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "fix_resource_leak_in_socket_close"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "gatt_subrating_max_latency_configuration_support"
+  state: ENABLED
+  permission: READ_ONLY
+}

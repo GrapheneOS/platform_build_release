@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.npumanager"
+  name: "memory_preempt_reuse"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.timezone.flags"
+  name: "add_ltzp_uid_to_detector_state"
+  state: ENABLED
+  permission: READ_ONLY
+}

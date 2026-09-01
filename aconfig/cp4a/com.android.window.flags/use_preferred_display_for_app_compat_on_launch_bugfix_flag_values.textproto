@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "use_preferred_display_for_app_compat_on_launch_bugfix"
+  state: ENABLED
+  permission: READ_ONLY
+}

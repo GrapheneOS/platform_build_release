@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "btm_iso_safe_cleanup"
+  state: ENABLED
+  permission: READ_ONLY
+}

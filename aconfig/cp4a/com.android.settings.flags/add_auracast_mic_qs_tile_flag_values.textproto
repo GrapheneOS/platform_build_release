@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settings.flags"
+  name: "add_auracast_mic_qs_tile"
+  state: ENABLED
+  permission: READ_ONLY
+}

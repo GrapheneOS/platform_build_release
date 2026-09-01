@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphicsenv.flags"
+  name: "vendor_angle_feature_overrides"
+  state: ENABLED
+  permission: READ_ONLY
+}

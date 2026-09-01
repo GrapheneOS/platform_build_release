@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.accessibility"
+  name: "cleanup_ui_automation_permissions"
+  state: ENABLED
+  permission: READ_ONLY
+}

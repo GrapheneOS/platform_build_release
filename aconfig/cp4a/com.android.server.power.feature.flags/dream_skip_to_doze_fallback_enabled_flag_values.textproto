@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.power.feature.flags"
+  name: "dream_skip_to_doze_fallback_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}

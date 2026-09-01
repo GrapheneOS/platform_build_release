@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "respect_display_phase_in_modifiers"
+  state: ENABLED
+  permission: READ_ONLY
+}

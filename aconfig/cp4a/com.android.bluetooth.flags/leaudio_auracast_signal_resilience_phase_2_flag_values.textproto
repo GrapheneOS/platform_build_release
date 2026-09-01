@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_auracast_signal_resilience_phase_2"
+  state: ENABLED
+  permission: READ_ONLY
+}

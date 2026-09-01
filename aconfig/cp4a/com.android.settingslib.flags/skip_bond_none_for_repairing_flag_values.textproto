@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "skip_bond_none_for_repairing"
+  state: ENABLED
+  permission: READ_ONLY
+}

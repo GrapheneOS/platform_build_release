@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.libgui.flags"
+  name: "use_blast_buffer_queue_aidl"
+  state: ENABLED
+  permission: READ_ONLY
+}

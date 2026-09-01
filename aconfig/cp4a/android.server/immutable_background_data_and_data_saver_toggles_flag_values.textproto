@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.server"
+  name: "immutable_background_data_and_data_saver_toggles"
+  state: ENABLED
+  permission: READ_ONLY
+}

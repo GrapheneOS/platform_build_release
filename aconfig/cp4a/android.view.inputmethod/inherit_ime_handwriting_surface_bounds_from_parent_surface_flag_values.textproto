@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.inputmethod"
+  name: "inherit_ime_handwriting_surface_bounds_from_parent_surface"
+  state: ENABLED
+  permission: READ_ONLY
+}

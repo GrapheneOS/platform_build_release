@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.accessibility"
+  name: "tile_utils_validates_with_boot_aware_flags"
+  state: ENABLED
+  permission: READ_ONLY
+}

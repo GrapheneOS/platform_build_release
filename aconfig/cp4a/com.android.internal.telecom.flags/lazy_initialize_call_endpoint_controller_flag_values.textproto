@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "lazy_initialize_call_endpoint_controller"
+  state: ENABLED
+  permission: READ_ONLY
+}

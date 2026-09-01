@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "update_trackpad_gesture_overview_transition"
+  state: ENABLED
+  permission: READ_ONLY
+}

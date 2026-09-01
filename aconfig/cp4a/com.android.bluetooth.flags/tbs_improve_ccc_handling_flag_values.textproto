@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "tbs_improve_ccc_handling"
+  state: ENABLED
+  permission: READ_ONLY
+}

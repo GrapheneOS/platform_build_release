@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_auracast_entrypoints_feature"
+  state: ENABLED
+  permission: READ_ONLY
+}

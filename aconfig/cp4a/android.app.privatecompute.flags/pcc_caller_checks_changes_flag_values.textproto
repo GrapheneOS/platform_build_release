@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.privatecompute.flags"
+  name: "pcc_caller_checks_changes"
+  state: ENABLED
+  permission: READ_ONLY
+}

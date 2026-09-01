@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "protect_policies_during_repair_success"
+  state: ENABLED
+  permission: READ_ONLY
+}

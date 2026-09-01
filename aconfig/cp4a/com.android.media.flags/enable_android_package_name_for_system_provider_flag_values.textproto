@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.flags"
+  name: "enable_android_package_name_for_system_provider"
+  state: ENABLED
+  permission: READ_ONLY
+}

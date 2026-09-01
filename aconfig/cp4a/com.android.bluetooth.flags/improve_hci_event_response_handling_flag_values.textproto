@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "improve_hci_event_response_handling"
+  state: ENABLED
+  permission: READ_ONLY
+}

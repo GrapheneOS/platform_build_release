@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "sim_pin_auto_management_additions"
+  state: ENABLED
+  permission: READ_ONLY
+}

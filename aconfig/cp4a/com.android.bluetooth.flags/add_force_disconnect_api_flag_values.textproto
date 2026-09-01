@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "add_force_disconnect_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

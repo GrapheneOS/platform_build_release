@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "screen_reactions_new_edu"
+  state: ENABLED
+  permission: READ_ONLY
+}

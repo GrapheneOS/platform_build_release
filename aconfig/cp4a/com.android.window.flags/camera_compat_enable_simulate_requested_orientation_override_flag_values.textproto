@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "camera_compat_enable_simulate_requested_orientation_override"
+  state: ENABLED
+  permission: READ_ONLY
+}

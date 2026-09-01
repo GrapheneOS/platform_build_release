@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.uwb.flags"
+  name: "uci_passthrough_mode"
+  state: ENABLED
+  permission: READ_ONLY
+}

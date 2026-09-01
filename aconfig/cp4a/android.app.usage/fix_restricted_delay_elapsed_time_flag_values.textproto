@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.usage"
+  name: "fix_restricted_delay_elapsed_time"
+  state: ENABLED
+  permission: READ_ONLY
+}

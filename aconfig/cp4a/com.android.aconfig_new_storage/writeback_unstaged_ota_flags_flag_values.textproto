@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.aconfig_new_storage"
+  name: "writeback_unstaged_ota_flags"
+  state: ENABLED
+  permission: READ_ONLY
+}

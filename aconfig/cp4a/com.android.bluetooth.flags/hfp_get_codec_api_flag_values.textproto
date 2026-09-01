@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "hfp_get_codec_api"
+  state: ENABLED
+  permission: READ_ONLY
+}

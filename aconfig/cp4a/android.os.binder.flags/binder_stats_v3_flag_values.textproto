@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.binder.flags"
+  name: "binder_stats_v3"
+  state: ENABLED
+  permission: READ_ONLY
+}

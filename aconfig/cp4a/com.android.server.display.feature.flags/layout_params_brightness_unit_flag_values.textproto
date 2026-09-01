@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "layout_params_brightness_unit"
+  state: ENABLED
+  permission: READ_ONLY
+}

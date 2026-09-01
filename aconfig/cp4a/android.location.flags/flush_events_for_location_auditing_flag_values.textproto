@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.location.flags"
+  name: "flush_events_for_location_auditing"
+  state: ENABLED
+  permission: READ_ONLY
+}

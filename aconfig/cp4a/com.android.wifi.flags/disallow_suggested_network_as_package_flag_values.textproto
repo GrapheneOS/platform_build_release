@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "disallow_suggested_network_as_package"
+  state: ENABLED
+  permission: READ_ONLY
+}

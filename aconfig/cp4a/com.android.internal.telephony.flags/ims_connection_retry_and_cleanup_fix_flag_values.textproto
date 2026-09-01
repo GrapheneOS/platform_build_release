@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "ims_connection_retry_and_cleanup_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

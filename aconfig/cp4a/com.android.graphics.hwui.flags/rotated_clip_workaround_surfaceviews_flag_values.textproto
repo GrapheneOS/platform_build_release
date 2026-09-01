@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.hwui.flags"
+  name: "rotated_clip_workaround_surfaceviews"
+  state: ENABLED
+  permission: READ_ONLY
+}

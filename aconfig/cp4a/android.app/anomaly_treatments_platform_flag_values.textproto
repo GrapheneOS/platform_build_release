@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "anomaly_treatments_platform"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "enable_auto_sim_pin_ui"
+  state: ENABLED
+  permission: READ_ONLY
+}

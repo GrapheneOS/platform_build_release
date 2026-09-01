@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.vibrator"
+  name: "fix_click_fallback_amplitude_issue"
+  state: ENABLED
+  permission: READ_ONLY
+}

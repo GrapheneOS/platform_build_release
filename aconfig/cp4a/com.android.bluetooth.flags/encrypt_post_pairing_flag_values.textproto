@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "encrypt_post_pairing"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "gatt_prevent_reconnect_hang_during_disconnect"
+  state: ENABLED
+  permission: READ_ONLY
+}

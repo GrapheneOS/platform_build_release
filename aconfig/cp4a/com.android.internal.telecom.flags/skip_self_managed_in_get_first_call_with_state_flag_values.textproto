@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "skip_self_managed_in_get_first_call_with_state"
+  state: ENABLED
+  permission: READ_ONLY
+}

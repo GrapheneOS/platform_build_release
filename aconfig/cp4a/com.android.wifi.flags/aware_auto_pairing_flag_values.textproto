@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wifi.flags"
+  name: "aware_auto_pairing"
+  state: ENABLED
+  permission: READ_ONLY
+}

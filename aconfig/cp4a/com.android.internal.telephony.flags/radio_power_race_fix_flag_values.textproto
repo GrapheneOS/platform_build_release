@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "radio_power_race_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

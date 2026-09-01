@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "enable_timeout_in_dispatch_app_service_event"
+  state: ENABLED
+  permission: READ_ONLY
+}

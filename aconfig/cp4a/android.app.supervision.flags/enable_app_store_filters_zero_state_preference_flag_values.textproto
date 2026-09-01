@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "enable_app_store_filters_zero_state_preference"
+  state: ENABLED
+  permission: READ_ONLY
+}

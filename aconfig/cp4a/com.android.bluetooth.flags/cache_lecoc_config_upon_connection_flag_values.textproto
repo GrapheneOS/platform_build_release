@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "cache_lecoc_config_upon_connection"
+  state: ENABLED
+  permission: READ_ONLY
+}

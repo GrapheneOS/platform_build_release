@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telephony.flags"
+  name: "reset_ims_registration_on_invalid_subid"
+  state: ENABLED
+  permission: READ_ONLY
+}

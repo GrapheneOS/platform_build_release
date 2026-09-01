@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "defer_window_decor_relayout_during_toggle_resize"
+  state: ENABLED
+  permission: READ_ONLY
+}

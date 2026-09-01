@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "preload_gatt_database"
+  state: ENABLED
+  permission: READ_ONLY
+}

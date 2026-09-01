@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_make_audio_manager_asynchronous_calls"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.internal.telecom.flags"
+  name: "exit_pending_route_race"
+  state: ENABLED
+  permission: READ_ONLY
+}

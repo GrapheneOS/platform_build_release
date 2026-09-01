@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.vibrator"
+  name: "fix_redundant_priority_comparison"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "different_display_launch_focus_restriction"
+  state: ENABLED
+  permission: READ_ONLY
+}

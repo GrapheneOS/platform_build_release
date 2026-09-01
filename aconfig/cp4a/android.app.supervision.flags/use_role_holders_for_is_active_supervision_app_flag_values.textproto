@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app.supervision.flags"
+  name: "use_role_holders_for_is_active_supervision_app"
+  state: ENABLED
+  permission: READ_ONLY
+}

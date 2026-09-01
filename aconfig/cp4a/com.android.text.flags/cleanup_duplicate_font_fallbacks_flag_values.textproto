@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.text.flags"
+  name: "cleanup_duplicate_font_fallbacks"
+  state: ENABLED
+  permission: READ_ONLY
+}

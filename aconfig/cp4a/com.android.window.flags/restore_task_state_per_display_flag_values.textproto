@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "restore_task_state_per_display"
+  state: ENABLED
+  permission: READ_ONLY
+}

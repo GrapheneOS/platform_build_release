@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "skip_internal_scanner_death_recipient"
+  state: ENABLED
+  permission: READ_ONLY
+}

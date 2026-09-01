@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.libgui.flags"
+  name: "use_remote_blast_buffer_queue"
+  state: ENABLED
+  permission: READ_ONLY
+}

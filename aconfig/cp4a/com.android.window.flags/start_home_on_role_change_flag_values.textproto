@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "start_home_on_role_change"
+  state: ENABLED
+  permission: READ_ONLY
+}

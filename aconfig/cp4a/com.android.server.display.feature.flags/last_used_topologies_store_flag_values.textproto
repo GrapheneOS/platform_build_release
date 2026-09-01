@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "last_used_topologies_store"
+  state: ENABLED
+  permission: READ_ONLY
+}

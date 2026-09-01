@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "memory_limiter_app_exitinfo"
+  state: ENABLED
+  permission: READ_ONLY
+}

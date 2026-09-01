@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security"
+  name: "talisman_refill_on_low_inventory"
+  state: ENABLED
+  permission: READ_ONLY
+}

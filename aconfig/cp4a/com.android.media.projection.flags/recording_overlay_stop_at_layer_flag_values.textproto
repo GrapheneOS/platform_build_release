@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.media.projection.flags"
+  name: "recording_overlay_stop_at_layer"
+  state: ENABLED
+  permission: READ_ONLY
+}

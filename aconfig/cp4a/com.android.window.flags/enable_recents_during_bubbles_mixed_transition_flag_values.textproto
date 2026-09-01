@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "enable_recents_during_bubbles_mixed_transition"
+  state: ENABLED
+  permission: READ_ONLY
+}

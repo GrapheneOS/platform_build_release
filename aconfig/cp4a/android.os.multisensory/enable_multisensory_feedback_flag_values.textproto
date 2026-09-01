@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.os.multisensory"
+  name: "enable_multisensory_feedback"
+  state: ENABLED
+  permission: READ_ONLY
+}

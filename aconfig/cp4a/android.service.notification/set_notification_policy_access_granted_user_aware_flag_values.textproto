@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.notification"
+  name: "set_notification_policy_access_granted_user_aware"
+  state: ENABLED
+  permission: READ_ONLY
+}

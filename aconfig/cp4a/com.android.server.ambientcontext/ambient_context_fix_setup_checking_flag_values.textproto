@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.ambientcontext"
+  name: "ambient_context_fix_setup_checking"
+  state: ENABLED
+  permission: READ_ONLY
+}

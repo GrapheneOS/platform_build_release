@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.hardware.biometrics"
+  name: "agent_auth_xdevice_token"
+  state: ENABLED
+  permission: READ_ONLY
+}

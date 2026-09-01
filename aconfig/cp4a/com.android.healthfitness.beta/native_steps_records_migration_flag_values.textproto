@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.healthfitness.beta"
+  name: "native_steps_records_migration"
+  state: ENABLED
+  permission: READ_ONLY
+}

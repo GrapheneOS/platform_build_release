@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.swoffload"
+  name: "swoffload_mono_downmix"
+  state: ENABLED
+  permission: READ_ONLY
+}

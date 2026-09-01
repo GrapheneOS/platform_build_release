@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_recents_empty_message_fade_anim"
+  state: ENABLED
+  permission: READ_ONLY
+}

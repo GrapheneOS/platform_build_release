@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "allow_understander_registration"
+  state: ENABLED
+  permission: READ_ONLY
+}

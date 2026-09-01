@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "leaudio_health_status_allow_recommendations_change"
+  state: ENABLED
+  permission: READ_ONLY
+}

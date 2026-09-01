@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.net.vcn"
+  name: "safe_mode_requires_underlying_network"
+  state: ENABLED
+  permission: READ_ONLY
+}

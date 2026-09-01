@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.timezone.flags"
+  name: "use_elapsed_realtime_wakeup_for_network_time_update_service"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "motion_cues_init_fix"
+  state: ENABLED
+  permission: READ_ONLY
+}

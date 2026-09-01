@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.service.personalcontext"
+  name: "hint_serialization_by_parcel"
+  state: ENABLED
+  permission: READ_ONLY
+}

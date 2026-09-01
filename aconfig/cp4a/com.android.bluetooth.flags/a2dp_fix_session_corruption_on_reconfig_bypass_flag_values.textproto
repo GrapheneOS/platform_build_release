@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "a2dp_fix_session_corruption_on_reconfig_bypass"
+  state: ENABLED
+  permission: READ_ONLY
+}

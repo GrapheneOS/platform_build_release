@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.appwidget.flags"
+  name: "enforce_remote_compose_limits"
+  state: ENABLED
+  permission: READ_ONLY
+}

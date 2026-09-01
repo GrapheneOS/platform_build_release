@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.telecom.flags"
+  name: "unhide_capability_transfer"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.security.identity"
+  name: "api_deprecation"
+  state: ENABLED
+  permission: READ_ONLY
+}

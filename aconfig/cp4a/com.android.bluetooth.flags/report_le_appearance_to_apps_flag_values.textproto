@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "report_le_appearance_to_apps"
+  state: ENABLED
+  permission: READ_ONLY
+}
