@@ -1,4 +1,4 @@
 name: "RELEASE_KERNEL_TOKAY_DIR"
 value {
-  string_value: "device/google/caimito-kernels/6.12/trunk-16167503"
+  string_value: "device/google/caimito-kernels/6.1/26Q3-16100656"
 }
