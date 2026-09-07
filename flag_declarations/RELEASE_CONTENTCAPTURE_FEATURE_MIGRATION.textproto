@@ -1,0 +1,5 @@
+name: "RELEASE_CONTENTCAPTURE_FEATURE_MIGRATION"
+namespace: "private_compute"
+description: "Gates the compilation of the Content Capture Conversation and other feature processing modules."
+workflow: LAUNCH
+containers: "system"
