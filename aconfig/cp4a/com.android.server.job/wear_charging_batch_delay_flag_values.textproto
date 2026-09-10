@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.job"
+  name: "wear_charging_batch_delay"
+  state: ENABLED
+  permission: READ_ONLY
+}
