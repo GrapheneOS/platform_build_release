@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "fix_service_restart_deferral"
+  state: ENABLED
+  permission: READ_ONLY
+}
