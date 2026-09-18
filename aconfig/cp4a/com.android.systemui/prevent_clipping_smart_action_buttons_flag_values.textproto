@@ -1,6 +1,0 @@
-flag_value {
-  package: "com.android.systemui"
-  name: "prevent_clipping_smart_action_buttons"
-  state: ENABLED
-  permission: READ_ONLY
-}
