@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "fix_split_divider_touch_target_height"
+  state: ENABLED
+  permission: READ_ONLY
+}
