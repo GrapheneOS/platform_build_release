@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.app"
+  name: "messaging_lights"
+  state: ENABLED
+  permission: READ_ONLY
+}
