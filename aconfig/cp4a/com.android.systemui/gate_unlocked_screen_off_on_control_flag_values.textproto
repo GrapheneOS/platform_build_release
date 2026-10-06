@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "gate_unlocked_screen_off_on_control"
+  state: ENABLED
+  permission: READ_ONLY
+}
