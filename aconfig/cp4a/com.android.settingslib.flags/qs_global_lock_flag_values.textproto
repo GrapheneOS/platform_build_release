@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.settingslib.flags"
+  name: "qs_global_lock"
+  state: ENABLED
+  permission: READ_ONLY
+}
