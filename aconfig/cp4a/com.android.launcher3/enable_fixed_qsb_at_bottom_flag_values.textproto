@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.launcher3"
+  name: "enable_fixed_qsb_at_bottom"
+  state: ENABLED
+  permission: READ_ONLY
+}
