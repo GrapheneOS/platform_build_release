@@ -1,6 +1,6 @@
 aliases: {
   name: "aosp_current"
-  target: "cp2a"
+  target: "cp4a"
 }
 default_containers: "product"
 default_containers: "system"
