@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.bluetooth.flags"
+  name: "report_mtu_change_to_gatt_servers"
+  state: ENABLED
+  permission: READ_ONLY
+}
